@@ -111,6 +111,42 @@ html[lang="ja"] .hero-subtitle {
   color: #5e5549;
 }
 .bottom-card.news .card-title { font-size:18px; }
+
+/* Final alignment: guide and news cards share the same typography and spacing. */
+.bottom-grid .bottom-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  padding: 24px;
+  gap: 0;
+}
+.bottom-grid .bottom-card .card-title,
+.bottom-grid .bottom-card.news .card-title,
+.bottom-grid .bottom-card.news h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -.02em;
+}
+.bottom-grid .bottom-card .card-desc,
+.bottom-grid .bottom-card.news .card-desc,
+.bottom-grid .bottom-card.news p {
+  margin: 0 0 20px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: #5e5549;
+}
+.bottom-grid .bottom-card .guide-links,
+.bottom-grid .bottom-card.news .news-link {
+  margin-top: auto;
+}
+/* Use the brand font's natural Korean spacing, rather than compressed tracking. */
+html[lang="ko"] .hero h1 {
+  letter-spacing: normal;
+}
 </style>
 </head>
 <body>
