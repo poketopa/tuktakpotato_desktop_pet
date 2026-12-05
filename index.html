@@ -227,6 +227,63 @@ html[lang="ko"] .hero h1 {
     flex: 0 0 auto;
   }
 }
+
+/* Download buttons: stable left-aligned icons and balanced horizontal inset. */
+.download {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  align-items: center;
+  column-gap: 10px;
+  justify-content: normal;
+  padding-inline: 18px;
+}
+.download .symbol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  min-width: 28px;
+  margin: 0;
+  line-height: 1;
+}
+.download .download-copy {
+  display: block;
+  min-width: 0;
+  width: 100%;
+  text-align: center;
+  line-height: 1.45;
+}
+.download .download-label {
+  display: block;
+  overflow-wrap: normal;
+  word-break: keep-all;
+}
+.download .download-copy small {
+  display: block;
+  margin-top: 3px;
+}
+@media (max-width: 700px) {
+  .download,
+  html[lang="ja"] .download {
+    grid-template-columns: 23px minmax(0, 1fr);
+    column-gap: 7px;
+    padding-inline: 10px;
+  }
+  .download .symbol,
+  html[lang="ja"] .download .symbol {
+    width: 23px;
+    min-width: 23px;
+  }
+  html[lang="ja"] #macDownload,
+  html[lang="ja"] #winDownload {
+    display: block;
+    width: 100%;
+    white-space: pre-line;
+    word-break: keep-all;
+    overflow-wrap: normal;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -240,8 +297,8 @@ html[lang="ko"] .hero h1 {
   <h1 id="heroTitle">뚝딱감자 데스크탑 펫 무료배포</h1>
   <p class="hero-subtitle" id="heroSubtitle">나만의 뚝딱감자와 함께 해봐!</p>
   <div class="downloads">
-    <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.dmg"><span class="symbol" aria-hidden="true">🍎</span><span><span id="macDownload">macOS 다운로드</span><small>DMG</small></span></a>
-    <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.exe"><span class="symbol" aria-hidden="true">🖥️</span><span><span id="winDownload">Windows 다운로드</span><small>EXE</small></span></a>
+    <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.dmg"><span class="symbol" aria-hidden="true">🍎</span><span class="download-copy"><span class="download-label" id="macDownload">macOS 다운로드</span><small>DMG</small></span></a>
+    <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.exe"><span class="symbol" aria-hidden="true">🖥️</span><span class="download-copy"><span class="download-label" id="winDownload">Windows 다운로드</span><small>EXE</small></span></a>
   </div>
   <nav class="socials" aria-label="공식 채널">
     <a class="social-link" href="https://www.instagram.com/tuktakpotato/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
