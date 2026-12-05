@@ -179,6 +179,24 @@ html[lang="ko"] .hero h1 {
   }
 }
 
+
+/* Mobile English headlines: compact enough to stay on one line */
+@media (max-width: 700px) {
+  html[lang="en"] .hero h1 {
+    font-size: clamp(12px, 3.8vw, 20px);
+    letter-spacing: normal;
+    white-space: nowrap;
+    word-break: normal;
+    -webkit-text-stroke: 2.8px #fff;
+  }
+  html[lang="en"] .hero-subtitle {
+    font-size: clamp(11px, 3.1vw, 17px);
+    letter-spacing: normal;
+    white-space: nowrap;
+    word-break: normal;
+    -webkit-text-stroke: 2.3px #fff;
+  }
+}
 </style>
 </head>
 <body>
@@ -216,8 +234,7 @@ html[lang="ko"] .hero h1 {
       <h3 class="card-title" id="guideBoxTitle">사용설명서 바로가기</h3>
       <p class="card-desc" id="guideDesc">자세한 사용방법을 확인해 봐!</p>
       <div class="guide-links">
-        <a class="guide-link" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/blob/main/USER_GUIDE_KO.md">한국어 사용 설명서</a>
-        <a class="guide-link" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/blob/main/USER_GUIDE_EN.md">English Guide</a>
+        <a class="guide-link" id="languageGuideLink" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/blob/main/USER_GUIDE_KO.md">한국어 사용설명서 보기</a>
       </div>
     </div>
   </div>
@@ -239,7 +256,28 @@ en:{heroTitle:'Tuktakpotato Desktop Pet — Free Download',heroSubtitle:'Spend t
 zh:{heroTitle:'嘟哒土豆桌面宠物 免费下载',heroSubtitle:'在电脑上和嘟哒土豆一起玩吧！',heroDesc:'可以陪你打字、互动和专注的小小桌面伙伴！',macDownload:'下载 macOS 版',winDownload:'下载 Windows 版',featureTitle:'和嘟哒土豆一起做什么？',featureDesc:'相处越久，就能发现更多有趣的反应！',f1Title:'打字反应',f1Desc:'打字时嘟哒土豆也会动起来！',f2Title:'摸摸互动',f2Desc:'按住鼠标右键，轻轻移动来摸摸它',f3Title:'专注计时器',f3Desc:'一起专注 1 至 60 分钟',f4Title:'解锁动作和道具',f4Desc:'相处越久，解锁更多动作和道具',f5Title:'每日一句',f5Desc:'每天收到小土豆的一句话',f6Title:'活动记录',f6Desc:'记录摸摸和专注的时间',installTitle:'安装方法',macStep1:'打开 DMG → 将应用移至“应用程序”文件夹',macStep2:'若被阻止：系统设置 → 隐私与安全性 → 仍要打开',macStep3:'允许输入监控权限 → 重新启动应用',winStep1:'下载 EXE 安装文件',winStep2:'运行安装程序 → 按照屏幕提示安装',winStep3:'安装完成后启动应用',securityNote:'仅对官方来源的文件允许 macOS 安全例外',guideTitle:'使用说明',guideBoxTitle:'查看使用说明',guideDesc:'查看详细的使用方法！',newsHeading:'最新消息！',newsTitle:'嘟哒土豆表情包第 3 弹上线啦！',newsDesc:'快来看看新表情包！',newsButton:'查看第 3 弹 ↗',copyright:'未经授权，禁止复制、修改、重新分发或商业使用嘟哒土豆的原创素材。',allReleases:'查看所有版本'},
 ja:{heroTitle:'トゥクタクポテト デスクトップペット 無料配布',heroSubtitle:'パソコンでトゥクタクポテトと一緒に過ごそう！',heroDesc:'タイピングしたり、なでたり、一緒に集中できる小さな友だち！',macDownload:'macOS版をダウンロード',winDownload:'Windows版をダウンロード',featureTitle:'一緒に何をしよう？',featureDesc:'一緒に過ごすほど、新しい反応を発見できるよ！',f1Title:'タイピング反応',f1Desc:'タイピングすると一緒に動くよ！',f2Title:'なでなで',f2Desc:'右クリックを押したまま、やさしくなでてね',f3Title:'集中タイマー',f3Desc:'1〜60分、一緒に集中しよう',f4Title:'動きと道具を解放',f4Desc:'一緒に過ごすと、新しい動きや道具が開放されるよ',f5Title:'今日のひとこと',f5Desc:'毎日ポテトからメッセージが届くよ',f6Title:'活動記録',f6Desc:'なでなでや集中時間を記録できるよ',installTitle:'インストール方法',macStep1:'DMGを開く → アプリを「アプリケーション」に移動',macStep2:'ブロック時：システム設定 → プライバシーとセキュリティ → このまま開く',macStep3:'入力監視を許可 → アプリを再起動',winStep1:'EXEインストーラーをダウンロード',winStep2:'インストーラーを実行 → 画面の案内に従ってインストール',winStep3:'インストール完了後にアプリを起動',securityNote:'macOSのセキュリティ例外は公式配布ファイルのみに許可',guideTitle:'使い方ガイド',guideBoxTitle:'ガイドを開く',guideDesc:'詳しい使い方をチェック！',newsHeading:'お知らせ！',newsTitle:'トゥクタクポテト新作絵文字第3弾が登場！',newsDesc:'新作絵文字もぜひチェックしてね！',newsButton:'第3弾を見る ↗',copyright:'オリジナル素材の無断複製・改変・再配布・商用利用は禁止されています。',allReleases:'すべてのリリースを見る'}};
 const selector=document.getElementById('language');
-function setLanguage(lang){let values=copy[lang]||copy.ko;document.documentElement.lang=lang==='zh'?'zh-CN':lang;document.title=values.heroTitle;Object.entries(values).forEach(([id,val])=>{let el=document.getElementById(id);if(el)el.textContent=val});selector.value=lang;}
+const guideFiles = {
+  ko: {file: 'USER_GUIDE_KO.md', label: '한국어 사용설명서 보기'},
+  en: {file: 'USER_GUIDE_EN.md', label: 'View English User Guide'},
+  zh: {file: 'USER_GUIDE_ZH.md', label: '查看简体中文使用说明'},
+  ja: {file: 'USER_GUIDE_JA.md', label: '日本語の使用ガイドを見る'}
+};
+const guideBaseUrl = 'https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/blob/main/';
+function setLanguage(lang) {
+  const values = copy[lang] || copy.ko;
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
+  document.title = values.heroTitle;
+  Object.entries(values).forEach(([id, val]) => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = val;
+  });
+  const guide = guideFiles[lang] || guideFiles.ko;
+  const guideLink = document.getElementById('languageGuideLink');
+  guideLink.href = guideBaseUrl + guide.file;
+  guideLink.textContent = guide.label;
+  guideLink.hreflang = lang === 'zh' ? 'zh-CN' : lang;
+  selector.value = lang;
+}
 selector.addEventListener('change',e=>setLanguage(e.target.value));setLanguage('ko');
 document.getElementById('siteLogo').addEventListener('error',function(){this.style.display='none';document.getElementById('logoFallback').style.display='block';});
 </script>
