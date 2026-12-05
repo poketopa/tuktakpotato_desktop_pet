@@ -11,39 +11,30 @@
 <style>
 :root {
   --bg: #FCFAEB;
-  --box: #FDDB97;
-  --accent: #ADC48F;
+  --box: #F2EEDB;
+  --accent: #8AA167;
   --ink: #433b2f;
   --muted: #736c5f;
   --line: #d9cba9;
   --white: #fffdf5;
 
-  font-family: "Apple SD Gothic Neo",
-    "Noto Sans KR", "Malgun Gothic", sans-serif;
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR",
+    "Malgun Gothic", sans-serif;
   color: var(--ink);
   background: var(--bg);
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
-html {
-  scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
   line-height: 1.65;
 }
 
-a {
-  color: inherit;
-}
-
-button, select {
-  font: inherit;
-}
+a { color: inherit; }
+button, select { font: inherit; }
 
 .wrap {
   width: min(1080px, calc(100% - 40px));
@@ -78,9 +69,7 @@ button, select {
   object-fit: contain;
 }
 
-.logo-fallback {
-  display: none;
-}
+.logo-fallback { display: none; }
 
 .lang-select {
   background: var(--bg);
@@ -92,29 +81,38 @@ button, select {
   cursor: pointer;
 }
 
-/* MAIN BANNER */
-
-.hero {
-  padding: 12px 0 0;
+.language-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
+
+.language-control label {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .015em;
+}
+
+/* MAIN BANNER — 1920 × 960 */
+
+.hero { padding: 12px 0 0; }
 
 .hero-banner {
   position: relative;
   isolation: isolate;
-
   border-radius: 18px;
   overflow: hidden;
-
   background: var(--box);
   width: 100%;
 
-  aspect-ratio: 2560 / 1080;
+  /* 배너 해상도 비율: 1920 × 960 */
+  aspect-ratio: 1920 / 960;
 
+  min-height: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-
   text-align: center;
   padding: 53px 28px 76px;
 }
@@ -123,12 +121,10 @@ button, select {
   content: "";
   position: absolute;
   inset: 0;
-
   background-image: url("./assets/banner-main.png");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
-
   z-index: -2;
 }
 
@@ -136,28 +132,26 @@ button, select {
   content: "";
   position: absolute;
   inset: 0;
-
   background: linear-gradient(
     90deg,
-    rgba(253, 219, 151, 0.18),
-    rgba(253, 219, 151, 0.09)
+    rgba(252,250,235,.08),
+    rgba(252,250,235,.05)
   );
-
   z-index: -1;
   pointer-events: none;
 }
 
 .hero h1 {
   margin: 0;
-  font-size: clamp(27px, 4.3vw, 48px);
+  font-size: clamp(27px,4.3vw,48px);
   line-height: 1.28;
-  letter-spacing: -0.055em;
+  letter-spacing: -.055em;
   word-break: keep-all;
-  text-shadow: 0 1px 8px rgba(252,250,235,.55);
+  text-shadow: 0 1px 3px rgba(0,0,0,.12);
 }
 
 .hero-subtitle {
-  font-size: clamp(15px, 2vw, 22px);
+  font-size: clamp(15px,2vw,22px);
   font-weight: 700;
   margin: 13px 0 0;
   word-break: keep-all;
@@ -168,6 +162,20 @@ button, select {
   font-size: 14px;
   max-width: 650px;
   word-break: keep-all;
+}
+
+/* WHITE TEXT OUTLINES */
+
+.hero h1,
+.hero-subtitle,
+.hero-desc {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 3px #fff;
+}
+
+.hero-subtitle,
+.hero-desc {
+  -webkit-text-stroke: 2.5px #fff;
 }
 
 /* DOWNLOAD BUTTONS */
@@ -185,18 +193,14 @@ button, select {
   gap: 11px;
   align-items: center;
   justify-content: center;
-
   min-width: 195px;
-  padding: 12px 18px;
-
   background: var(--accent);
-  color: #2a3b23;
+  color: #fff;
   border: 1px solid rgba(41,69,30,.12);
+  padding: 12px 18px;
   border-radius: 12px;
-
   text-decoration: none;
   font-weight: 850;
-
   transition: transform .15s, filter .15s;
 }
 
@@ -212,36 +216,35 @@ button, select {
   font-weight: 600;
 }
 
-.download .symbol {
-  font-size: 23px;
-}
+.download .symbol { font-size: 23px; }
 
-/* OFFICIAL SNS ICONS */
+/* SNS TEXT BUTTONS */
 
 .socials {
   position: absolute;
   bottom: 17px;
   left: 23px;
-
   display: flex;
   align-items: center;
   gap: 10px;
 }
 
 .social-link {
-  width: 34px;
+  width: auto;
+  min-width: 42px;
   height: 34px;
-
+  padding: 0 13px;
   display: flex;
   align-items: center;
   justify-content: center;
-
   border-radius: 9px;
   background: rgba(252,250,235,.85);
   border: 1px solid rgba(67,59,47,.2);
-
   text-decoration: none;
   transition: transform .15s;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .01em;
 }
 
 .social-link:hover {
@@ -249,21 +252,9 @@ button, select {
   background: #fff;
 }
 
-.social-link svg {
-  width: 19px;
-  height: 19px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.9;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
+/* SECTIONS */
 
-/* GENERAL SECTIONS */
-
-.section {
-  margin-top: 33px;
-}
+.section { margin-top: 33px; }
 
 .section-heading {
   font-size: 23px;
@@ -282,7 +273,7 @@ button, select {
 
 .features {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(3,minmax(0,1fr));
   gap: 12px;
 }
 
@@ -293,9 +284,7 @@ button, select {
   min-height: 140px;
 }
 
-.feature .emoji {
-  font-size: 25px;
-}
+.feature .emoji { font-size: 25px; }
 
 .feature h3 {
   font-size: 16px;
@@ -335,9 +324,7 @@ button, select {
   font-size: 14px;
 }
 
-.install-grid li {
-  margin: 0 0 6px;
-}
+.install-grid li { margin: 0 0 6px; }
 
 .small-note {
   color: #5f574a;
@@ -345,7 +332,7 @@ button, select {
   margin: 13px 0 0;
 }
 
-/* GUIDES */
+/* USER GUIDE BUTTONS */
 
 .guide-links {
   display: flex;
@@ -356,6 +343,7 @@ button, select {
 .guide-link {
   border: 1px solid #9dad81;
   background: var(--accent);
+  color: #fff;
   font-size: 14px;
   font-weight: 750;
   border-radius: 10px;
@@ -363,9 +351,7 @@ button, select {
   text-decoration: none;
 }
 
-.guide-link:hover {
-  filter: brightness(.96);
-}
+.guide-link:hover { filter: brightness(.96); }
 
 /* NEWS */
 
@@ -374,7 +360,6 @@ button, select {
   justify-content: space-between;
   align-items: center;
   gap: 24px;
-
   background: var(--box);
   border-radius: 15px;
   padding: 23px 26px;
@@ -392,13 +377,53 @@ button, select {
 
 .news-link {
   background: var(--accent);
+  color: #fff;
   border-radius: 10px;
   padding: 12px 18px;
-
   text-decoration: none;
   white-space: nowrap;
   font-weight: 800;
   font-size: 14px;
+}
+
+/* USER GUIDE + NEWS SIDE BY SIDE */
+
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.bottom-column {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.bottom-card {
+  background: var(--box);
+  border-radius: 15px;
+  padding: 24px;
+  flex: 1;
+  min-height: 175px;
+}
+
+.bottom-card .section-note {
+  margin: 0 0 20px;
+  color: #5e5549;
+}
+
+.bottom-card.news {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.bottom-card.news .news-link {
+  align-self: flex-start;
 }
 
 /* FOOTER */
@@ -410,24 +435,17 @@ button, select {
   font-size: 12px;
 }
 
-.footer a {
-  text-underline-offset: 3px;
-}
+.footer a { text-underline-offset: 3px; }
 
 /* MOBILE */
 
-@media (max-width: 700px) {
-  .site-header {
-    height: 72px;
-  }
+@media (max-width:700px) {
 
-  .logo {
-    max-width: 160px;
-  }
+  .site-header { height: 72px; }
 
-  .logo img {
-    max-width: 155px;
-  }
+  .logo { max-width: 160px; }
+
+  .logo img { max-width: 155px; }
 
   .hero-banner {
     aspect-ratio: auto;
@@ -436,16 +454,12 @@ button, select {
   }
 
   .hero h1 {
-    font-size: clamp(25px, 6vw, 36px);
+    font-size: clamp(25px,6vw,36px);
   }
 
-  .hero-subtitle {
-    font-size: 16px;
-  }
+  .hero-subtitle { font-size: 16px; }
 
-  .hero-desc {
-    font-size: 13px;
-  }
+  .hero-desc { font-size: 13px; }
 
   .downloads {
     width: 100%;
@@ -459,9 +473,7 @@ button, select {
     font-size: 13px;
   }
 
-  .download .symbol {
-    font-size: 18px;
-  }
+  .download .symbol { font-size: 18px; }
 
   .socials {
     left: 15px;
@@ -469,17 +481,15 @@ button, select {
   }
 
   .features,
-  .install-grid {
+  .install-grid,
+  .bottom-grid {
     grid-template-columns: 1fr;
   }
 
-  .feature {
-    min-height: 0;
-  }
+  .feature,
+  .bottom-card { min-height: 0; }
 
-  .section {
-    margin-top: 28px;
-  }
+  .section { margin-top: 28px; }
 
   .news {
     align-items: flex-start;
@@ -487,13 +497,15 @@ button, select {
     gap: 14px;
   }
 
-  .panel {
-    padding: 20px;
-  }
+  .panel { padding: 20px; }
 
   .wrap {
-    width: min(100% - 28px, 1080px);
+    width: min(100% - 28px,1080px);
   }
+
+  .language-control { gap: 7px; }
+
+  .language-control label { font-size: 12px; }
 }
 </style>
 </head>
@@ -501,7 +513,6 @@ button, select {
 <body>
 <div class="wrap">
 
-<!-- HEADER -->
 <header class="site-header">
 
   <a class="logo" href="./" aria-label="뚝딱감자 홈">
@@ -515,22 +526,26 @@ button, select {
     </span>
   </a>
 
-  <select
-    id="language"
-    class="lang-select"
-    aria-label="언어 선택"
-  >
-    <option value="ko">한국어</option>
-    <option value="en">English</option>
-    <option value="zh">简体中文</option>
-    <option value="ja">日本語</option>
-  </select>
+  <div class="language-control">
+    <label for="language">Language</label>
+    <select
+      id="language"
+      class="lang-select"
+      aria-label="언어 선택"
+    >
+      <option value="ko">한국어</option>
+      <option value="en">English</option>
+      <option value="zh">简体中文</option>
+      <option value="ja">日本語</option>
+    </select>
+  </div>
 
 </header>
 
 <main>
 
 <!-- HERO BANNER -->
+
 <section class="hero">
   <div class="hero-banner">
 
@@ -548,22 +563,22 @@ button, select {
 
     <div class="downloads">
 
-      <a
-        class="download"
-        href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.dmg"
-      >
+      <a class="download"
+         href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.dmg">
+
         <span class="symbol" aria-hidden="true">🍎</span>
+
         <span>
           <span id="macDownload">macOS 다운로드</span>
           <small>DMG</small>
         </span>
       </a>
 
-      <a
-        class="download"
-        href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.exe"
-      >
+      <a class="download"
+         href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.exe">
+
         <span class="symbol" aria-hidden="true">🖥️</span>
+
         <span>
           <span id="winDownload">Windows 다운로드</span>
           <small>EXE</small>
@@ -572,7 +587,8 @@ button, select {
 
     </div>
 
-    <!-- SNS ICONS -->
+    <!-- OFFICIAL SNS -->
+
     <nav class="socials" aria-label="공식 채널">
 
       <a
@@ -581,15 +597,7 @@ button, select {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Instagram"
-        title="Instagram"
-      >
-        <svg viewBox="0 0 24 24">
-          <rect x="3" y="3" width="18" height="18" rx="5"/>
-          <circle cx="12" cy="12" r="4"/>
-          <circle cx="17.5" cy="6.5" r=".7"
-                fill="currentColor" stroke="none"/>
-        </svg>
-      </a>
+      >Instagram</a>
 
       <a
         class="social-link"
@@ -597,25 +605,7 @@ button, select {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="X"
-        title="X"
-      >
-        <svg viewBox="0 0 24 24">
-          <path d="M4 3 20 21M20 3 4 21M4 3h4l12 18h-4M20 3h-4L4 21h4"/>
-        </svg>
-      </a>
-
-      <a
-        class="social-link"
-        href="https://www.threads.com/@tuktakpotato/media?hl=ko"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Threads"
-        title="Threads"
-      >
-        <svg viewBox="0 0 24 24">
-          <path d="M17.7 8.5c-.5-3.2-2.7-4.6-5.7-4.6-4.4 0-7 3-7 8.1S7.5 20 12 20c4.2 0 7-2.7 7-6.1 0-3.2-2.5-5-6.4-5-2.7 0-4.3 1.1-4.3 3.2 0 1.6 1.2 2.5 2.6 2.5 2 0 3-1.8 2.7-4.8"/>
-        </svg>
-      </a>
+      >X</a>
 
     </nav>
 
@@ -623,6 +613,7 @@ button, select {
 </section>
 
 <!-- FEATURES -->
+
 <section class="section">
 
   <h2 class="section-heading" id="featureTitle">
@@ -638,55 +629,44 @@ button, select {
     <div class="feature">
       <div class="emoji">⌨️</div>
       <h3 id="f1Title">타이핑 반응</h3>
-      <p id="f1Desc">
-        글을 입력하면 뚝딱감자도 함께 움직여!
-      </p>
+      <p id="f1Desc">글을 입력하면 뚝딱감자도 함께 움직여!</p>
     </div>
 
     <div class="feature">
       <div class="emoji">❤️</div>
       <h3 id="f2Title">쓰다듬기</h3>
-      <p id="f2Desc">
-        마우스 오른쪽 버튼을 누르고 살살 문질러 줘.
-      </p>
+      <p id="f2Desc">마우스 오른쪽 버튼을 누르고 살살 문질러 줘.</p>
     </div>
 
     <div class="feature">
       <div class="emoji">⏰</div>
       <h3 id="f3Title">집중 타이머</h3>
-      <p id="f3Desc">
-        1~60분 동안 뚝딱감자와 함께 집중해 봐.
-      </p>
+      <p id="f3Desc">1~60분 동안 뚝딱감자와 함께 집중해 봐.</p>
     </div>
 
     <div class="feature">
       <div class="emoji">🎬</div>
       <h3 id="f4Title">동작·도구 해금</h3>
-      <p id="f4Desc">
-        함께 보낸 시간만큼 새로운 동작과 도구가 열려.
-      </p>
+      <p id="f4Desc">함께 보낸 시간만큼 새로운 동작과 도구가 열려.</p>
     </div>
 
     <div class="feature">
       <div class="emoji">💬</div>
       <h3 id="f5Title">오늘의 한마디</h3>
-      <p id="f5Desc">
-        하루에 한 번, 뚝딱감자의 한마디를 만나 봐.
-      </p>
+      <p id="f5Desc">하루에 한 번, 뚝딱감자의 한마디를 만나봐.</p>
     </div>
 
     <div class="feature">
       <div class="emoji">📊</div>
       <h3 id="f6Title">사용 기록</h3>
-      <p id="f6Desc">
-        쓰다듬기 횟수와 집중 시간을 기록해 줘.
-      </p>
+      <p id="f6Desc">쓰다듬기 횟수와 집중 시간을 기록해 줘.</p>
     </div>
 
   </div>
 </section>
 
 <!-- INSTALLATION -->
+
 <section class="section">
 
   <h2 class="section-heading" id="installTitle">
@@ -694,41 +674,33 @@ button, select {
   </h2>
 
   <div class="panel">
+
     <div class="install-grid">
 
       <div>
         <h3>🍎 macOS</h3>
-
         <ol>
           <li id="macStep1">
-            DMG를 열고 앱을 응용 프로그램 폴더로 옮겨 줘.
+            DMG 파일 열기 → 앱을 응용 프로그램 폴더로 이동
           </li>
-
           <li id="macStep2">
-            차단되면 시스템 설정 → 개인정보 보호 및 보안에서
-            ‘그래도 열기’를 선택해 줘.
+            실행이 차단된 경우: 시스템 설정 → 개인정보 보호 및 보안 → ‘그래도 열기’ 선택
           </li>
-
           <li id="macStep3">
-            입력 모니터링 권한을 허용하고 앱을 재실행해 줘.
+            입력 모니터링 권한 허용 후 앱 재실행
           </li>
         </ol>
       </div>
 
       <div>
         <h3>🖥️ Windows</h3>
-
         <ol>
-          <li id="winStep1">
-            EXE 설치 파일을 다운로드해 줘.
-          </li>
-
+          <li id="winStep1">EXE 설치 파일 다운로드</li>
           <li id="winStep2">
-            실행한 뒤 설치 안내를 따라 줘.
+            설치 파일 실행 후 화면 안내에 따라 설치
           </li>
-
           <li id="winStep3">
-            설치가 끝나면 프로그램을 실행해 줘.
+            설치 완료 후 프로그램 실행
           </li>
         </ol>
       </div>
@@ -736,75 +708,78 @@ button, select {
     </div>
 
     <p class="small-note" id="securityNote">
-      macOS 보안 예외는 공식 배포처에서 다운로드한 파일에만 허용해 줘.
+      macOS 보안 예외는 공식 배포처에서 받은 파일에 한해 허용
     </p>
-  </div>
-
-</section>
-
-<!-- USER GUIDES -->
-<section class="section">
-
-  <h2 class="section-heading" id="guideTitle">
-    자세한 사용 설명서
-  </h2>
-
-  <p class="section-note" id="guideDesc">
-    처음 설치하는 방법부터 숨겨진 기능까지 자세하게 소개했어.
-  </p>
-
-  <div class="guide-links">
-
-    <a
-      class="guide-link"
-      href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/blob/main/USER_GUIDE_KO.md"
-    >
-      한국어 사용 설명서
-    </a>
-
-    <a
-      class="guide-link"
-      href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/blob/main/USER_GUIDE_EN.md"
-    >
-      English Guide
-    </a>
 
   </div>
-
-  <p class="small-note" id="guideNote">
-    중국어·일본어 상세 설명서는 아직 준비 중이야.
-  </p>
-
 </section>
 
-<!-- NEWS -->
-<section class="section">
+<!-- USER GUIDES + NEWS -->
 
-  <h2 class="section-heading" id="newsHeading">
-    소식!
-  </h2>
+<section class="section bottom-grid">
 
-  <div class="news">
+  <div class="bottom-column">
 
-    <div>
-      <h3 id="newsTitle">
-        뚝딱감자 신상 이모티콘 3탄 출시!
-      </h3>
+    <h2 class="section-heading" id="guideTitle">
+      자세한 사용 설명서
+    </h2>
 
-      <p id="newsDesc">
-        새로운 이모티콘도 구경해 봐!
+    <div class="bottom-card">
+
+      <p class="section-note" id="guideDesc">
+        설치부터 숨겨진 기능까지 자세히 확인하기
       </p>
-    </div>
 
-    <a
-      class="news-link"
-      id="newsLink"
-      href="https://e.kakao.com/t/glitchy-tuktakpotato-2?t_obj=hot_all_item"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      <span id="newsButton">3탄 보러가기 ↗</span>
-    </a>
+      <div class="guide-links">
+
+        <a
+          class="guide-link"
+          href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/blob/main/USER_GUIDE_KO.md"
+        >
+          한국어 사용 설명서
+        </a>
+
+        <a
+          class="guide-link"
+          href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/blob/main/USER_GUIDE_EN.md"
+        >
+          English Guide
+        </a>
+
+      </div>
+
+    </div>
+  </div>
+
+  <div class="bottom-column">
+
+    <h2 class="section-heading" id="newsHeading">
+      소식!
+    </h2>
+
+    <div class="bottom-card news">
+
+      <div>
+        <h3 id="newsTitle">
+          뚝딱감자 신상 이모티콘 3탄 출시!
+        </h3>
+
+        <p id="newsDesc">
+          새로운 이모티콘도 구경해 봐!
+        </p>
+      </div>
+
+      <a
+        class="news-link"
+        id="newsLink"
+        href="https://e.kakao.com/t/glitchy-tuktakpotato-2?t_obj=hot_all_item"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span id="newsButton">3탄 보러가기 ↗</span>
+      </a>
+
+    </div>
 
   </div>
 
@@ -813,22 +788,20 @@ button, select {
 </main>
 
 <!-- FOOTER -->
+
 <footer class="footer">
 
   <p>© 2026 Guidang. All rights reserved.</p>
 
   <p id="copyright">
-    뚝딱감자 캐릭터와 창작물의
-    무단 복제·수정·재배포·상업적 이용을 금지합니다.
+    뚝딱감자 캐릭터와 창작물의 무단 복제·수정·재배포·상업적 이용을 금지합니다.
   </p>
 
   <p>
     <a
       href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases"
       id="allReleases"
-    >
-      전체 버전 보기
-    </a>
+    >전체 버전 보기</a>
   </p>
 
 </footer>
@@ -837,209 +810,196 @@ button, select {
 
 <script>
 
-/* OFFICIAL LINKS */
-
-const LINKS = {
-  instagram: "https://www.instagram.com/tuktakpotato/",
-  x: "https://x.com/tuktakpotato",
-  threads: "https://www.threads.com/@tuktakpotato/media?hl=ko",
-  emoticon: "https://e.kakao.com/t/glitchy-tuktakpotato-2?t_obj=hot_all_item"
-};
-
-/* TRANSLATIONS */
+/* MULTILINGUAL CONTENT */
 
 const copy = {
 
   ko: {
-    heroTitle: "뚝딱감자 데스크탑 펫 무료배포",
-    heroSubtitle: "컴퓨터에서 뚝딱감자와 함께 해봐!",
-    heroDesc: "타이핑하고, 쓰다듬고, 함께 집중하는 작은 데스크탑 친구!",
-    macDownload: "macOS 다운로드",
-    winDownload: "Windows 다운로드",
+    heroTitle: '뚝딱감자 데스크탑 펫 무료배포',
+    heroSubtitle: '컴퓨터에서 뚝딱감자와 함께 해봐!',
+    heroDesc: '타이핑하고, 쓰다듬고, 함께 집중하는 작은 데스크탑 친구!',
+    macDownload: 'macOS 다운로드',
+    winDownload: 'Windows 다운로드',
 
-    featureTitle: "뚝딱감자랑 뭐 하고 놀까?",
-    featureDesc: "같이 보내는 시간이 쌓일수록 새로운 모습을 발견할 수 있어!",
+    featureTitle: '뚝딱감자랑 뭐 하고 놀까?',
+    featureDesc: '같이 보내는 시간이 쌓일수록 새로운 모습을 발견할 수 있어!',
 
-    f1Title: "타이핑 반응",
-    f1Desc: "글을 입력하면 뚝딱감자도 함께 움직여!",
-    f2Title: "쓰다듬기",
-    f2Desc: "마우스 오른쪽 버튼을 누르고 살살 문질러 줘.",
-    f3Title: "집중 타이머",
-    f3Desc: "1~60분 동안 뚝딱감자와 함께 집중해 봐.",
-    f4Title: "동작·도구 해금",
-    f4Desc: "함께 보낸 시간만큼 새로운 동작과 도구가 열려.",
-    f5Title: "오늘의 한마디",
-    f5Desc: "하루에 한 번, 뚝딱감자의 한마디를 만나 봐.",
-    f6Title: "사용 기록",
-    f6Desc: "쓰다듬기 횟수와 집중 시간을 기록해 줘.",
+    f1Title: '타이핑 반응',
+    f1Desc: '글을 입력하면 뚝딱감자도 함께 움직여!',
+    f2Title: '쓰다듬기',
+    f2Desc: '마우스 오른쪽 버튼을 누르고 살살 문질러 줘.',
+    f3Title: '집중 타이머',
+    f3Desc: '1~60분 동안 뚝딱감자와 함께 집중해 봐.',
+    f4Title: '동작·도구 해금',
+    f4Desc: '함께 보낸 시간만큼 새로운 동작과 도구가 열려.',
+    f5Title: '오늘의 한마디',
+    f5Desc: '하루에 한 번, 뚝딱감자의 한마디를 만나봐.',
+    f6Title: '사용 기록',
+    f6Desc: '쓰다듬기 횟수와 집중 시간을 기록해 줘.',
 
-    installTitle: "설치 방법",
-    macStep1: "DMG를 열고 앱을 응용 프로그램 폴더로 옮겨 줘.",
-    macStep2: "차단되면 시스템 설정 → 개인정보 보호 및 보안에서 ‘그래도 열기’를 선택해 줘.",
-    macStep3: "입력 모니터링 권한을 허용하고 앱을 재실행해 줘.",
-    winStep1: "EXE 설치 파일을 다운로드해 줘.",
-    winStep2: "실행한 뒤 설치 안내를 따라 줘.",
-    winStep3: "설치가 끝나면 프로그램을 실행해 줘.",
-    securityNote: "macOS 보안 예외는 공식 배포처에서 다운로드한 파일에만 허용해 줘.",
+    installTitle: '설치 방법',
+    macStep1: 'DMG 파일 열기 → 앱을 응용 프로그램 폴더로 이동',
+    macStep2: '실행이 차단된 경우: 시스템 설정 → 개인정보 보호 및 보안 → ‘그래도 열기’ 선택',
+    macStep3: '입력 모니터링 권한 허용 후 앱 재실행',
+    winStep1: 'EXE 설치 파일 다운로드',
+    winStep2: '설치 파일 실행 후 화면 안내에 따라 설치',
+    winStep3: '설치 완료 후 프로그램 실행',
+    securityNote: 'macOS 보안 예외는 공식 배포처에서 받은 파일에 한해 허용',
 
-    guideTitle: "자세한 사용 설명서",
-    guideDesc: "처음 설치하는 방법부터 숨겨진 기능까지 자세하게 소개했어.",
-    guideNote: "중국어·일본어 상세 설명서는 아직 준비 중이야.",
+    guideTitle: '자세한 사용 설명서',
+    guideDesc: '설치부터 숨겨진 기능까지 자세히 확인하기',
 
-    newsHeading: "소식!",
-    newsTitle: "뚝딱감자 신상 이모티콘 3탄 출시!",
-    newsDesc: "새로운 이모티콘도 구경해 봐!",
-    newsButton: "3탄 보러가기 ↗",
+    newsHeading: '소식!',
+    newsTitle: '뚝딱감자 신상 이모티콘 3탄 출시!',
+    newsDesc: '새로운 이모티콘도 구경해 봐!',
+    newsButton: '3탄 보러가기 ↗',
 
-    copyright: "뚝딱감자 캐릭터와 창작물의 무단 복제·수정·재배포·상업적 이용을 금지합니다.",
-    allReleases: "전체 버전 보기"
+    copyright: '뚝딱감자 캐릭터와 창작물의 무단 복제·수정·재배포·상업적 이용을 금지합니다.',
+    allReleases: '전체 버전 보기'
   },
 
   en: {
-    heroTitle: "Tuktakpotato Desktop Pet — Free Download",
-    heroSubtitle: "Spend time with Tuktakpotato on your computer!",
-    heroDesc: "A little desktop friend you can type, pet, and focus with!",
-    macDownload: "Download for macOS",
-    winDownload: "Download for Windows",
+    heroTitle: 'Tuktakpotato Desktop Pet — Free Download',
+    heroSubtitle: 'Spend time with Tuktakpotato on your computer!',
+    heroDesc: 'A little desktop friend you can type, pet, and focus with!',
+    macDownload: 'Download for macOS',
+    winDownload: 'Download for Windows',
 
-    featureTitle: "What can we do together?",
-    featureDesc: "Discover new reactions as you spend time together!",
+    featureTitle: 'What can we do together?',
+    featureDesc: 'Discover new reactions as you spend time together!',
 
-    f1Title: "Typing reactions",
-    f1Desc: "Tuktakpotato moves along as you type.",
-    f2Title: "Petting",
-    f2Desc: "Hold your right mouse button and gently rub your potato.",
-    f3Title: "Focus timer",
-    f3Desc: "Stay focused together for 1–60 minutes.",
-    f4Title: "Unlock animations & tools",
-    f4Desc: "Unlock new animations and tools as time goes by.",
-    f5Title: "Daily quotes",
-    f5Desc: "A little message from your potato every day.",
-    f6Title: "Activity records",
-    f6Desc: "Track your petting and focus time.",
+    f1Title: 'Typing reactions',
+    f1Desc: 'Tuktakpotato moves along as you type.',
+    f2Title: 'Petting',
+    f2Desc: 'Hold your right mouse button and gently rub your potato.',
+    f3Title: 'Focus timer',
+    f3Desc: 'Stay focused together for 1–60 minutes.',
+    f4Title: 'Unlock animations & tools',
+    f4Desc: 'Unlock new animations and tools as time goes by.',
+    f5Title: 'Daily quotes',
+    f5Desc: 'A little message from your potato every day.',
+    f6Title: 'Activity records',
+    f6Desc: 'Track your petting and focus time.',
 
-    installTitle: "How to install",
-    macStep1: "Open the DMG and drag the app into Applications.",
-    macStep2: "If blocked, go to System Settings → Privacy & Security → Open Anyway.",
-    macStep3: "Allow Input Monitoring and restart the app.",
-    winStep1: "Download the EXE installer.",
-    winStep2: "Run it and follow the setup instructions.",
-    winStep3: "Launch the app when installation finishes.",
-    securityNote: "Only bypass macOS security warnings for files from the official download page.",
+    installTitle: 'How to install',
+    macStep1: 'Open DMG → Move app to Applications',
+    macStep2: 'If blocked: System Settings → Privacy & Security → Open Anyway',
+    macStep3: 'Allow Input Monitoring → Restart the app',
+    winStep1: 'Download the EXE installer',
+    winStep2: 'Run installer → Follow setup instructions',
+    winStep3: 'Launch the app after installation',
+    securityNote: 'Only allow macOS security exceptions for official downloads',
 
-    guideTitle: "Detailed user guides",
-    guideDesc: "From installation to hidden features, it is all here.",
-    guideNote: "Full Chinese and Japanese guides are still being prepared.",
+    guideTitle: 'Detailed user guides',
+    guideDesc: 'From installation to hidden features, it is all here.',
 
-    newsHeading: "News!",
-    newsTitle: "Tuktakpotato Emoticon Pack 3 is out!",
-    newsDesc: "Come take a look at the newest emoticons!",
-    newsButton: "Explore Pack 3 ↗",
+    newsHeading: 'News!',
+    newsTitle: 'Tuktakpotato Emoticon Pack 3 is out!',
+    newsDesc: 'Come take a look at the newest emoticons!',
+    newsButton: 'Explore Pack 3 ↗',
 
-    copyright: "Unauthorized copying, modification, redistribution, and commercial use of Tuktakpotato creative assets are prohibited.",
-    allReleases: "All releases"
+    copyright: 'Unauthorized copying, modification, redistribution, and commercial use of Tuktakpotato creative assets are prohibited.',
+    allReleases: 'All releases'
   },
 
   zh: {
-    heroTitle: "嘟哒土豆桌面宠物 免费下载",
-    heroSubtitle: "在电脑上和嘟哒土豆一起玩吧！",
-    heroDesc: "可以陪你打字、互动和专注的小小桌面伙伴！",
-    macDownload: "下载 macOS 版",
-    winDownload: "下载 Windows 版",
+    heroTitle: '嘟哒土豆桌面宠物 免费下载',
+    heroSubtitle: '在电脑上和嘟哒土豆一起玩吧！',
+    heroDesc: '可以陪你打字、互动和专注的小小桌面伙伴！',
+    macDownload: '下载 macOS 版',
+    winDownload: '下载 Windows 版',
 
-    featureTitle: "和嘟哒土豆一起做什么？",
-    featureDesc: "相处越久，就能发现更多有趣的反应！",
+    featureTitle: '和嘟哒土豆一起做什么？',
+    featureDesc: '相处越久，就能发现更多有趣的反应！',
 
-    f1Title: "打字反应",
-    f1Desc: "打字时嘟哒土豆也会动起来！",
-    f2Title: "摸摸互动",
-    f2Desc: "按住鼠标右键，轻轻移动来摸摸它。",
-    f3Title: "专注计时器",
-    f3Desc: "一起专注 1 至 60 分钟。",
-    f4Title: "解锁动作和道具",
-    f4Desc: "相处越久，解锁更多动作和道具。",
-    f5Title: "每日一句",
-    f5Desc: "每天收到小土豆的一句话。",
-    f6Title: "活动记录",
-    f6Desc: "记录摸摸和专注的时间。",
+    f1Title: '打字反应',
+    f1Desc: '打字时嘟哒土豆也会动起来！',
+    f2Title: '摸摸互动',
+    f2Desc: '按住鼠标右键，轻轻移动来摸摸它。',
+    f3Title: '专注计时器',
+    f3Desc: '一起专注 1 至 60 分钟。',
+    f4Title: '解锁动作和道具',
+    f4Desc: '相处越久，解锁更多动作和道具。',
+    f5Title: '每日一句',
+    f5Desc: '每天收到小土豆的一句话。',
+    f6Title: '活动记录',
+    f6Desc: '记录摸摸和专注的时间。',
 
-    installTitle: "安装方法",
-    macStep1: "打开 DMG，将应用拖入“应用程序”文件夹。",
-    macStep2: "若被阻止，请前往“系统设置 → 隐私与安全性”选择“仍要打开”。",
-    macStep3: "允许输入监控权限，然后重启应用。",
-    winStep1: "下载 EXE 安装文件。",
-    winStep2: "运行并按照屏幕上的说明安装。",
-    winStep3: "安装完成后启动应用。",
-    securityNote: "仅对从官方页面下载的文件解除 macOS 安全限制。",
+    installTitle: '安装方法',
+    macStep1: '打开 DMG → 将应用移至“应用程序”文件夹',
+    macStep2: '若被阻止：系统设置 → 隐私与安全性 → 仍要打开',
+    macStep3: '允许输入监控权限 → 重新启动应用',
+    winStep1: '下载 EXE 安装文件',
+    winStep2: '运行安装程序 → 按照屏幕提示安装',
+    winStep3: '安装完成后启动应用',
+    securityNote: '仅对官方来源的文件允许 macOS 安全例外',
 
-    guideTitle: "详细使用说明",
-    guideDesc: "从安装方法到隐藏功能，查看完整说明。",
-    guideNote: "简体中文和日语的完整版说明仍在准备中。",
+    guideTitle: '详细使用说明',
+    guideDesc: '从安装方法到隐藏功能，查看完整说明。',
 
-    newsHeading: "最新消息！",
-    newsTitle: "嘟哒土豆表情包第 3 弹上线啦！",
-    newsDesc: "快来看看新表情包！",
-    newsButton: "查看第 3 弹 ↗",
+    newsHeading: '最新消息！',
+    newsTitle: '嘟哒土豆表情包第 3 弹上线啦！',
+    newsDesc: '快来看看新表情包！',
+    newsButton: '查看第 3 弹 ↗',
 
-    copyright: "未经授权，禁止复制、修改、重新分发或商业使用嘟哒土豆的原创素材。",
-    allReleases: "查看所有版本"
+    copyright: '未经授权，禁止复制、修改、重新分发或商业使用嘟哒土豆的原创素材。',
+    allReleases: '查看所有版本'
   },
 
   ja: {
-    heroTitle: "トゥクタクポテト デスクトップペット 無料配布",
-    heroSubtitle: "パソコンでトゥクタクポテトと一緒に過ごそう！",
-    heroDesc: "タイピングしたり、なでたり、一緒に集中できる小さな友だち！",
-    macDownload: "macOS版をダウンロード",
-    winDownload: "Windows版をダウンロード",
+    heroTitle: 'トゥクタクポテト デスクトップペット 無料配布',
+    heroSubtitle: 'パソコンでトゥクタクポテトと一緒に過ごそう！',
+    heroDesc: 'タイピングしたり、なでたり、一緒に集中できる小さな友だち！',
+    macDownload: 'macOS版をダウンロード',
+    winDownload: 'Windows版をダウンロード',
 
-    featureTitle: "一緒に何をしよう？",
-    featureDesc: "一緒に過ごすほど、新しい反応を発見できるよ！",
+    featureTitle: '一緒に何をしよう？',
+    featureDesc: '一緒に過ごすほど、新しい反応を発見できるよ！',
 
-    f1Title: "タイピング反応",
-    f1Desc: "タイピングすると一緒に動くよ！",
-    f2Title: "なでなで",
-    f2Desc: "右クリックを押したまま、やさしくなでてね。",
-    f3Title: "集中タイマー",
-    f3Desc: "1〜60分、一緒に集中しよう。",
-    f4Title: "動きと道具を解放",
-    f4Desc: "一緒に過ごすと、新しい動きや道具が開放されるよ。",
-    f5Title: "今日のひとこと",
-    f5Desc: "毎日ポテトからメッセージが届くよ。",
-    f6Title: "活動記録",
-    f6Desc: "なでなでや集中時間を記録できるよ。",
+    f1Title: 'タイピング反応',
+    f1Desc: 'タイピングすると一緒に動くよ！',
+    f2Title: 'なでなで',
+    f2Desc: '右クリックを押したまま、やさしくなでてね。',
+    f3Title: '集中タイマー',
+    f3Desc: '1〜60分、一緒に集中しよう。',
+    f4Title: '動きと道具を解放',
+    f4Desc: '一緒に過ごすと、新しい動きや道具が開放されるよ。',
+    f5Title: '今日のひとこと',
+    f5Desc: '毎日ポテトからメッセージが届くよ。',
+    f6Title: '活動記録',
+    f6Desc: 'なでなでや集中時間を記録できるよ。',
 
-    installTitle: "インストール方法",
-    macStep1: "DMGを開き、アプリを「アプリケーション」に移動してね。",
-    macStep2: "ブロックされたら「システム設定 → プライバシーとセキュリティ → このまま開く」を選んでね。",
-    macStep3: "入力監視を許可して、アプリを再起動してね。",
-    winStep1: "EXEインストーラーをダウンロード。",
-    winStep2: "起動して画面の案内に従ってね。",
-    winStep3: "インストール後にアプリを起動してね。",
-    securityNote: "macOSのセキュリティ制限を解除するのは公式配布ファイルだけにしてね。",
+    installTitle: 'インストール方法',
+    macStep1: 'DMGを開く → アプリを「アプリケーション」に移動',
+    macStep2: 'ブロック時：システム設定 → プライバシーとセキュリティ → このまま開く',
+    macStep3: '入力監視を許可 → アプリを再起動',
+    winStep1: 'EXEインストーラーをダウンロード',
+    winStep2: 'インストーラーを実行 → 画面の案内に従ってインストール',
+    winStep3: 'インストール完了後にアプリを起動',
+    securityNote: 'macOSのセキュリティ例外は公式配布ファイルのみに許可',
 
-    guideTitle: "詳しい使い方",
-    guideDesc: "インストールから隠し機能まで詳しく紹介しているよ。",
-    guideNote: "中国語（簡体字）と日本語の完全版ガイドは準備中です。",
+    guideTitle: '詳しい使い方',
+    guideDesc: 'インストールから隠し機能まで詳しく紹介しているよ。',
 
-    newsHeading: "お知らせ！",
-    newsTitle: "トゥクタクポテト新作絵文字第3弾が登場！",
-    newsDesc: "新作絵文字もぜひチェックしてね！",
-    newsButton: "第3弾を見る ↗",
+    newsHeading: 'お知らせ！',
+    newsTitle: 'トゥクタクポテト新作絵文字第3弾が登場！',
+    newsDesc: '新作絵文字もぜひチェックしてね！',
+    newsButton: '第3弾を見る ↗',
 
-    copyright: "オリジナル素材の無断複製・改変・再配布・商用利用は禁止されています。",
-    allReleases: "すべてのリリースを見る"
+    copyright: 'オリジナル素材の無断複製・改変・再配布・商用利用は禁止されています。',
+    allReleases: 'すべてのリリースを見る'
   }
 };
 
-/* LANGUAGE SWITCHING */
+/* LANGUAGE SWITCHER */
 
-const selector = document.getElementById("language");
+const selector = document.getElementById('language');
 
 function setLanguage(lang) {
   const values = copy[lang] || copy.ko;
 
   document.documentElement.lang =
-    lang === "zh" ? "zh-CN" : lang;
+    lang === 'zh' ? 'zh-CN' : lang;
 
   document.title = values.heroTitle;
 
@@ -1054,21 +1014,21 @@ function setLanguage(lang) {
   selector.value = lang;
 }
 
-selector.addEventListener("change", (event) => {
+selector.addEventListener('change', event => {
   setLanguage(event.target.value);
 });
 
-/* DEFAULT LANGUAGE: KOREAN */
+/* DEFAULT: KOREAN */
 
-setLanguage("ko");
+setLanguage('ko');
 
-/* LOGO IMAGE FALLBACK */
+/* LOGO FALLBACK */
 
-document.getElementById("siteLogo").addEventListener(
-  "error",
+document.getElementById('siteLogo').addEventListener(
+  'error',
   function () {
-    this.style.display = "none";
-    document.getElementById("logoFallback").style.display = "block";
+    this.style.display = 'none';
+    document.getElementById('logoFallback').style.display = 'block';
   }
 );
 
