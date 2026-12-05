@@ -1,36 +1,642 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#fff8ec">
-<meta name="description" content="Official Tuktakpotato Desktop Pet downloads for macOS and Windows.">
-<title>Tuktakpotato Desktop Pet — Official Download</title>
-<style>
-:root{font-family:-apple-system,BlinkMacSystemFont,"Noto Sans KR","Segoe UI",sans-serif;color:#463729;background:#fff8ec}*{box-sizing:border-box}body{margin:0;line-height:1.7}a{color:inherit}.wrap{max-width:1050px;margin:auto;padding:0 25px}.top{display:flex;align-items:center;justify-content:space-between;padding:23px 0}.brand{font-weight:850;text-decoration:none;font-size:1.12rem;letter-spacing:-.03em}.switch{display:flex;align-items:center;gap:9px}.switch label{font-size:.85rem;color:#77614a}.switch select{font:inherit;border:1px solid #e1d2bb;background:#fff;padding:8px 13px;border-radius:10px;color:#4b3825;cursor:pointer}.hero{text-align:center;padding:80px 0 62px}.eyebrow{font-size:.85rem;font-weight:800;color:#996929;letter-spacing:.1em;text-transform:uppercase}.hero h1{font-size:clamp(2.3rem,6.1vw,4.6rem);line-height:1.2;letter-spacing:-.05em;margin:17px 0}.hero p{max-width:660px;margin:0 auto 28px;color:#786854;font-size:1.09rem}.pill{display:inline-block;background:#fff;border:1px solid #ead9be;border-radius:99px;padding:5px 15px;font-size:.8rem;font-weight:750}.downloads{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:29px}.download{display:flex;gap:13px;align-items:center;justify-content:center;text-align:left;min-width:225px;background:#f3bc69;border:1px solid #eab05b;color:#3f2c18;text-decoration:none;border-radius:18px;padding:17px 24px;box-shadow:0 7px 17px #76582a14;transition:transform .2s,background .2s}.download:hover{background:#e9ae52;transform:translateY(-2px)}.download .mark{font-size:1.8rem}.download strong{display:block;font-size:1rem}.download small{display:block;font-size:.75rem;opacity:.8}.section{background:#fff;border:1px solid #f0e4d4;border-radius:22px;padding:35px;margin:25px 0;box-shadow:0 8px 30px #8f73420a}.section h2{margin:0 0 10px;font-size:1.5rem;letter-spacing:-.03em}.muted{color:#806b53}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:21px}.feature{background:#fff9f0;border:1px solid #efe1cc;border-radius:15px;padding:19px}.feature .emoji{font-size:1.5rem}.feature h3{font-size:.98rem;margin:6px 0 4px}.feature p{font-size:.88rem;margin:0;color:#776451}.steps{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:17px}.steps h3{margin:0 0 8px}.steps ol{padding-left:20px;margin:0;color:#665544}.steps li{margin-bottom:7px}.guides{display:flex;gap:12px;flex-wrap:wrap;margin-top:15px}.guide{padding:11px 16px;border-radius:12px;border:1px solid #ddc7a6;text-decoration:none;font-weight:750;background:#fff8e9}.guide:hover{background:#f9eaca}.note{font-size:.85rem;color:#7b6244;padding-top:12px}.footer{text-align:center;color:#8c7c68;font-size:.8rem;padding:32px 0 58px}.footer a{text-decoration:underline}section{scroll-margin-top:15px}@media(max-width:690px){.hero{padding:44px 0}.section{padding:24px}.cards,.steps{grid-template-columns:1fr}.download{width:100%}.top{padding:15px 0}.brand{font-size:.95rem}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>뚝딱감자 데스크탑 펫 무료배포</title>
+  <meta name="description" content="컴퓨터에서 뚝딱감자와 함께 해봐! 공식 데스크탑 펫 무료배포 페이지" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      background: #fffaf2;
+      color: #4a3625;
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1100px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 250, 242, 0.88);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid #f0e2ca;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 18px;
+      color: #6d4d2f;
+    }
+
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .lang-btn {
+      border: 1px solid #e7d3b2;
+      background: #fff;
+      color: #6b4d33;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .lang-btn:hover,
+    .lang-btn.active {
+      background: #f5d59b;
+      border-color: #f5d59b;
+      color: #53371d;
+    }
+
+    .hero {
+      padding: 56px 0 32px;
+    }
+
+    .hero-card {
+      background: linear-gradient(180deg, #fff7eb 0%, #fffefc 100%);
+      border: 1px solid #f1e1c2;
+      border-radius: 28px;
+      padding: 36px;
+      box-shadow: 0 12px 30px rgba(112, 77, 27, 0.08);
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .hero-text h1 {
+      margin: 0 0 14px;
+      font-size: clamp(34px, 5vw, 54px);
+      line-height: 1.15;
+      color: #5c3f24;
+    }
+
+    .hero-text p.sub {
+      margin: 0 0 18px;
+      font-size: clamp(18px, 2vw, 24px);
+      color: #8b6745;
+      font-weight: 700;
+    }
+
+    .hero-text p.desc {
+      margin: 0 0 24px;
+      color: #6c533d;
+      font-size: 16px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0 18px;
+      border-radius: 16px;
+      font-weight: 700;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background: #efb75f;
+      color: #4b3118;
+      box-shadow: 0 8px 18px rgba(239, 183, 95, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      background: #ebb04f;
+    }
+
+    .btn-secondary {
+      background: #fff;
+      border: 1px solid #ebd8b5;
+      color: #65452a;
+    }
+
+    .btn-secondary:hover {
+      background: #fff7ea;
+    }
+
+    .hero-note {
+      font-size: 13px;
+      color: #8d7358;
+    }
+
+    .hero-image-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .hero-image {
+      width: 100%;
+      max-width: 380px;
+      background: #fff;
+      border: 1px solid #f0e2c7;
+      border-radius: 28px;
+      padding: 16px;
+      box-shadow: 0 12px 26px rgba(94, 63, 36, 0.08);
+    }
+
+    .section {
+      padding: 22px 0;
+    }
+
+    .section-title {
+      margin: 0 0 16px;
+      font-size: 28px;
+      color: #5d3d21;
+    }
+
+    .banner-card,
+    .panel {
+      background: #fff;
+      border: 1px solid #f0e2ca;
+      border-radius: 24px;
+      padding: 22px;
+      box-shadow: 0 8px 20px rgba(94, 63, 36, 0.05);
+    }
+
+    .banner-image {
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid #f0e2ca;
+      background: #fff7ea;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .feature-card {
+      background: #fff;
+      border: 1px solid #f0e2ca;
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: 0 8px 20px rgba(94, 63, 36, 0.05);
+    }
+
+    .feature-card .icon {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .feature-card h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      color: #5d3d21;
+    }
+
+    .feature-card p {
+      margin: 0;
+      color: #735941;
+      font-size: 15px;
+    }
+
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .guide-card {
+      background: #fffdf9;
+      border: 1px solid #f0e2ca;
+      border-radius: 22px;
+      padding: 20px;
+    }
+
+    .guide-card h3 {
+      margin: 0 0 8px;
+      color: #5d3d21;
+    }
+
+    .guide-card p {
+      margin: 0 0 14px;
+      color: #735941;
+    }
+
+    .news-card {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 18px;
+      align-items: center;
+      background: linear-gradient(135deg, #fff1cd 0%, #fff8eb 100%);
+      border: 1px solid #f0ddb7;
+      border-radius: 24px;
+      padding: 22px;
+    }
+
+    .news-card h3 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      color: #5d3d21;
+    }
+
+    .news-card p {
+      margin: 0;
+      color: #735941;
+    }
+
+    .sns-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .sns-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 16px;
+      border-radius: 14px;
+      background: #fff;
+      border: 1px solid #ecd8b6;
+      color: #624428;
+      font-weight: 700;
+    }
+
+    .sns-link:hover {
+      background: #fff6e8;
+    }
+
+    footer {
+      padding: 36px 0 60px;
+      text-align: center;
+      color: #8a7157;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-card {
+        grid-template-columns: 1fr;
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .topbar-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .hero-card {
+        padding: 24px;
+      }
+
+      .features-grid,
+      .guide-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-text h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
 </head>
 <body>
-<div class="wrap">
-<header class="top"><a class="brand" href="./">🥔 Tuktakpotato</a><div class="switch"><label for="language" id="languageLabel">언어</label><select id="language" aria-label="Language"><option value="ko">한국어</option><option value="en">English</option><option value="zh">简体中文</option><option value="ja">日本語</option></select></div></header>
-<main>
-<section class="hero"><div class="eyebrow" id="eyebrow">OFFICIAL DESKTOP PET</div><h1 id="heroTitle">내 컴퓨터에 작은 감자가<br>살기 시작했어! 🥔</h1><p id="heroDesc">타이핑에 반응하고, 쓰다듬으면 귀여운 모습을 보여주고, 집중할 때 함께해 주는 작은 감자 친구!</p><span class="pill" id="pill">무료 · macOS &amp; Windows</span><div class="downloads"><a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.dmg"><span class="mark">🍎</span><span><strong id="macDownload">macOS 다운로드</strong><small>DMG</small></span></a><a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.exe"><span class="mark">🖥️</span><span><strong id="winDownload">Windows 다운로드</strong><small>EXE</small></span></a></div></section>
-<section class="section"><h2 id="featureTitle">✨ 이런 걸 할 수 있어!</h2><p class="muted" id="featureDesc">뚝딱감자와 함께 시간을 보내며 새로운 반응을 발견해 봐.</p><div class="cards"><div class="feature"><div class="emoji">⌨️</div><h3 id="f1Title">타이핑 반응</h3><p id="f1Desc">다른 프로그램에서 글을 입력해도 함께 움직여.</p></div><div class="feature"><div class="emoji">❤️</div><h3 id="f2Title">쓰다듬기</h3><p id="f2Desc">마우스 오른쪽 버튼을 누르고 문질러 봐!</p></div><div class="feature"><div class="emoji">⏰</div><h3 id="f3Title">집중 타이머</h3><p id="f3Desc">1~60분 동안 작은 감자와 함께 집중해.</p></div><div class="feature"><div class="emoji">🎬</div><h3 id="f4Title">잠금 해제</h3><p id="f4Desc">함께한 시간이 쌓이면 새로운 동작과 도구가 열려.</p></div><div class="feature"><div class="emoji">💬</div><h3 id="f5Title">오늘의 한마디</h3><p id="f5Desc">매일 한 문장씩, 총 100개의 이야기를 만나 봐.</p></div><div class="feature"><div class="emoji">📊</div><h3 id="f6Title">사용 기록</h3><p id="f6Desc">쓰다듬기와 집중 시간을 내 컴퓨터에 기록해.</p></div></div></section>
-<section class="section"><h2 id="installTitle">📥 설치 방법</h2><p class="muted" id="installIntro">운영체제에 맞는 설치 파일을 다운로드한 뒤 아래 순서를 따라 줘.</p><div class="steps"><div><h3>🍎 macOS</h3><ol><li id="macStep1">DMG를 열고 앱을 응용 프로그램 폴더로 옮겨 줘.</li><li id="macStep2">차단되면 시스템 설정 → 개인정보 보호 및 보안에서 '그래도 열기'를 선택해 줘.</li><li id="macStep3">타이핑 반응을 위해 입력 모니터링 권한을 허용하고 앱을 다시 시작해 줘.</li></ol></div><div><h3>🖥️ Windows</h3><ol><li id="winStep1">EXE 설치 파일을 다운로드해 줘.</li><li id="winStep2">실행한 뒤 화면의 설치 안내를 따라 줘.</li><li id="winStep3">설치가 끝나면 뚝딱감자를 실행해 줘.</li></ol></div></div><p class="note" id="securityNote">macOS의 보안 예외는 공식 배포처에서 받은 파일에만 허용해 줘.</p></section>
-<section class="section"><h2 id="guideTitle">📖 자세한 사용 설명서</h2><p class="muted" id="guideDesc">설치 권한, 전체 기능, FAQ와 기록 초기화 방법까지 자세하게 정리했어.</p><div class="guides"><a class="guide" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/blob/main/USER_GUIDE_KO.md">🇰🇷 한국어 설명서</a><a class="guide" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/blob/main/USER_GUIDE_EN.md">🇺🇸 English Guide</a></div><p class="note" id="guideNote">중국어·일본어 상세 설명서는 아직 준비되지 않았어. 현재는 한국어·영어 설명서를 이용해 줘.</p></section>
-</main><footer class="footer"><p>© 2026 Guidang. All rights reserved.</p><p id="copyright">캐릭터 및 창작물의 무단 복제·수정·재배포·상업적 이용을 금지합니다.</p><p><a href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases" id="releaseLink">전체 버전 보기</a></p></footer>
-</div>
-<script>
-const strings={
-ko:{languageLabel:'언어',heroTitle:'내 컴퓨터에 작은 감자가<br>살기 시작했어! 🥔',heroDesc:'타이핑에 반응하고, 쓰다듬으면 귀여운 모습을 보여주고, 집중할 때 함께해 주는 작은 감자 친구!',pill:'무료 · macOS & Windows',macDownload:'macOS 다운로드',winDownload:'Windows 다운로드',featureTitle:'✨ 이런 걸 할 수 있어!',featureDesc:'뚝딱감자와 함께 시간을 보내며 새로운 반응을 발견해 봐.',f1Title:'타이핑 반응',f1Desc:'다른 프로그램에서 글을 입력해도 함께 움직여.',f2Title:'쓰다듬기',f2Desc:'마우스 오른쪽 버튼을 누르고 문질러 봐!',f3Title:'집중 타이머',f3Desc:'1~60분 동안 작은 감자와 함께 집중해.',f4Title:'잠금 해제',f4Desc:'함께한 시간이 쌓이면 새로운 동작과 도구가 열려.',f5Title:'오늘의 한마디',f5Desc:'매일 한 문장씩, 총 100개의 이야기를 만나 봐.',f6Title:'사용 기록',f6Desc:'쓰다듬기와 집중 시간을 내 컴퓨터에 기록해.',installTitle:'📥 설치 방법',installIntro:'운영체제에 맞는 설치 파일을 다운로드한 뒤 아래 순서를 따라 줘.',macStep1:'DMG를 열고 앱을 응용 프로그램 폴더로 옮겨 줘.',macStep2:"차단되면 시스템 설정 → 개인정보 보호 및 보안에서 ‘그래도 열기’를 선택해 줘.",macStep3:'타이핑 반응을 위해 입력 모니터링 권한을 허용하고 앱을 다시 시작해 줘.',winStep1:'EXE 설치 파일을 다운로드해 줘.',winStep2:'실행한 뒤 화면의 설치 안내를 따라 줘.',winStep3:'설치가 끝나면 뚝딱감자를 실행해 줘.',securityNote:'macOS의 보안 예외는 공식 배포처에서 받은 파일에만 허용해 줘.',guideTitle:'📖 자세한 사용 설명서',guideDesc:'설치 권한, 전체 기능, FAQ와 기록 초기화 방법까지 자세하게 정리했어.',guideNote:'중국어·일본어 상세 설명서는 아직 준비되지 않았어. 현재는 한국어·영어 설명서를 이용해 줘.',copyright:'캐릭터 및 창작물의 무단 복제·수정·재배포·상업적 이용을 금지합니다.',releaseLink:'전체 버전 보기'},
-en:{languageLabel:'Language',heroTitle:'A little potato has moved<br>into your computer! 🥔',heroDesc:'A tiny desktop friend who reacts when you type, loves being petted, and keeps you company while you focus.',pill:'Free · macOS & Windows',macDownload:'Download for macOS',winDownload:'Download for Windows',featureTitle:'✨ What can you do?',featureDesc:'Spend time with Tuktakpotato and discover new reactions.',f1Title:'Typing reactions',f1Desc:'Your potato reacts while you type in other apps.',f2Title:'Petting',f2Desc:'Hold the right mouse button and gently rub your potato!',f3Title:'Focus timer',f3Desc:'Focus together for 1 to 60 minutes.',f4Title:'Unlockables',f4Desc:'Unlock more animations and tools as you spend time together.',f5Title:'Daily quotes',f5Desc:'Discover 100 little messages, one day at a time.',f6Title:'Activity records',f6Desc:'Keep your focus and petting records on your computer.',installTitle:'📥 How to install',installIntro:'Download the file for your operating system and follow the steps below.',macStep1:'Open the DMG and move the app to Applications.',macStep2:'If blocked, open System Settings → Privacy & Security and choose Open Anyway.',macStep3:'Enable Input Monitoring for typing reactions, then restart the app.',winStep1:'Download the EXE installer.',winStep2:'Run it and follow the on-screen installation instructions.',winStep3:'Launch Tuktakpotato when installation finishes.',securityNote:'Only override macOS security warnings for files downloaded from the official release page.',guideTitle:'📖 Full user guides',guideDesc:'Read detailed instructions for permissions, features, FAQs, and resetting records.',guideNote:'Full Simplified Chinese and Japanese guides are not available yet. Please use the Korean or English guide.',copyright:'Unauthorized reproduction, modification, redistribution, and commercial use of original assets are prohibited.',releaseLink:'View all releases'},
-zh:{languageLabel:'语言',heroTitle:'一颗小土豆<br>住进你的电脑啦！🥔',heroDesc:'会随着打字做出反应，喜欢被抚摸，还能在你专注学习和工作时陪伴你的小土豆！',pill:'免费下载 · macOS & Windows',macDownload:'下载 macOS 版',winDownload:'下载 Windows 版',featureTitle:'✨ 可以做些什么？',featureDesc:'和嘟哒土豆一起度过时光，发现更多有趣的反应。',f1Title:'打字反应',f1Desc:'在其他应用中打字时，小土豆也会动起来。',f2Title:'抚摸互动',f2Desc:'按住鼠标右键，在小土豆身上轻轻移动！',f3Title:'专注计时器',f3Desc:'设置 1 至 60 分钟，和小土豆一起专注。',f4Title:'解锁新内容',f4Desc:'相处越久，就能解锁更多动作和道具。',f5Title:'每日一句',f5Desc:'每天发现一句小留言，共有 100 句。',f6Title:'活动记录',f6Desc:'专注与抚摸记录保存在自己的电脑中。',installTitle:'📥 安装方法',installIntro:'下载适合你操作系统的安装文件，并按照以下步骤操作。',macStep1:'打开 DMG 文件，将应用拖入“应用程序”文件夹。',macStep2:'如果被拦截，请前往“系统设置 → 隐私与安全性”，选择“仍要打开”。',macStep3:'允许“输入监控”权限以启用打字反应，然后重新启动应用。',winStep1:'下载 EXE 安装程序。',winStep2:'运行安装程序，并按照屏幕提示完成安装。',winStep3:'安装完成后启动 Tuktakpotato。',securityNote:'只有确认文件来自官方发布页面时，才允许 macOS 绕过安全警告。',guideTitle:'📖 详细使用指南',guideDesc:'查看权限设置、全部功能、常见问题与记录重置方法。',guideNote:'简体中文和日语完整版指南尚未发布，目前可查看韩语或英语指南。',copyright:'未经授权，禁止复制、修改、重新分发或商业使用原创角色及素材。',releaseLink:'查看所有版本'},
-ja:{languageLabel:'言語',heroTitle:'小さなじゃがいもが<br>パソコンにやってきた！🥔',heroDesc:'タイピングに反応して、なでるとかわいい動きを見せてくれる、集中時間のおともになる小さな友だち！',pill:'無料 · macOS & Windows',macDownload:'macOS版をダウンロード',winDownload:'Windows版をダウンロード',featureTitle:'✨ できること',featureDesc:'Tuktakpotatoと過ごしながら、いろいろな反応を見つけよう。',f1Title:'タイピング反応',f1Desc:'ほかのアプリで文字を入力しているときも反応するよ。',f2Title:'なでなで',f2Desc:'マウスの右ボタンを押したまま、やさしく動かしてね。',f3Title:'集中タイマー',f3Desc:'1～60分のタイマーで一緒に集中しよう。',f4Title:'新しい動きの解放',f4Desc:'一緒に過ごすほど、動きやアイテムを解放できるよ。',f5Title:'今日のひとこと',f5Desc:'100種類のメッセージを毎日少しずつ楽しもう。',f6Title:'活動記録',f6Desc:'集中となでなでの記録を自分のパソコンに保存。',installTitle:'📥 インストール方法',installIntro:'お使いのOSに合ったファイルをダウンロードし、以下の手順でインストールしてね。',macStep1:'DMGを開き、アプリを「アプリケーション」フォルダへ移動してね。',macStep2:'ブロックされた場合は「システム設定 → プライバシーとセキュリティ」から「このまま開く」を選択してね。',macStep3:'タイピング反応のために「入力監視」を許可し、アプリを再起動してね。',winStep1:'EXEインストーラーをダウンロードしてね。',winStep2:'起動して、画面に表示される手順に従ってインストールしてね。',winStep3:'インストール後、Tuktakpotatoを起動してね。',securityNote:'macOSのセキュリティ警告を解除するのは、公式配布ページから入手したファイルだけにしてね。',guideTitle:'📖 詳しい使い方',guideDesc:'権限設定、機能、よくある質問、記録のリセット方法を確認できるよ。',guideNote:'中国語（簡体字）と日本語の完全版ガイドは準備中です。現在は韓国語か英語のガイドをご利用ください。',copyright:'オリジナルのキャラクターや素材の無断複製・改変・再配布・商用利用は禁止されています。',releaseLink:'すべてのリリースを見る'}
-};
-const switcher=document.getElementById('language');
-const richKeys=new Set(['heroTitle']);
-function applyLanguage(lang){const dict=strings[lang]||strings.ko;document.documentElement.lang=lang==='zh'?'zh-CN':lang;Object.entries(dict).forEach(([id,value])=>{const node=document.getElementById(id);if(!node)return;if(richKeys.has(id))node.innerHTML=value;else node.textContent=value;});switcher.value=lang;}
-switcher.addEventListener('change',e=>applyLanguage(e.target.value));
-applyLanguage('ko');
-</script>
-</body></html>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">🥔 Tuktakpotato</div>
+      <div class="lang-switch">
+        <button class="lang-btn active" onclick="setLang('ko', this)">한국어</button>
+        <button class="lang-btn" onclick="setLang('en', this)">English</button>
+        <button class="lang-btn" onclick="setLang('zh', this)">简体中文</button>
+        <button class="lang-btn" onclick="setLang('ja', this)">日本語</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <div class="hero-text">
+          <h1 id="heroTitle">뚝딱감자 데스크탑 펫 무료배포</h1>
+          <p class="sub" id="heroSubtitle">컴퓨터에서 뚝딱감자와 함께 해봐!</p>
+          <p class="desc" id="heroDesc">
+            타이핑하고, 쓰다듬고, 함께 집중할 수 있는 작은 데스크탑 친구!
+            뚝딱감자와 함께 귀엽고 즐거운 시간을 보내 보세요.
+          </p>
+
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.dmg" id="macBtn">
+              🍎 macOS 다운로드
+            </a>
+            <a class="btn btn-primary" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.exe" id="winBtn">
+              🖥️ Windows 다운로드
+            </a>
+            <a class="btn btn-secondary" href="./USER_GUIDE_KO.md" id="guideBtn">
+              📖 사용 설명서 보기
+            </a>
+          </div>
+
+          <div class="hero-note" id="heroNote">
+            무료 배포 · macOS / Windows 지원
+          </div>
+        </div>
+
+        <div class="hero-image-wrap">
+          <div class="hero-image">
+            <img src="./assets/hero-potato.png" alt="뚝딱감자 메인 이미지">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title" id="bannerTitle">배너</h2>
+      <div class="banner-card">
+        <div class="banner-image">
+          <img src="./assets/banner-main.png" alt="뚝딱감자 데스크탑 펫 배너">
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title" id="featuresTitle">주요 기능</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="icon">⌨️</div>
+          <h3 id="f1Title">타이핑 반응</h3>
+          <p id="f1Desc">키보드를 입력하면 뚝딱감자가 함께 움직이며 반응해요.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">❤️</div>
+          <h3 id="f2Title">쓰다듬기</h3>
+          <p id="f2Desc">마우스로 문질러 주면 귀여운 반응과 하트를 보여줘요.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">⏰</div>
+          <h3 id="f3Title">집중 타이머</h3>
+          <p id="f3Desc">1분부터 60분까지 함께 집중할 수 있는 타이머를 사용할 수 있어요.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">🎬</div>
+          <h3 id="f4Title">동작 잠금 해제</h3>
+          <p id="f4Desc">함께 보내는 시간이 쌓이면 새로운 동작과 반응이 열려요.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">💬</div>
+          <h3 id="f5Title">오늘의 한마디</h3>
+          <p id="f5Desc">뚝딱감자가 매일 새로운 한마디를 들려줘요.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">🌏</div>
+          <h3 id="f6Title">다국어 지원</h3>
+          <p id="f6Desc">한국어, 영어, 중국어 간체, 일본어를 지원해요.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title" id="guideTitle">설명서</h2>
+      <div class="guide-grid">
+        <div class="guide-card">
+          <h3 id="guideKoTitle">한국어 사용 설명서</h3>
+          <p id="guideKoDesc">설치 방법, 기능 설명, FAQ를 한국어로 확인할 수 있어요.</p>
+          <a class="btn btn-secondary" href="./USER_GUIDE_KO.md" id="guideKoBtn">한국어 설명서 보기</a>
+        </div>
+        <div class="guide-card">
+          <h3 id="guideEnTitle">English User Guide</h3>
+          <p id="guideEnDesc">Installation instructions, features, and FAQs in English.</p>
+          <a class="btn btn-secondary" href="./USER_GUIDE_EN.md" id="guideEnBtn">View English Guide</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title" id="newsSectionTitle">소식!</h2>
+      <div class="news-card">
+        <div>
+          <h3 id="newsTitle">뚝딱감자 신상 이모티콘 3탄 출시!</h3>
+          <p id="newsDesc">새로 나온 이모티콘도 함께 확인해 보세요.</p>
+        </div>
+        <a class="btn btn-primary" href="https://e.kakao.com/t/glitchy-tuktakpotato-2?t_obj=hot_all_item" target="_blank" rel="noopener" id="newsBtn">
+          이모티콘 3탄 보러가기
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title" id="snsTitle">공식 채널</h2>
+      <div class="panel">
+        <div class="sns-list">
+          <a class="sns-link" href="https://www.instagram.com/tuktakpotato/" target="_blank" rel="noopener">Instagram</a>
+          <a class="sns-link" href="https://x.com/tuktakpotato" target="_blank" rel="noopener">X</a>
+          <a class="sns-link" href="https://x.com/tuktakpotato" target="_blank" rel="noopener">Threads</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Guidang. All rights reserved.<br>
+    Tuktakpotato characters, illustrations, animations, and creative assets are protected by copyright.
+  </footer>
+
+  <script>
+    const content = {
+      ko: {
+        heroTitle: "뚝딱감자 데스크탑 펫 무료배포",
+        heroSubtitle: "컴퓨터에서 뚝딱감자와 함께 해봐!",
+        heroDesc: "타이핑하고, 쓰다듬고, 함께 집중할 수 있는 작은 데스크탑 친구! 뚝딱감자와 함께 귀엽고 즐거운 시간을 보내 보세요.",
+        heroNote: "무료 배포 · macOS / Windows 지원",
+        macBtn: "🍎 macOS 다운로드",
+        winBtn: "🖥️ Windows 다운로드",
+        guideBtn: "📖 사용 설명서 보기",
+        bannerTitle: "배너",
+        featuresTitle: "주요 기능",
+        f1Title: "타이핑 반응",
+        f1Desc: "키보드를 입력하면 뚝딱감자가 함께 움직이며 반응해요.",
+        f2Title: "쓰다듬기",
+        f2Desc: "마우스로 문질러 주면 귀여운 반응과 하트를 보여줘요.",
+        f3Title: "집중 타이머",
+        f3Desc: "1분부터 60분까지 함께 집중할 수 있는 타이머를 사용할 수 있어요.",
+        f4Title: "동작 잠금 해제",
+        f4Desc: "함께 보내는 시간이 쌓이면 새로운 동작과 반응이 열려요.",
+        f5Title: "오늘의 한마디",
+        f5Desc: "뚝딱감자가 매일 새로운 한마디를 들려줘요.",
+        f6Title: "다국어 지원",
+        f6Desc: "한국어, 영어, 중국어 간체, 일본어를 지원해요.",
+        guideTitle: "설명서",
+        guideKoTitle: "한국어 사용 설명서",
+        guideKoDesc: "설치 방법, 기능 설명, FAQ를 한국어로 확인할 수 있어요.",
+        guideKoBtn: "한국어 설명서 보기",
+        guideEnTitle: "English User Guide",
+        guideEnDesc: "Installation instructions, features, and FAQs in English.",
+        guideEnBtn: "View English Guide",
+        newsSectionTitle: "소식!",
+        newsTitle: "뚝딱감자 신상 이모티콘 3탄 출시!",
+        newsDesc: "새로 나온 이모티콘도 함께 확인해 보세요.",
+        newsBtn: "이모티콘 3탄 보러가기",
+        snsTitle: "공식 채널"
+      },
+      en: {
+        heroTitle: "Free Download: Tuktakpotato Desktop Pet",
+        heroSubtitle: "Spend time with Tuktakpotato on your computer!",
+        heroDesc: "A cute desktop companion you can type with, pet, and focus together with. Enjoy your time with Tuktakpotato!",
+        heroNote: "Free Distribution · Supports macOS / Windows",
+        macBtn: "🍎 Download for macOS",
+        winBtn: "🖥️ Download for Windows",
+        guideBtn: "📖 View User Guide",
+        bannerTitle: "Banner",
+        featuresTitle: "Key Features",
+        f1Title: "Typing Reactions",
+        f1Desc: "Tuktakpotato reacts while you type.",
+        f2Title: "Petting",
+        f2Desc: "Rub your potato friend with your mouse to see cute reactions.",
+        f3Title: "Focus Timer",
+        f3Desc: "Use a timer from 1 to 60 minutes to focus together.",
+        f4Title: "Unlock Animations",
+        f4Desc: "New animations are unlocked as you spend more time together.",
+        f5Title: "Daily Quotes",
+        f5Desc: "Tuktakpotato shares a new message every day.",
+        f6Title: "Multi-language Support",
+        f6Desc: "Supports Korean, English, Simplified Chinese, and Japanese.",
+        guideTitle: "Guides",
+        guideKoTitle: "Korean User Guide",
+        guideKoDesc: "Read installation instructions, features, and FAQs in Korean.",
+        guideKoBtn: "View Korean Guide",
+        guideEnTitle: "English User Guide",
+        guideEnDesc: "Installation instructions, features, and FAQs in English.",
+        guideEnBtn: "View English Guide",
+        newsSectionTitle: "News!",
+        newsTitle: "New Tuktakpotato Emoticon Pack 3 is out!",
+        newsDesc: "Check out the newest emoticon release too.",
+        newsBtn: "View Emoticon Pack 3",
+        snsTitle: "Official Channels"
+      },
+      zh: {
+        heroTitle: "嘟哒土豆桌面宠物 免费发布",
+        heroSubtitle: "在电脑上和嘟哒土豆一起玩吧！",
+        heroDesc: "一个可以陪你打字、互动和专注的小小桌面伙伴。和嘟哒土豆一起度过可爱又开心的时间吧！",
+        heroNote: "免费发布 · 支持 macOS / Windows",
+        macBtn: "🍎 下载 macOS 版",
+        winBtn: "🖥️ 下载 Windows 版",
+        guideBtn: "📖 查看使用说明",
+        bannerTitle: "横幅",
+        featuresTitle: "主要功能",
+        f1Title: "打字反应",
+        f1Desc: "当你输入键盘时，嘟哒土豆会做出反应。",
+        f2Title: "摸摸互动",
+        f2Desc: "用鼠标轻轻蹭一蹭，就能看到可爱的反应。",
+        f3Title: "专注计时器",
+        f3Desc: "可以使用 1 到 60 分钟的专注计时器。",
+        f4Title: "动作解锁",
+        f4Desc: "一起相处越久，就会解锁更多新动作。",
+        f5Title: "今日一句",
+        f5Desc: "嘟哒土豆每天都会对你说一句话。",
+        f6Title: "多语言支持",
+        f6Desc: "支持韩语、英语、简体中文和日语。",
+        guideTitle: "使用说明",
+        guideKoTitle: "韩语使用说明",
+        guideKoDesc: "可查看韩语版安装方法、功能介绍和 FAQ。",
+        guideKoBtn: "查看韩语说明",
+        guideEnTitle: "English User Guide",
+        guideEnDesc: "Installation instructions, features, and FAQs in English.",
+        guideEnBtn: "View English Guide",
+        newsSectionTitle: "消息！",
+        newsTitle: "嘟哒土豆表情包第 3 弹上线啦！",
+        newsDesc: "也来看看新推出的表情包吧。",
+        newsBtn: "查看表情包第 3 弹",
+        snsTitle: "官方频道"
+      },
+      ja: {
+        heroTitle: "トゥクタクポテト デスクトップペット 無料配布",
+        heroSubtitle: "パソコンでトゥクタクポテトと一緒に過ごそう！",
+        heroDesc: "タイピングしたり、なでたり、一緒に集中できる小さなデスクトップのおともだち。トゥクタクポテトと楽しい時間を過ごしてみてね！",
+        heroNote: "無料配布 · macOS / Windows 対応",
+        macBtn: "🍎 macOS版をダウンロード",
+        winBtn: "🖥️ Windows版をダウンロード",
+        guideBtn: "📖 ガイドを見る",
+        bannerTitle: "バナー",
+        featuresTitle: "主な機能",
+        f1Title: "タイピング反応",
+        f1Desc: "キーボードを入力するとトゥクタクポテトが反応します。",
+        f2Title: "なでる",
+        f2Desc: "マウスでなでると、かわいい反応を見せてくれます。",
+        f3Title: "集中タイマー",
+        f3Desc: "1分から60分までの集中タイマーが使えます。",
+        f4Title: "動作アンロック",
+        f4Desc: "一緒に過ごす時間が増えるほど新しい動作が解放されます。",
+        f5Title: "今日のひとこと",
+        f5Desc: "毎日ひとことメッセージを届けてくれます。",
+        f6Title: "多言語対応",
+        f6Desc: "韓国語、英語、中国語簡体字、日本語に対応しています。",
+        guideTitle: "ガイド",
+        guideKoTitle: "韓国語ガイド",
+        guideKoDesc: "インストール方法、機能説明、FAQを韓国語で確認できます。",
+        guideKoBtn: "韓国語ガイドを見る",
+        guideEnTitle: "English User Guide",
+        guideEnDesc: "Installation instructions, features, and FAQs in English.",
+        guideEnBtn: "View English Guide",
+        newsSectionTitle: "お知らせ！",
+        newsTitle: "トゥクタクポテト新作絵文字第3弾！",
+        newsDesc: "新しく登場した絵文字もチェックしてみてね。",
+        newsBtn: "絵文字第3弾を見る",
+        snsTitle: "公式チャンネル"
+      }
+    };
+
+    function setLang(lang, button) {
+      const t = content[lang];
+      for (const key in t) {
+        const el = document.getElementById(key);
+        if (el) el.textContent = t[key];
+      }
+
+      document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+      if (button) button.classList.add('active');
+
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
