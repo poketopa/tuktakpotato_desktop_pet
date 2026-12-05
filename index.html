@@ -148,33 +148,37 @@ html[lang="ko"] .hero h1 {
   letter-spacing: normal;
 }
 
-/* 2026-12 Mobile banner crop and slightly larger hero text */
-@media (min-width: 701px) {
-  .hero h1 { font-size: clamp(34px, 4.7vw, 52px); }
-  .hero-subtitle { font-size: clamp(23px, 3vw, 33px); }
-}
+
+/* Mobile-only banner image: assets/mobile_banner.png (1440x1440) */
 @media (max-width: 700px) {
   .hero-banner {
     width: 100%;
     aspect-ratio: 1 / 1;
     min-height: 0;
-    padding: 22px 12px 55px;
+    padding: 24px 14px 58px;
   }
   .hero-banner::before {
-    background-position: right center;
+    background-image: url("./assets/mobile_banner.png");
+    background-position: center center;
+    background-size: cover;
   }
   .hero h1 {
-    font-size: clamp(27px, 7vw, 34px);
-    line-height: 1.2;
+    font-size: clamp(29px, 7.6vw, 37px);
+    line-height: 1.16;
   }
   .hero-subtitle {
-    font-size: clamp(20px, 5.5vw, 26px);
-    line-height: 1.25;
-    margin-top: 9px;
+    font-size: clamp(22px, 6vw, 29px);
+    line-height: 1.2;
+    margin-top: 10px;
   }
-  .downloads { margin-top: 16px; }
-  .download { min-height: 53px; }
+  .downloads {
+    margin-top: 18px;
+  }
+  .download {
+    min-height: 56px;
+  }
 }
+
 </style>
 </head>
 <body>
