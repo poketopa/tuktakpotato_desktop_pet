@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#FCFAEB">
-<meta name="description" content="뚝딱감자 데스크탑 펫 무료배포. 컴퓨터에서 뚝딱감자와 함께 해봐!">
+<meta name="description" content="뚝딱감자 데스크탑 펫 무료배포. 나만의 뚝딱감자와 함께 해봐!">
 <title>뚝딱감자 데스크탑 펫 무료배포</title>
 <style>
 :root{--bg:#FCFAEB;--box:#F2EEDB;--accent:#8AA167;--ink:#433b2f;--muted:#736c5f;--line:#d9cba9;--white:#fffdf5;font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg)}
@@ -147,6 +147,34 @@ html[lang="ja"] .hero-subtitle {
 html[lang="ko"] .hero h1 {
   letter-spacing: normal;
 }
+
+/* 2026-12 Mobile banner crop and slightly larger hero text */
+@media (min-width: 701px) {
+  .hero h1 { font-size: clamp(34px, 4.7vw, 52px); }
+  .hero-subtitle { font-size: clamp(23px, 3vw, 33px); }
+}
+@media (max-width: 700px) {
+  .hero-banner {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    min-height: 0;
+    padding: 22px 12px 55px;
+  }
+  .hero-banner::before {
+    background-position: right center;
+  }
+  .hero h1 {
+    font-size: clamp(27px, 7vw, 34px);
+    line-height: 1.2;
+  }
+  .hero-subtitle {
+    font-size: clamp(20px, 5.5vw, 26px);
+    line-height: 1.25;
+    margin-top: 9px;
+  }
+  .downloads { margin-top: 16px; }
+  .download { min-height: 53px; }
+}
 </style>
 </head>
 <body>
@@ -158,7 +186,7 @@ html[lang="ko"] .hero h1 {
 <main>
 <section class="hero"><div class="hero-banner">
   <h1 id="heroTitle">뚝딱감자 데스크탑 펫 무료배포</h1>
-  <p class="hero-subtitle" id="heroSubtitle">컴퓨터에서 뚝딱감자와 함께 해봐!</p>
+  <p class="hero-subtitle" id="heroSubtitle">나만의 뚝딱감자와 함께 해봐!</p>
   <div class="downloads">
     <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.dmg"><span class="symbol" aria-hidden="true">🍎</span><span><span id="macDownload">macOS 다운로드</span><small>DMG</small></span></a>
     <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.exe"><span class="symbol" aria-hidden="true">🖥️</span><span><span id="winDownload">Windows 다운로드</span><small>EXE</small></span></a>
@@ -202,7 +230,7 @@ html[lang="ko"] .hero h1 {
 </div>
 <script>
 const copy={
-ko:{heroTitle:'뚝딱감자 데스크탑 펫 무료배포',heroSubtitle:'컴퓨터에서 뚝딱감자와 함께 해봐!',heroDesc:'',macDownload:'macOS 다운로드',winDownload:'Windows 다운로드',featureTitle:'뚝딱감자랑 뭐 하고 놀까?',featureDesc:'',f1Title:'타이핑 반응',f1Desc:'글을 입력하면 뚝딱감자도 함께 움직여',f2Title:'쓰다듬기',f2Desc:'마우스 오른쪽 버튼을 누르고 살살 문질러 줘',f3Title:'집중 타이머',f3Desc:'1~60분 동안 뚝딱감자와 함께 집중해 봐',f4Title:'동작·도구 해금',f4Desc:'함께 보낸 시간만큼 새로운 동작과 도구가 열려',f5Title:'오늘의 한마디',f5Desc:'하루에 한 번, 뚝딱감자의 한마디를 만나봐',f6Title:'사용 기록',f6Desc:'쓰다듬기 횟수와 집중 시간을 기록해 줘',installTitle:'설치 방법',macStep1:'DMG 파일 열기 → 앱을 응용 프로그램 폴더로 이동',macStep2:'실행이 차단된 경우: 시스템 설정 → 개인정보 보호 및 보안 → ‘그래도 열기’ 선택',macStep3:'입력 모니터링 권한 허용 후 앱 재실행',winStep1:'EXE 설치 파일 다운로드',winStep2:'설치 파일 실행 후 화면 안내에 따라 설치',winStep3:'설치 완료 후 프로그램 실행',securityNote:'macOS 보안 예외는 공식 배포처에서 받은 파일에 한해 허용',guideTitle:'사용설명서',guideBoxTitle:'사용설명서 바로가기',guideDesc:'자세한 사용방법을 확인해 봐!',newsHeading:'소식!',newsTitle:'뚝딱감자 신상 이모티콘 3탄 출시!',newsDesc:'새로운 이모티콘도 구경해 봐!',newsButton:'3탄 보러가기 ↗',copyright:'뚝딱감자 캐릭터와 창작물의 무단 복제·수정·재배포·상업적 이용을 금지합니다.',allReleases:'전체 버전 보기'},
+ko:{heroTitle:'뚝딱감자 데스크탑 펫 무료배포',heroSubtitle:'나만의 뚝딱감자와 함께 해봐!',heroDesc:'',macDownload:'macOS 다운로드',winDownload:'Windows 다운로드',featureTitle:'뚝딱감자랑 뭐 하고 놀까?',featureDesc:'',f1Title:'타이핑 반응',f1Desc:'글을 입력하면 뚝딱감자도 함께 움직여',f2Title:'쓰다듬기',f2Desc:'마우스 오른쪽 버튼을 누르고 살살 문질러 줘',f3Title:'집중 타이머',f3Desc:'1~60분 동안 뚝딱감자와 함께 집중해 봐',f4Title:'동작·도구 해금',f4Desc:'함께 보낸 시간만큼 새로운 동작과 도구가 열려',f5Title:'오늘의 한마디',f5Desc:'하루에 한 번, 뚝딱감자의 한마디를 만나봐',f6Title:'사용 기록',f6Desc:'쓰다듬기 횟수와 집중 시간을 기록해 줘',installTitle:'설치 방법',macStep1:'DMG 파일 열기 → 앱을 응용 프로그램 폴더로 이동',macStep2:'실행이 차단된 경우: 시스템 설정 → 개인정보 보호 및 보안 → ‘그래도 열기’ 선택',macStep3:'입력 모니터링 권한 허용 후 앱 재실행',winStep1:'EXE 설치 파일 다운로드',winStep2:'설치 파일 실행 후 화면 안내에 따라 설치',winStep3:'설치 완료 후 프로그램 실행',securityNote:'macOS 보안 예외는 공식 배포처에서 받은 파일에 한해 허용',guideTitle:'사용설명서',guideBoxTitle:'사용설명서 바로가기',guideDesc:'자세한 사용방법을 확인해 봐!',newsHeading:'소식!',newsTitle:'뚝딱감자 신상 이모티콘 3탄 출시!',newsDesc:'새로운 이모티콘도 구경해 봐!',newsButton:'3탄 보러가기 ↗',copyright:'뚝딱감자 캐릭터와 창작물의 무단 복제·수정·재배포·상업적 이용을 금지합니다.',allReleases:'전체 버전 보기'},
 en:{heroTitle:'Tuktakpotato Desktop Pet — Free Download',heroSubtitle:'Spend time with Tuktakpotato on your computer!',heroDesc:'A little desktop friend you can type, pet, and focus with!',macDownload:'Download for macOS',winDownload:'Download for Windows',featureTitle:'What can we do together?',featureDesc:'Discover new reactions as you spend time together!',f1Title:'Typing reactions',f1Desc:'Tuktakpotato moves along as you type',f2Title:'Petting',f2Desc:'Hold your right mouse button and gently rub your potato',f3Title:'Focus timer',f3Desc:'Stay focused together for 1–60 minutes',f4Title:'Unlock animations & tools',f4Desc:'Unlock new animations and tools as time goes by',f5Title:'Daily quotes',f5Desc:'A little message from your potato every day',f6Title:'Activity records',f6Desc:'Track your petting and focus time',installTitle:'How to install',macStep1:'Open DMG → Move app to Applications',macStep2:'If blocked: System Settings → Privacy & Security → Open Anyway',macStep3:'Allow Input Monitoring → Restart the app',winStep1:'Download the EXE installer',winStep2:'Run installer → Follow setup instructions',winStep3:'Launch the app after installation',securityNote:'Only allow macOS security exceptions for official downloads',guideTitle:'User Guide',guideBoxTitle:'Open User Guides',guideDesc:'Find detailed instructions on how to use Tuktakpotato!',newsHeading:'News!',newsTitle:'Tuktakpotato Emoticon Pack 3 is out!',newsDesc:'Come take a look at the newest emoticons!',newsButton:'Explore Pack 3 ↗',copyright:'Unauthorized copying, modification, redistribution, and commercial use of Tuktakpotato creative assets are prohibited.',allReleases:'All releases'},
 zh:{heroTitle:'嘟哒土豆桌面宠物 免费下载',heroSubtitle:'在电脑上和嘟哒土豆一起玩吧！',heroDesc:'可以陪你打字、互动和专注的小小桌面伙伴！',macDownload:'下载 macOS 版',winDownload:'下载 Windows 版',featureTitle:'和嘟哒土豆一起做什么？',featureDesc:'相处越久，就能发现更多有趣的反应！',f1Title:'打字反应',f1Desc:'打字时嘟哒土豆也会动起来！',f2Title:'摸摸互动',f2Desc:'按住鼠标右键，轻轻移动来摸摸它',f3Title:'专注计时器',f3Desc:'一起专注 1 至 60 分钟',f4Title:'解锁动作和道具',f4Desc:'相处越久，解锁更多动作和道具',f5Title:'每日一句',f5Desc:'每天收到小土豆的一句话',f6Title:'活动记录',f6Desc:'记录摸摸和专注的时间',installTitle:'安装方法',macStep1:'打开 DMG → 将应用移至“应用程序”文件夹',macStep2:'若被阻止：系统设置 → 隐私与安全性 → 仍要打开',macStep3:'允许输入监控权限 → 重新启动应用',winStep1:'下载 EXE 安装文件',winStep2:'运行安装程序 → 按照屏幕提示安装',winStep3:'安装完成后启动应用',securityNote:'仅对官方来源的文件允许 macOS 安全例外',guideTitle:'使用说明',guideBoxTitle:'查看使用说明',guideDesc:'查看详细的使用方法！',newsHeading:'最新消息！',newsTitle:'嘟哒土豆表情包第 3 弹上线啦！',newsDesc:'快来看看新表情包！',newsButton:'查看第 3 弹 ↗',copyright:'未经授权，禁止复制、修改、重新分发或商业使用嘟哒土豆的原创素材。',allReleases:'查看所有版本'},
 ja:{heroTitle:'トゥクタクポテト デスクトップペット 無料配布',heroSubtitle:'パソコンでトゥクタクポテトと一緒に過ごそう！',heroDesc:'タイピングしたり、なでたり、一緒に集中できる小さな友だち！',macDownload:'macOS版をダウンロード',winDownload:'Windows版をダウンロード',featureTitle:'一緒に何をしよう？',featureDesc:'一緒に過ごすほど、新しい反応を発見できるよ！',f1Title:'タイピング反応',f1Desc:'タイピングすると一緒に動くよ！',f2Title:'なでなで',f2Desc:'右クリックを押したまま、やさしくなでてね',f3Title:'集中タイマー',f3Desc:'1〜60分、一緒に集中しよう',f4Title:'動きと道具を解放',f4Desc:'一緒に過ごすと、新しい動きや道具が開放されるよ',f5Title:'今日のひとこと',f5Desc:'毎日ポテトからメッセージが届くよ',f6Title:'活動記録',f6Desc:'なでなでや集中時間を記録できるよ',installTitle:'インストール方法',macStep1:'DMGを開く → アプリを「アプリケーション」に移動',macStep2:'ブロック時：システム設定 → プライバシーとセキュリティ → このまま開く',macStep3:'入力監視を許可 → アプリを再起動',winStep1:'EXEインストーラーをダウンロード',winStep2:'インストーラーを実行 → 画面の案内に従ってインストール',winStep3:'インストール完了後にアプリを起動',securityNote:'macOSのセキュリティ例外は公式配布ファイルのみに許可',guideTitle:'使い方ガイド',guideBoxTitle:'ガイドを開く',guideDesc:'詳しい使い方をチェック！',newsHeading:'お知らせ！',newsTitle:'トゥクタクポテト新作絵文字第3弾が登場！',newsDesc:'新作絵文字もぜひチェックしてね！',newsButton:'第3弾を見る ↗',copyright:'オリジナル素材の無断複製・改変・再配布・商用利用は禁止されています。',allReleases:'すべてのリリースを見る'}};
