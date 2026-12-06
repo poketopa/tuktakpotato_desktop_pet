@@ -90,7 +90,7 @@ When you stop typing, Tuktakpotato will return to its usual self after a short w
 
 If you don't want typing reactions, you can turn them off in Settings.
 
-<img src="./assets/typing.webp" alt="Tuktakpotato typing reaction demo" width="260">
+<img src="./assets/feature-typing.webp" alt="Tuktakpotato typing reaction demo" width="260">
 
 ### ❤️ Petting
 
@@ -102,7 +102,7 @@ The number of times you pet Tuktakpotato and the total time spent petting are re
 
 Remember, a quick right-click and holding the right mouse button while rubbing do two different things!
 
-<img src="./assets/petting.webp" alt="Tuktakpotato petting demo" width="260">
+<img src="./assets/feature-petting.webp" alt="Tuktakpotato petting demo" width="260">
 
 ---
 
@@ -120,7 +120,7 @@ You can also pause, resume, or reset the timer. Feel free to customize its color
 
 When the timer reaches zero, Tuktakpotato will celebrate your achievement with a special animation! 🎉
 
-<img src="./assets/timer.webp" alt="Tuktakpotato focus timer demo" width="260">
+<img src="./assets/feature-timer.webp" alt="Tuktakpotato focus timer demo" width="260">
 
 ### 🤫 What Happens While You're Focusing?
 
@@ -153,7 +153,7 @@ You'll receive a notification whenever you unlock a new animation.
 
 See if you can discover all the hidden animations!
 
-<img src="./assets/unlock.png" alt="Tuktakpotato animation unlock demo" width="260">
+<img src="./assets/feature-unlock.png" alt="Tuktakpotato animation unlock demo" width="260">
 
 ### 🎲 Random Animations
 
@@ -187,7 +187,6 @@ That's a secret! 👀
 
 **TIP!** To cancel an item after selecting it, press `ESC` or click the right mouse button.
 
-<img src="./assets/tools.webp" alt="Tuktakpotato tool interaction demo" width="260">
 
 ---
 
@@ -205,7 +204,7 @@ You can also revisit previous Daily Quotes through the calendar in your activity
 
 Check in every day to see what your little potato friend has to say! 🥔
 
-<img src="./assets/message.webp" alt="Tuktakpotato daily quote demo" width="260">
+<img src="./assets/feature-message.webp" alt="Tuktakpotato daily quote demo" width="260">
 
 ---
 
@@ -224,7 +223,7 @@ You can also view your daily activity history and see which days you've received
 
 Your records are automatically saved on your computer, so they'll still be there when you close and reopen the application.
 
-<img src="./assets/records.png" alt="Tuktakpotato activity records demo" width="260">
+<img src="./assets/feature-stats.png" alt="Tuktakpotato activity records demo" width="260">
 
 ### Resetting Your Records
 
