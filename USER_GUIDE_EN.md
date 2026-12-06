@@ -84,15 +84,17 @@ You can interact with Tuktakpotato using your mouse and keyboard!
 
 ### ⌨️ Typing Reactions
 
+<img src="./assets/feature-typing.webp" alt="Tuktakpotato typing reaction demo" width="260">
+
 Tuktakpotato reacts with cute typing animations whenever you type, even while you're using other applications!
 
 When you stop typing, Tuktakpotato will return to its usual self after a short while.
 
 If you don't want typing reactions, you can turn them off in Settings.
 
-<img src="./assets/feature-typing.webp" alt="Tuktakpotato typing reaction demo" width="260">
-
 ### ❤️ Petting
+
+<img src="./assets/feature-petting.webp" alt="Tuktakpotato petting demo" width="260">
 
 **Hold down the right mouse button and gently rub Tuktakpotato!**
 
@@ -102,11 +104,11 @@ The number of times you pet Tuktakpotato and the total time spent petting are re
 
 Remember, a quick right-click and holding the right mouse button while rubbing do two different things!
 
-<img src="./assets/feature-petting.webp" alt="Tuktakpotato petting demo" width="260">
-
 ---
 
 ## ⏰ 3. Focus Timer
+
+<img src="./assets/feature-timer.webp" alt="Tuktakpotato focus timer demo" width="260">
 
 Studying or working on something? Let Tuktakpotato keep you company while you focus!
 
@@ -120,8 +122,6 @@ You can also pause, resume, or reset the timer. Feel free to customize its color
 
 When the timer reaches zero, Tuktakpotato will celebrate your achievement with a special animation! 🎉
 
-<img src="./assets/feature-timer.webp" alt="Tuktakpotato focus timer demo" width="260">
-
 ### 🤫 What Happens While You're Focusing?
 
 What do you think will happen if you try to pet Tuktakpotato or play around while the focus timer is running?
@@ -133,6 +133,8 @@ You'll have to try it yourself to find out. 🤓
 ---
 
 ## 🎬 4. Animations & Unlockables
+
+<img src="./assets/feature-unlock.png" alt="Tuktakpotato animation unlock demo" width="260">
 
 Tuktakpotato has lots of different animations that appear depending on what you're doing!
 
@@ -152,8 +154,6 @@ At first, only some animations are available.
 You'll receive a notification whenever you unlock a new animation.
 
 See if you can discover all the hidden animations!
-
-<img src="./assets/feature-unlock.png" alt="Tuktakpotato animation unlock demo" width="260">
 
 ### 🎲 Random Animations
 
@@ -187,10 +187,11 @@ That's a secret! 👀
 
 **TIP!** To cancel an item after selecting it, press `ESC` or click the right mouse button.
 
-
 ---
 
 ## 💬 6. Daily Quotes
+
+<img src="./assets/feature-message.webp" alt="Tuktakpotato daily quote demo" width="260">
 
 What will Tuktakpotato say today?
 
@@ -204,11 +205,11 @@ You can also revisit previous Daily Quotes through the calendar in your activity
 
 Check in every day to see what your little potato friend has to say! 🥔
 
-<img src="./assets/feature-message.webp" alt="Tuktakpotato daily quote demo" width="260">
-
 ---
 
 ## 📊 7. Activity Records
+
+<img src="./assets/feature-stats.png" alt="Tuktakpotato activity records demo" width="260">
 
 Your time spent with Tuktakpotato is automatically recorded.
 
@@ -222,8 +223,6 @@ You can check the following information in the Records window:
 You can also view your daily activity history and see which days you've received Daily Quotes.
 
 Your records are automatically saved on your computer, so they'll still be there when you close and reopen the application.
-
-<img src="./assets/feature-stats.png" alt="Tuktakpotato activity records demo" width="260">
 
 ### Resetting Your Records
 
