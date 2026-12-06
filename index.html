@@ -347,12 +347,14 @@ html[lang="ko"] .hero h1 {
 }
 .feature .feature-heading .emoji {
   flex: 0 0 auto;
-  line-height: 1;
+  font-size: 20px;
+  line-height: 1.35;
   text-align: center;
 }
 .feature .feature-heading h3 {
   width: auto;
   margin: 0;
+  font-size: 20px;
   line-height: 1.35;
   text-align: center;
 }
@@ -370,6 +372,22 @@ html[lang="ko"] .hero h1 {
   margin: 0;
 }
 
+
+/* FIX: keep macOS and Windows buttons side by side on desktop. */
+@media (min-width: 701px) {
+  .downloads {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: flex-start;
+  }
+  .download-group {
+    flex: 0 0 225px;
+    width: 225px;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -385,11 +403,11 @@ html[lang="ko"] .hero h1 {
   <div class="downloads">
     <div class="download-group">
       <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.dmg"><span class="symbol" aria-hidden="true">🍎</span><span class="download-copy"><span class="download-label" id="macDownload">macOS 다운로드</span><small>DMG</small></span></a>
-      <span class="download-count" id="macDownloadCount" aria-live="polite" hidden></span>
+      <span class="download-count" id="macDownloadCount" aria-live="polite">다운로드 횟수 확인 중…</span>
     </div>
     <div class="download-group">
       <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.exe"><span class="symbol" aria-hidden="true">🖥️</span><span class="download-copy"><span class="download-label" id="winDownload">Windows 다운로드</span><small>EXE</small></span></a>
-      <span class="download-count" id="winDownloadCount" aria-live="polite" hidden></span>
+      <span class="download-count" id="winDownloadCount" aria-live="polite">다운로드 횟수 확인 중…</span>
     </div>
   </div>
   <nav class="socials" aria-label="공식 채널">
@@ -434,6 +452,8 @@ ko:{heroTitle:'뚝딱감자 데스크탑 펫 무료배포',heroSubtitle:'나만�
 en:{heroTitle:'Tuktakpotato Desktop Pet — Free Download',heroSubtitle:'Spend time with Tuktakpotato on your computer!',heroDesc:'A little desktop friend you can type, pet, and focus with!',macDownload:'Download for macOS',winDownload:'Download for Windows',featureTitle:'What can we do together?',featureDesc:'Discover new reactions as you spend time together!',f1Title:'Typing reactions',f1Desc:'Tuktakpotato moves along as you type',f2Title:'Petting',f2Desc:'Hold your right mouse button and gently rub your potato',f3Title:'Focus timer',f3Desc:'Stay focused together for 1–60 minutes',f4Title:'Unlock animations & tools',f4Desc:'Unlock new animations and tools as time goes by',f5Title:'Daily quotes',f5Desc:'A little message from your potato every day',f6Title:'Activity records',f6Desc:'Track your petting and focus time',installTitle:'How to install',macStep1:'Open DMG → Move app to Applications',macStep2:'If blocked: System Settings → Privacy & Security → Open Anyway',macStep3:'Allow Input Monitoring → Restart the app',winStep1:'Download the EXE installer',winStep2:'Run installer → Follow setup instructions',winStep3:'Launch the app after installation',securityNote:'⚠️ Only allow macOS security exceptions for official downloads',guideTitle:'User Guide',guideBoxTitle:'Open User Guides',guideDesc:'Find detailed instructions on how to use Tuktakpotato!',newsHeading:'News!',newsTitle:'Tuktakpotato Emoticon Pack 3 is out!',newsDesc:'Come take a look at the newest emoticons!',newsButton:'Explore Pack 3 ↗',copyright:'Unauthorized copying, modification, redistribution, and commercial use of Tuktakpotato creative assets are prohibited.',allReleases:'All releases'},
 zh:{heroTitle:'嘟哒土豆桌面宠物 免费下载',heroSubtitle:'在电脑上和嘟哒土豆一起玩吧！',heroDesc:'可以陪你打字、互动和专注的小小桌面伙伴！',macDownload:'下载 macOS 版',winDownload:'下载 Windows 版',featureTitle:'和嘟哒土豆一起做什么？',featureDesc:'相处越久，就能发现更多有趣的反应！',f1Title:'打字反应',f1Desc:'打字时嘟哒土豆也会动起来！',f2Title:'摸摸互动',f2Desc:'按住鼠标右键，轻轻移动来摸摸它',f3Title:'专注计时器',f3Desc:'一起专注 1 至 60 分钟',f4Title:'解锁动作和道具',f4Desc:'相处越久，解锁更多动作和道具',f5Title:'每日一句',f5Desc:'每天收到小土豆的一句话',f6Title:'活动记录',f6Desc:'记录摸摸和专注的时间',installTitle:'安装方法',macStep1:'打开 DMG → 将应用移至“应用程序”文件夹',macStep2:'若被阻止：系统设置 → 隐私与安全性 → 仍要打开',macStep3:'允许输入监控权限 → 重新启动应用',winStep1:'下载 EXE 安装文件',winStep2:'运行安装程序 → 按照屏幕提示安装',winStep3:'安装完成后启动应用',securityNote:'⚠️ 仅对官方来源的文件允许 macOS 安全例外',guideTitle:'使用说明',guideBoxTitle:'查看使用说明',guideDesc:'查看详细的使用方法！',newsHeading:'最新消息！',newsTitle:'嘟哒土豆表情包第 3 弹上线啦！',newsDesc:'快来看看新表情包！',newsButton:'查看第 3 弹 ↗',copyright:'未经授权，禁止复制、修改、重新分发或商业使用嘟哒土豆的原创素材。',allReleases:'查看所有版本'},
 ja:{heroTitle:'トゥクタクポテト デスクトップペット 無料配布',heroSubtitle:'パソコンでトゥクタクポテトと一緒に過ごそう！',heroDesc:'タイピングしたり、なでたり、一緒に集中できる小さな友だち！',macDownload:'macOS版\nダウンロード',winDownload:'Windows版\nダウンロード',featureTitle:'一緒に何をしよう？',featureDesc:'一緒に過ごすほど、新しい反応を発見できるよ！',f1Title:'タイピング反応',f1Desc:'タイピングすると一緒に動くよ！',f2Title:'なでなで',f2Desc:'右クリックを押したまま、やさしくなでてね',f3Title:'集中タイマー',f3Desc:'1〜60分、一緒に集中しよう',f4Title:'動きと道具を解放',f4Desc:'一緒に過ごすと、新しい動きや道具が開放されるよ',f5Title:'今日のひとこと',f5Desc:'毎日ポテトからメッセージが届くよ',f6Title:'活動記録',f6Desc:'なでなでや集中時間を記録できるよ',installTitle:'インストール方法',macStep1:'DMGを開く → アプリを「アプリケーション」に移動',macStep2:'ブロック時：システム設定 → プライバシーとセキュリティ → このまま開く',macStep3:'入力監視を許可 → アプリを再起動',winStep1:'EXEインストーラーをダウンロード',winStep2:'インストーラーを実行 → 画面の案内に従ってインストール',winStep3:'インストール完了後にアプリを起動',securityNote:'⚠️ macOSのセキュリティ例外は公式配布ファイルのみに許可',guideTitle:'使い方ガイド',guideBoxTitle:'ガイドを開く',guideDesc:'詳しい使い方をチェック！',newsHeading:'お知らせ！',newsTitle:'トゥクタクポテト新作絵文字第3弾が登場！',newsDesc:'新作絵文字もぜひチェックしてね！',newsButton:'第3弾を見る ↗',copyright:'オリジナル素材の無断複製・改変・再配布・商用利用は禁止されています。',allReleases:'すべてのリリースを見る'}};
+let downloadTotals = null;
+let downloadStatsFailed = false;
 const selector=document.getElementById('language');
 const guideFiles = {
   ko: {file: 'USER_GUIDE_KO.md', label: '한국어 사용설명서 보기'},
@@ -464,7 +484,7 @@ document.getElementById('siteLogo').addEventListener('error',function(){this.sty
 /* Public GitHub Release asset counts (not unique installs).
    Fetch once on page load. If inaccessible/rate-limited, leave labels hidden. */
 const DOWNLOAD_STATS_API = 'https://api.github.com/repos/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases?per_page=100';
-let downloadTotals = null;
+
 function formatDownloadCount(num, lang) {
   const phrases = {
     ko: n => `누적 다운로드 ${n}회`,
@@ -476,12 +496,27 @@ function formatDownloadCount(num, lang) {
   return (phrases[lang] || phrases.ko)(new Intl.NumberFormat(locale).format(num));
 }
 function showDownloadCounts() {
-  if (!downloadTotals) return;
   const lang = document.getElementById('language').value;
+  if (downloadStatsFailed) { showDownloadCountUnavailable(); return; }
+  if (!downloadTotals) {
+    const loading = {ko:'다운로드 횟수 확인 중…',en:'Checking downloads…',zh:'正在查询下载次数…',ja:'ダウンロード数を確認中…'};
+    for (const id of ['macDownloadCount','winDownloadCount']) {
+      document.getElementById(id).textContent = loading[lang] || loading.ko;
+    }
+    return;
+  }
   for (const [key, target] of [['mac','macDownloadCount'], ['win','winDownloadCount']]) {
     const el = document.getElementById(target);
     el.textContent = formatDownloadCount(downloadTotals[key], lang);
     el.hidden = false;
+  }
+}
+function showDownloadCountUnavailable() {
+  downloadStatsFailed = true;
+  const lang = document.getElementById('language').value;
+  const messages = {ko:'다운로드 통계 확인 불가',en:'Download count unavailable',zh:'暂无法获取下载次数',ja:'ダウンロード数を取得できません'};
+  for (const id of ['macDownloadCount','winDownloadCount']) {
+    document.getElementById(id).textContent = messages[lang] || messages.ko;
   }
 }
 async function loadDownloadCounts() {
@@ -489,9 +524,9 @@ async function loadDownloadCounts() {
     const response = await fetch(DOWNLOAD_STATS_API, {
       headers: { 'Accept': 'application/vnd.github+json' }
     });
-    if (!response.ok) return;
+    if (!response.ok) { showDownloadCountUnavailable(); return; }
     const releases = await response.json();
-    if (!Array.isArray(releases)) return;
+    if (!Array.isArray(releases)) { showDownloadCountUnavailable(); return; }
     const sums = {mac: 0, win: 0};
     for (const release of releases) {
       if (release.draft) continue;
@@ -507,6 +542,7 @@ async function loadDownloadCounts() {
     showDownloadCounts();
   } catch (_) {
     // Counts are optional. Keep downloads working when GitHub API is unavailable.
+    showDownloadCountUnavailable();
   }
 }
 loadDownloadCounts();
