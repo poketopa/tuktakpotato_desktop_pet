@@ -40,14 +40,25 @@
 
 #### 第二步：遇到安全警告时允许打开
 
+<img src="./assets/mac_install_guide/mac_install_01.png" alt="macOS 阻止应用启动提示，选择完成" width="500">
+
+<img src="./assets/mac_install_guide/mac_install_02.png" alt="macOS 隐私与安全性设置，选择仍要打开" width="500">
+
+<img src="./assets/mac_install_guide/mac_install_03.png" alt="macOS 确认窗口，选择仍要打开" width="500">
+
 1. 如果 macOS 阻止启动，请进入 **系统设置 → 隐私与安全性**。
 2. 向下滚动到 **安全性** 部分。
 3. 找到关于嘟哒土豆被阻止打开的提示。
 4. 点击 **仍要打开（Open Anyway）**，并在弹出的窗口中确认。
 
+
 **请务必确认文件来自嘟哒土豆官方发布页面，再允许打开！**
 
 #### 第三步：允许键盘输入检测
+
+<img src="./assets/mac_install_guide/mac_install_04.png" alt="macOS 键盘输入监控权限提示，打开系统设置" width="500">
+
+<img src="./assets/mac_install_guide/mac_install_05.png" alt="macOS 输入监控设置，启用嘟哒土豆权限" width="500">
 
 如果希望在其他应用中打字时，嘟哒土豆也能做出反应，需要允许键盘输入检测权限。
 
@@ -55,6 +66,7 @@
 2. 如果列表中出现 **Tuktakpotato Desktop Pet** 或键盘检测辅助程序，请允许相应权限。
 3. 如果系统还要求“辅助功能”权限，请前往 **隐私与安全性 → 辅助功能（Accessibility）** 并允许。
 4. 设置完毕后，完全退出应用再重新启动。
+
 
 #### 🔒 键盘输入与隐私
 
@@ -68,7 +80,19 @@
 
 1. 下载 `Tuktakpotato_Desktop_Pet.exe`。
 2. 双击下载的文件，启动安装程序。
+
+   <img src="./assets/windows_install_guide/window_install_01.png" alt="Windows 用户账户控制提示，选择是" width="500">
+
 3. 按照屏幕提示完成安装。
+
+   <img src="./assets/windows_install_guide/window_install_02.png" alt="Windows 安装向导：选择附加任务" width="500">
+
+   <img src="./assets/windows_install_guide/window_install_03.png" alt="Windows 安装向导：点击安装" width="500">
+
+   <img src="./assets/windows_install_guide/window_install_04.png" alt="Windows 正在安装程序" width="500">
+
+   <img src="./assets/windows_install_guide/window_install_05.png" alt="Windows 安装向导完成" width="500">
+
 4. 安装完成后，启动 **Tuktakpotato Desktop Pet** 就可以啦！
 
 ---
