@@ -86,6 +86,8 @@ GitHub Releases 페이지의 **Assets(첨부파일)** 항목에서 운영체제�
 
 ### ⌨️ 타이핑 반응
 
+<img src="./assets/feature-typing.webp" alt="뚝딱감자 타이핑 반응 시연" width="260">
+
 다른 프로그램에서 글을 입력할 때도 뚝딱감자가 타이핑 동작으로 반응해!
 
 입력을 멈추면 잠시 후 다시 평소 모습으로 돌아와.
@@ -93,6 +95,8 @@ GitHub Releases 페이지의 **Assets(첨부파일)** 항목에서 운영체제�
 타이핑 반응이 필요하지 않다면 환경 설정에서 끌 수도 있어.
 
 ### ❤️ 쓰다듬기
+
+<img src="./assets/feature-petting.webp" alt="뚝딱감자 쓰다듬기 시연" width="260">
 
 마우스 **오른쪽 버튼을 누른 채 뚝딱감자를 문질러 봐!**
 
@@ -105,6 +109,8 @@ GitHub Releases 페이지의 **Assets(첨부파일)** 항목에서 운영체제�
 ---
 
 ## ⏰ 3. 집중 타이머
+
+<img src="./assets/feature-timer.webp" alt="뚝딱감자 집중 타이머 시연" width="260">
 
 공부하거나 작업할 때는 뚝딱감자와 함께 집중해 보자!
 
@@ -129,6 +135,8 @@ GitHub Releases 페이지의 **Assets(첨부파일)** 항목에서 운영체제�
 ---
 
 ## 🎬 4. 다양한 동작과 잠금 해제
+
+<img src="./assets/feature-unlock.png" alt="뚝딱감자 동작 및 잠금 해제 시연" width="260">
 
 뚝딱감자는 상황에 따라 다양한 동작을 보여줘!
 
@@ -179,6 +187,8 @@ GitHub Releases 페이지의 **Assets(첨부파일)** 항목에서 운영체제�
 
 ## 💬 6. 오늘의 한마디
 
+<img src="./assets/feature-message.webp" alt="뚝딱감자 오늘의 한마디 시연" width="260">
+
 오늘은 뚝딱감자가 무슨 말을 해줄까?
 
 **오늘의 한마디** 기능을 사용하면 뚝딱감자가 매일 한마디씩 들려줄 거야.
@@ -194,6 +204,8 @@ GitHub Releases 페이지의 **Assets(첨부파일)** 항목에서 운영체제�
 ---
 
 ## 📊 7. 사용 기록
+
+<img src="./assets/feature-stats.png" alt="뚝딱감자 사용 기록 화면 시연" width="260">
 
 뚝딱감자와 함께한 시간은 자동으로 기록돼.
 
