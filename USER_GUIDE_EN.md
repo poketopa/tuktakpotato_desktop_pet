@@ -40,11 +40,11 @@ Please follow these steps to install and use Tuktakpotato.
 
 #### Step 2. Allow the Application to Open
 
-<img src="./assets/mac_install_guide/mac_install_01.jpg" alt="macOS blocked app warning, click Done" width="500">
+<img src="./assets/mac_install_guide/mac_install_01.jpeg" alt="macOS blocked app warning, click Done" width="500">
 
-<img src="./assets/mac_install_guide/mac_install_02.jpg" alt="macOS Privacy & Security, click Open Anyway" width="500">
+<img src="./assets/mac_install_guide/mac_install_02.jpeg" alt="macOS Privacy & Security, click Open Anyway" width="500">
 
-<img src="./assets/mac_install_guide/mac_install_03.jpg" alt="macOS confirmation dialog, select Open Anyway" width="500">
+<img src="./assets/mac_install_guide/mac_install_03.jpeg" alt="macOS confirmation dialog, select Open Anyway" width="500">
 
 1. If macOS blocks the application, open **System Settings → Privacy & Security**.
 2. Scroll down to the **Security** section.
@@ -56,9 +56,9 @@ Only allow the application to open if you downloaded it from the official Tuktak
 
 #### Step 3. Enable Keyboard Detection
 
-<img src="./assets/mac_install_guide/mac_install_04.jpg" alt="macOS keystroke access prompt, open System Settings" width="500">
+<img src="./assets/mac_install_guide/mac_install_04.jpeg" alt="macOS keystroke access prompt, open System Settings" width="500">
 
-<img src="./assets/mac_install_guide/mac_install_05.jpg" alt="macOS Input Monitoring, enable Tuktakpotato Desktop Pet" width="500">
+<img src="./assets/mac_install_guide/mac_install_05.jpeg" alt="macOS Input Monitoring, enable Tuktakpotato Desktop Pet" width="500">
 
 1. Open **System Settings → Privacy & Security → Input Monitoring**.
 2. Allow **Tuktakpotato Desktop Pet** (or its keyboard detection helper, if listed).
