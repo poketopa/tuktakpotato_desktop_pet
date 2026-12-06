@@ -40,14 +40,25 @@ GitHub Releases 페이지의 **Assets(첨부파일)** 항목에서 운영체제�
 
 #### 2단계. 보안 경고가 나타나면 실행 허용하기
 
+<img src="./assets/mac_install_guide/mac_install_01.png" alt="macOS 실행 차단 경고에서 완료 선택" width="500">
+
+<img src="./assets/mac_install_guide/mac_install_02.png" alt="macOS 개인정보 보호 및 보안에서 그래도 열기 선택" width="500">
+
+<img src="./assets/mac_install_guide/mac_install_03.png" alt="macOS 실행 확인창에서 그래도 열기 선택" width="500">
+
 1. macOS에서 앱 실행을 차단한다면 **시스템 설정 → 개인정보 보호 및 보안**으로 이동해 줘.
 2. 화면을 아래로 내려 **보안** 항목을 찾아 줘.
 3. 뚝딱감자 앱의 실행이 차단되었다는 안내가 나타나면 **그래도 열기(Open Anyway)**를 클릭해 줘.
 4. 확인창이 나타나면 실행을 허용해 줘.
 
+
 **반드시 뚝딱감자 공식 배포 페이지에서 다운로드한 파일인지 확인한 뒤 실행을 허용해 줘!**
 
 #### 3단계. 키보드 타이핑 반응 권한 허용하기
+
+<img src="./assets/mac_install_guide/mac_install_04.png" alt="macOS 키스트로크 권한 요청에서 시스템 설정 열기" width="500">
+
+<img src="./assets/mac_install_guide/mac_install_05.png" alt="macOS 입력 모니터링에서 뚝딱감자 권한 켜기" width="500">
 
 뚝딱감자가 다른 프로그램에서 글을 입력할 때도 반응하려면 키보드 입력 감지 권한이 필요해.
 
@@ -55,6 +66,7 @@ GitHub Releases 페이지의 **Assets(첨부파일)** 항목에서 운영체제�
 2. **Tuktakpotato Desktop Pet** 또는 키보드 감지 보조 프로그램이 표시된다면 권한을 허용해 줘.
 3. macOS에서 손쉬운 사용 권한도 요청한다면 **개인정보 보호 및 보안 → 손쉬운 사용**에서 허용해 줘.
 4. 권한 설정을 마친 뒤 앱을 완전히 종료하고 다시 실행해 줘.
+
 
 #### 🔒 키보드 입력과 개인정보 보호
 
@@ -68,7 +80,19 @@ GitHub Releases 페이지의 **Assets(첨부파일)** 항목에서 운영체제�
 
 1. `Tuktakpotato_Desktop_Pet.exe` 파일을 다운로드해 줘.
 2. 다운로드한 파일을 더블클릭해서 설치 프로그램을 실행해 줘.
+
+   <img src="./assets/windows_install_guide/window_install_01.png" alt="Windows 사용자 계정 컨트롤에서 예 선택" width="500">
+
 3. 화면에 표시되는 설치 안내에 따라 설치를 진행해 줘.
+
+   <img src="./assets/windows_install_guide/window_install_02.png" alt="Windows 설치 마법사 추가 작업 선택" width="500">
+
+   <img src="./assets/windows_install_guide/window_install_03.png" alt="Windows 설치 마법사 설치 버튼 선택" width="500">
+
+   <img src="./assets/windows_install_guide/window_install_04.png" alt="Windows 프로그램 설치 진행 중" width="500">
+
+   <img src="./assets/windows_install_guide/window_install_05.png" alt="Windows 설치 완료 마법사" width="500">
+
 4. 설치가 완료되면 **Tuktakpotato Desktop Pet**을 실행하면 돼!
 
 ---
