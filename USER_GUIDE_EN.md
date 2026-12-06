@@ -45,6 +45,13 @@ Please follow these steps to install and use Tuktakpotato.
 3. Find the message about Tuktakpotato being blocked.
 4. Click **Open Anyway** and confirm that you want to open the application.
 
+<img src="./assets/mac_install_guide/mac_install_01.jpg" alt="macOS blocked app warning, click Done" width="500">
+
+<img src="./assets/mac_install_guide/mac_install_02.jpg" alt="macOS Privacy & Security, click Open Anyway" width="500">
+
+<img src="./assets/mac_install_guide/mac_install_03.jpg" alt="macOS confirmation dialog, select Open Anyway" width="500">
+
+
 Only allow the application to open if you downloaded it from the official Tuktakpotato distribution page.
 
 **Step 3. Enable Keyboard Detection**
@@ -53,6 +60,11 @@ Only allow the application to open if you downloaded it from the official Tuktak
 2. Allow **Tuktakpotato Desktop Pet** (or its keyboard detection helper, if listed).
 3. If macOS also requests Accessibility permission, allow it under **Privacy & Security → Accessibility**.
 4. Completely close and restart the application to apply the permissions.
+
+<img src="./assets/mac_install_guide/mac_install_04.jpg" alt="macOS keystroke access prompt, open System Settings" width="500">
+
+<img src="./assets/mac_install_guide/mac_install_05.jpg" alt="macOS Input Monitoring, enable Tuktakpotato Desktop Pet" width="500">
+
 
 **🔒 Privacy & Keyboard Monitoring**
 
@@ -66,7 +78,19 @@ Keyboard monitoring is used only for the character's interactive animations.
 
 1. Download `Tuktakpotato_Desktop_Pet.exe`.
 2. Double-click the downloaded file to launch the installer.
+
+   <img src="./assets/windows_install_guide/window_install_01.png" alt="Windows User Account Control confirmation, choose Yes" width="500">
+
 3. Follow the on-screen installation instructions.
+
+   <img src="./assets/windows_install_guide/window_install_02.png" alt="Windows setup wizard, select additional tasks" width="500">
+
+   <img src="./assets/windows_install_guide/window_install_03.png" alt="Windows setup wizard, click Install" width="500">
+
+   <img src="./assets/windows_install_guide/window_install_04.png" alt="Windows installation in progress" width="500">
+
+   <img src="./assets/windows_install_guide/window_install_05.png" alt="Windows setup wizard completed" width="500">
+
 4. Once installation is complete, launch **Tuktakpotato Desktop Pet** and enjoy!
 
 ---
