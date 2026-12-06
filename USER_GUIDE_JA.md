@@ -40,14 +40,25 @@ GitHub Releases ページの **Assets（添付ファイル）** から、使っ�
 
 #### ステップ2：セキュリティ警告が出た場合
 
+<img src="./assets/mac_install_guide/mac_install_01.png" alt="macOS の起動ブロック警告で完了を選択" width="500">
+
+<img src="./assets/mac_install_guide/mac_install_02.png" alt="macOS のプライバシーとセキュリティでこのまま開くを選択" width="500">
+
+<img src="./assets/mac_install_guide/mac_install_03.png" alt="macOS の確認画面でこのまま開くを選択" width="500">
+
 1. macOS に起動をブロックされたら、**システム設定 → プライバシーとセキュリティ**を開く。
 2. 下にスクロールして **セキュリティ** の項目を探す。
 3. トゥクタクポテトがブロックされたという案内を確認する。
 4. **このまま開く（Open Anyway）** を選び、確認画面でも起動を許可する。
 
+
 **必ず公式配布ページからダウンロードしたファイルであることを確認してから許可してね！**
 
 #### ステップ3：タイピング検知の権限を許可
+
+<img src="./assets/mac_install_guide/mac_install_04.png" alt="macOS のキーストローク監視権限でシステム設定を開く" width="500">
+
+<img src="./assets/mac_install_guide/mac_install_05.png" alt="macOS の入力監視でトゥクタクポテトを許可" width="500">
 
 ほかのアプリで文字を入力しているときにも反応させるには、キーボード入力検知の権限が必要だよ。
 
@@ -55,6 +66,7 @@ GitHub Releases ページの **Assets（添付ファイル）** から、使っ�
 2. **Tuktakpotato Desktop Pet** またはキーボード検知用の補助プログラムが表示されたら許可する。
 3. アクセシビリティの権限も求められた場合は、**プライバシーとセキュリティ → アクセシビリティ**で許可する。
 4. 設定が終わったら、アプリを完全に終了して再起動する。
+
 
 #### 🔒 キーボード入力とプライバシー
 
@@ -68,7 +80,19 @@ GitHub Releases ページの **Assets（添付ファイル）** から、使っ�
 
 1. `Tuktakpotato_Desktop_Pet.exe` をダウンロードする。
 2. ダウンロードしたファイルをダブルクリックしてインストーラーを開く。
+
+   <img src="./assets/windows_install_guide/window_install_01.png" alt="Windows ユーザーアカウント制御で「はい」を選択" width="500">
+
 3. 画面の案内に従ってインストールする。
+
+   <img src="./assets/windows_install_guide/window_install_02.png" alt="Windows セットアップの追加タスクを選択" width="500">
+
+   <img src="./assets/windows_install_guide/window_install_03.png" alt="Windows セットアップでインストールを選択" width="500">
+
+   <img src="./assets/windows_install_guide/window_install_04.png" alt="Windows のインストール進行画面" width="500">
+
+   <img src="./assets/windows_install_guide/window_install_05.png" alt="Windows セットアップの完了画面" width="500">
+
 4. 完了したら **Tuktakpotato Desktop Pet** を起動しよう！
 
 ---
