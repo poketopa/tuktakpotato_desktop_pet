@@ -328,6 +328,48 @@ html[lang="ko"] .hero h1 {
   .download-count { font-size: 10px; margin-top: 4px; }
 }
 
+
+/* Feature cards: emoji and heading on one centered line, then preview and description. */
+.feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.feature .feature-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin: 0 0 12px;
+  text-align: center;
+}
+.feature .feature-heading .emoji {
+  flex: 0 0 auto;
+  line-height: 1;
+  text-align: center;
+}
+.feature .feature-heading h3 {
+  width: auto;
+  margin: 0;
+  line-height: 1.35;
+  text-align: center;
+}
+.feature .feature-media {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 230px;
+  object-fit: contain;
+  margin: 0 auto 12px;
+}
+.feature p {
+  width: 100%;
+  text-align: center;
+  margin: 0;
+}
+
 </style>
 </head>
 <body>
@@ -356,12 +398,12 @@ html[lang="ko"] .hero h1 {
   </nav>
 </div></section>
 <section class="section"><h2 class="section-heading" id="featureTitle">뚝딱감자랑 뭐 하고 놀까?</h2><div class="features">
-<div class="feature"><div class="emoji">⌨️</div><img class="feature-media" src="./assets/feature-typing.webp" alt="타이핑 반응 시연 화면" loading="lazy" decoding="async"><h3 id="f1Title">타이핑 반응</h3><p id="f1Desc">글을 입력하면 뚝딱감자도 함께 움직여</p></div>
-<div class="feature"><div class="emoji">❤️</div><img class="feature-media" src="./assets/feature-petting.webp" alt="쓰다듬기 시연 화면" loading="lazy" decoding="async"><h3 id="f2Title">쓰다듬기</h3><p id="f2Desc">마우스 오른쪽 버튼을 누르고 살살 문질러 줘</p></div>
-<div class="feature"><div class="emoji">⏰</div><img class="feature-media" src="./assets/feature-timer.webp" alt="집중 타이머 시연 화면" loading="lazy" decoding="async"><h3 id="f3Title">집중 타이머</h3><p id="f3Desc">1~60분 동안 뚝딱감자와 함께 집중해 봐</p></div>
-<div class="feature"><div class="emoji">🎬</div><img class="feature-media" src="./assets/feature-unlock.png" alt="동작·도구 해금 시연 화면" loading="lazy" decoding="async"><h3 id="f4Title">동작·도구 해금</h3><p id="f4Desc">함께 보낸 시간만큼 새로운 동작과 도구가 열려</p></div>
-<div class="feature"><div class="emoji">💬</div><img class="feature-media" src="./assets/feature-message.webp" alt="오늘의 한마디 시연 화면" loading="lazy" decoding="async"><h3 id="f5Title">오늘의 한마디</h3><p id="f5Desc">하루에 한 번, 뚝딱감자의 한마디를 만나봐</p></div>
-<div class="feature"><div class="emoji">📊</div><img class="feature-media" src="./assets/feature-stats.png" alt="사용 기록 시연 화면" loading="lazy" decoding="async"><h3 id="f6Title">사용 기록</h3><p id="f6Desc">쓰다듬기 횟수와 집중 시간을 기록해 줘</p></div>
+<div class="feature"><div class="feature-heading"><span class="emoji" aria-hidden="true">⌨️</span><h3 id="f1Title">타이핑 반응</h3></div><img class="feature-media" src="./assets/feature-typing.webp" alt="타이핑 반응 시연 화면" loading="lazy" decoding="async"><p id="f1Desc">글을 입력하면 뚝딱감자도 함께 움직여</p></div>
+<div class="feature"><div class="feature-heading"><span class="emoji" aria-hidden="true">❤️</span><h3 id="f2Title">쓰다듬기</h3></div><img class="feature-media" src="./assets/feature-petting.webp" alt="쓰다듬기 시연 화면" loading="lazy" decoding="async"><p id="f2Desc">마우스 오른쪽 버튼을 누르고 살살 문질러 줘</p></div>
+<div class="feature"><div class="feature-heading"><span class="emoji" aria-hidden="true">⏰</span><h3 id="f3Title">집중 타이머</h3></div><img class="feature-media" src="./assets/feature-timer.webp" alt="집중 타이머 시연 화면" loading="lazy" decoding="async"><p id="f3Desc">1~60분 동안 뚝딱감자와 함께 집중해 봐</p></div>
+<div class="feature"><div class="feature-heading"><span class="emoji" aria-hidden="true">🎬</span><h3 id="f4Title">동작·도구 해금</h3></div><img class="feature-media" src="./assets/feature-unlock.png" alt="동작·도구 해금 시연 화면" loading="lazy" decoding="async"><p id="f4Desc">함께 보낸 시간만큼 새로운 동작과 도구가 열려</p></div>
+<div class="feature"><div class="feature-heading"><span class="emoji" aria-hidden="true">💬</span><h3 id="f5Title">오늘의 한마디</h3></div><img class="feature-media" src="./assets/feature-message.webp" alt="오늘의 한마디 시연 화면" loading="lazy" decoding="async"><p id="f5Desc">하루에 한 번, 뚝딱감자의 한마디를 만나봐</p></div>
+<div class="feature"><div class="feature-heading"><span class="emoji" aria-hidden="true">📊</span><h3 id="f6Title">사용 기록</h3></div><img class="feature-media" src="./assets/feature-stats.png" alt="사용 기록 시연 화면" loading="lazy" decoding="async"><p id="f6Desc">쓰다듬기 횟수와 집중 시간을 기록해 줘</p></div>
 </div></section>
 <section class="section"><h2 class="section-heading" id="installTitle">설치 방법</h2><div class="panel"><div class="install-grid"><div><h3>🍎 macOS</h3><ol><li id="macStep1">DMG 파일 열기 → 앱을 응용 프로그램 폴더로 이동</li><li id="macStep2">실행이 차단된 경우: 시스템 설정 → 개인정보 보호 및 보안 → ‘그래도 열기’ 선택</li><li id="macStep3">입력 모니터링 권한 허용 후 앱 재실행</li></ol></div><div><h3>🖥️ Windows</h3><ol><li id="winStep1">EXE 설치 파일 다운로드</li><li id="winStep2">설치 파일 실행 후 화면 안내에 따라 설치</li><li id="winStep3">설치 완료 후 프로그램 실행</li></ol></div></div><p class="small-note" id="securityNote">⚠️ macOS 보안 예외는 공식 배포처에서 받은 파일에 한해 허용</p></div></section>
 <section class="section bottom-grid">
