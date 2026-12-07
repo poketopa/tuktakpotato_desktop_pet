@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FCFAEB">
+<meta name="description" content="뚝딱감자 데스크탑 펫 무료배포. 나만의 뚝딱감자와 함께 해봐!">
+<title>뚝딱감자 데스크탑 펫 무료배포</title>
+<style>
+:root{--bg:#FCFAEB;--box:#F2EEDB;--accent:#8AA167;--ink:#433b2f;--muted:#736c5f;--line:#d9cba9;--white:#fffdf5;font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;line-height:1.65}a{color:inherit}button,select{font:inherit}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+.site-header{height:84px;display:flex;justify-content:space-between;align-items:center;gap:16px}.logo{display:inline-flex;align-items:center;max-width:220px;height:58px;text-decoration:none;font-weight:850;font-size:20px}.logo img{display:block;max-height:56px;max-width:210px;width:auto;object-fit:contain}.logo-fallback{display:none}.logo img:not([src])+.logo-fallback{display:block}.lang-select{background:var(--bg);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:9px 30px 9px 12px;font-size:13px;cursor:pointer}
+.hero{padding:12px 0 0}.hero-banner{position:relative;isolation:isolate;border-radius:18px;overflow:hidden;background:var(--box);width:100%;aspect-ratio:1920 / 960;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:53px 28px 76px}.hero-banner:before{content:"";position:absolute;inset:0;background-image:url('./assets/banner-main.png');background-position:center;background-size:cover;background-repeat:no-repeat;z-index:-2}.hero-banner:after{content:"";position:absolute;inset:0;background:rgba(255,255,255,.30);z-index:-1;pointer-events:none}.hero h1{margin:0;font-size:clamp(27px,4.3vw,48px);line-height:1.28;letter-spacing:-.055em;word-break:keep-all;text-shadow:0 1px 8px rgba(252,250,235,.55)}.hero-subtitle{font-size:clamp(15px,2vw,22px);font-weight:700;margin:13px 0 0;word-break:keep-all;text-shadow:0 1px 6px rgba(252,250,235,.6)}.hero-desc{margin:11px 0 0;font-size:14px;max-width:650px;word-break:keep-all}.downloads{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:23px}.download{display:inline-flex;gap:11px;align-items:center;justify-content:center;min-width:195px;background:var(--accent);color:#fff;border:1px solid rgba(41,69,30,.12);padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:850;transition:transform .15s,filter .15s}.download:hover{transform:translateY(-2px);filter:brightness(.96)}.download small{font-size:11px;opacity:.7;display:block;font-weight:600}.download .symbol{font-size:23px}.socials{position:absolute;bottom:17px;left:23px;display:flex;align-items:center;gap:10px}.social-link{width:34px;height:34px;display:flex;align-items:center;justify-content:center;border-radius:9px;background:rgba(252,250,235,.85);border:1px solid rgba(67,59,47,.2);text-decoration:none;transition:transform .15s}.social-link:hover{transform:translateY(-2px);background:#fff}.social-link svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.social-link[aria-disabled="true"]{opacity:.5;cursor:not-allowed}
+.section{margin-top:33px}.section-heading{font-size:23px;font-weight:850;letter-spacing:-.04em;margin:0 0 14px}.section-note{font-size:14px;color:var(--muted);margin:-5px 0 17px}.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.feature{background:var(--box);border-radius:13px;padding:20px 19px;min-height:140px}.feature .emoji{font-size:25px}.feature h3{font-size:16px;letter-spacing:-.02em;margin:7px 0 3px}.feature p{font-size:13px;line-height:1.5;margin:0;color:#5e5549}.panel{background:var(--box);border-radius:15px;padding:22px 24px}.install-grid{display:grid;grid-template-columns:1fr 1fr;gap:23px}.install-grid h3{margin:0 0 8px;font-size:17px}.install-grid ol{padding-left:21px;margin:0;font-size:14px}.install-grid li{margin:0 0 6px}.small-note{color:#5f574a;font-size:12px;margin:13px 0 0}.guide-links{display:flex;flex-wrap:wrap;gap:9px}.guide-link{border:1px solid #9dad81;background:var(--accent);color:#fff;font-size:14px;font-weight:750;border-radius:10px;padding:10px 16px;text-decoration:none}.guide-link:hover{filter:brightness(.96)}.news{display:flex;justify-content:space-between;align-items:center;gap:24px;background:var(--box);border-radius:15px;padding:23px 26px}.news h3{margin:0;font-size:18px}.news p{margin:4px 0 0;font-size:14px}.news-link{background:var(--accent);color:#fff;border-radius:10px;padding:12px 18px;text-decoration:none;white-space:nowrap;font-weight:800;font-size:14px}.news-link[aria-disabled="true"]{opacity:.6;cursor:not-allowed}.footer{text-align:center;margin:36px 0 28px;color:var(--muted);font-size:12px}.footer a{text-underline-offset:3px}
+@media(max-width:700px){.site-header{height:72px}.logo{max-width:160px}.logo img{max-width:155px}.hero-banner{aspect-ratio:auto;min-height:430px;padding:45px 17px 72px}.hero h1{font-size:clamp(25px,6vw,36px)}.hero-subtitle{font-size:16px}.hero-desc{font-size:13px}.downloads{width:100%;gap:8px}.download{min-width:0;flex:1;padding:12px 9px;font-size:13px}.download .symbol{font-size:18px}.socials{left:15px;bottom:14px}.features,.install-grid{grid-template-columns:1fr}.feature{min-height:0}.section{margin-top:28px}.news{align-items:flex-start;flex-direction:column;gap:14px}.panel{padding:20px}.wrap{width:min(100% - 28px,1080px)}}
+/* BRAND REFINEMENTS */
+.language-control{display:flex;align-items:center;gap:10px}
+.language-control label{font-size:13px;font-weight:700;letter-spacing:.015em}
+.hero h1,.hero-subtitle,.hero-desc{paint-order:stroke fill;-webkit-text-stroke:3px #fff;}
+.hero-subtitle,.hero-desc{-webkit-text-stroke:2.5px #fff}
+.hero h1{text-shadow:0 1px 3px rgba(0,0,0,.12)}
+.social-link{width:auto;min-width:42px;padding:0 13px;font-size:12px;font-weight:800;letter-spacing:.01em}
+.social-link svg{display:none}
+.guide-link,.news-link,.download{color:#fff}
+.bottom-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}
+.bottom-column{display:flex;flex-direction:column;min-width:0}
+.bottom-card{background:var(--box);border-radius:15px;padding:24px;flex:1;min-height:175px}
+.bottom-card .section-note{margin:0 0 20px;color:#5e5549}
+.bottom-card.news{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:16px}
+.bottom-card.news .news-link{align-self:flex-start}
+@media(max-width:700px){.bottom-grid{grid-template-columns:1fr}.bottom-card{min-height:0}.language-control{gap:7px}.language-control label{font-size:12px}}
+
+/* 2026-12 — hero typography, buttons and matching guide card */
+.hero h1 {
+  font-size: clamp(30px, 4.3vw, 48px);
+  -webkit-text-stroke: 5px #fff;
+  paint-order: stroke fill;
+}
+.hero-subtitle {
+  font-size: clamp(20px, 2.65vw, 30px);
+  -webkit-text-stroke: 4px #fff;
+  paint-order: stroke fill;
+  margin-top: 15px;
+}
+.hero-desc {
+  font-size: clamp(16px, 1.65vw, 19px);
+  -webkit-text-stroke: 3px #fff;
+  paint-order: stroke fill;
+  max-width: 760px;
+  margin-top: 12px;
+}
+.downloads { gap: 14px; margin-top: 27px; }
+.download {
+  min-width: 225px;
+  min-height: 68px;
+  padding: 15px 24px;
+  font-size: 16px;
+  border-radius: 13px;
+}
+.download .symbol { font-size: 26px; }
+.download small { font-size: 12px; }
+.guide-card-heading {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.45;
+  margin: 0 0 20px;
+  letter-spacing: -.02em;
+}
+@media (max-width: 700px) {
+  .hero-banner { min-height: 465px; padding: 45px 15px 75px; }
+  .hero h1 { font-size: clamp(26px, 6.2vw, 36px); -webkit-text-stroke: 4px #fff; }
+  .hero-subtitle { font-size: clamp(19px, 4.6vw, 23px); -webkit-text-stroke: 3px #fff; }
+  .hero-desc { font-size: clamp(14px, 3.6vw, 16px); -webkit-text-stroke: 2.5px #fff; }
+  .downloads { gap: 8px; }
+  .download { min-width: 0; min-height: 62px; padding: 12px 10px; font-size: 13px; }
+  .download .symbol { font-size: 20px; }
+  .download small { font-size: 11px; }
+}
+
+/* Brand font: applies ONLY to Korean / English hero headings. */
+@font-face {
+  font-family: "Tuktakpotato";
+  src: url("./assets/tuktakpotato.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+}
+html:is([lang="ko"], [lang="en"]) .hero h1,
+html:is([lang="ko"], [lang="en"]) .hero-subtitle {
+  font-family: "Tuktakpotato", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+}
+/* Chinese and Japanese use the regular language-compatible fallback fonts. */
+html[lang="zh-CN"] .hero h1,
+html[lang="zh-CN"] .hero-subtitle,
+html[lang="ja"] .hero h1,
+html[lang="ja"] .hero-subtitle {
+  font-family: "Noto Sans CJK SC", "Noto Sans CJK JP", "Apple SD Gothic Neo", sans-serif;
+}
+.card-title {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -.02em;
+}
+.card-desc {
+  margin: 0 0 20px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: #5e5549;
+}
+.bottom-card.news .card-title { font-size:18px; }
+
+/* Final alignment: guide and news cards share the same typography and spacing. */
+.bottom-grid .bottom-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  padding: 24px;
+  gap: 0;
+}
+.bottom-grid .bottom-card .card-title,
+.bottom-grid .bottom-card.news .card-title,
+.bottom-grid .bottom-card.news h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -.02em;
+}
+.bottom-grid .bottom-card .card-desc,
+.bottom-grid .bottom-card.news .card-desc,
+.bottom-grid .bottom-card.news p {
+  margin: 0 0 20px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: #5e5549;
+}
+.bottom-grid .bottom-card .guide-links,
+.bottom-grid .bottom-card.news .news-link {
+  margin-top: auto;
+}
+/* Use the brand font's natural Korean spacing, rather than compressed tracking. */
+html[lang="ko"] .hero h1 {
+  letter-spacing: normal;
+}
+
+
+/* Mobile-only banner image: assets/mobile-banner.png (1024x1024) */
+@media (max-width: 700px) {
+  .hero-banner {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    min-height: 0;
+    padding: 24px 14px 58px;
+  }
+  .hero-banner::before {
+    background-image: url("./assets/mobile-banner.png");
+    background-position: center center;
+    background-size: cover;
+  }
+  .hero h1 {
+    font-size: clamp(29px, 7.6vw, 37px);
+    line-height: 1.16;
+  }
+  .hero-subtitle {
+    font-size: clamp(22px, 6vw, 29px);
+    line-height: 1.2;
+    margin-top: 10px;
+  }
+  .downloads {
+    margin-top: 18px;
+  }
+  .download {
+    min-height: 56px;
+  }
+}
+
+
+/* Mobile English headlines: compact enough to stay on one line */
+@media (max-width: 700px) {
+  html[lang="en"] .hero h1 {
+    font-size: clamp(15.6px, 4.94vw, 26px);
+    letter-spacing: normal;
+    white-space: nowrap;
+    word-break: normal;
+    -webkit-text-stroke: 2.8px #fff;
+  }
+  html[lang="en"] .hero-subtitle {
+    font-size: clamp(14.3px, 4.03vw, 22.1px);
+    letter-spacing: normal;
+    white-space: nowrap;
+    word-break: normal;
+    -webkit-text-stroke: 2.3px #fff;
+  }
+  /* Keep Japanese banner text comfortably smaller on mobile. */
+  html[lang="ja"] .hero h1 {
+    font-size: clamp(23px, 6vw, 30px);
+    line-height: 1.22;
+  }
+  html[lang="ja"] .hero-subtitle {
+    font-size: clamp(18px, 4.7vw, 23px);
+    line-height: 1.25;
+  }
+}
+
+/* Japanese: break download labels at word boundaries, never mid-word. */
+@media (max-width: 700px) {
+  html[lang="ja"] #macDownload,
+  html[lang="ja"] #winDownload {
+    display: inline-block;
+    white-space: pre-line;
+    word-break: keep-all;
+    overflow-wrap: normal;
+    line-height: 1.5;
+    font-size: clamp(12px, 3.5vw, 15px);
+    text-align: center;
+  }
+  html[lang="ja"] .download {
+    gap: 7px;
+    padding-inline: 7px;
+  }
+  html[lang="ja"] .download .symbol {
+    flex: 0 0 auto;
+  }
+}
+
+/* Download buttons: stable left-aligned icons and balanced horizontal inset. */
+.download {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  align-items: center;
+  column-gap: 10px;
+  justify-content: normal;
+  padding-inline: 24px;
+}
+.download .symbol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  min-width: 28px;
+  margin: 0;
+  line-height: 1;
+}
+.download .download-copy {
+  display: block;
+  min-width: 0;
+  width: 100%;
+  text-align: center;
+  line-height: 1.45;
+}
+.download .download-label {
+  display: block;
+  overflow-wrap: normal;
+  word-break: keep-all;
+}
+.download .download-copy small {
+  display: block;
+  margin-top: 3px;
+}
+@media (max-width: 700px) {
+  .download,
+  html[lang="ja"] .download {
+    grid-template-columns: 23px minmax(0, 1fr);
+    column-gap: 7px;
+    padding-inline: 14px;
+  }
+  .download .symbol,
+  html[lang="ja"] .download .symbol {
+    width: 23px;
+    min-width: 23px;
+  }
+  html[lang="ja"] #macDownload,
+  html[lang="ja"] #winDownload {
+    display: block;
+    width: 100%;
+    white-space: pre-line;
+    word-break: keep-all;
+    overflow-wrap: normal;
+  }
+}
+
+/* Align the warning icon with the list numbers (not the list text). */
+.small-note {
+  padding-left: 5px;
+}
+
+/* Feature previews: reuse the original WebP/PNG assets without altering copy. */
+.feature-media {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 230px;
+  object-fit: contain;
+  margin: 8px auto 12px;
+}
+/* Keep the existing buttons; the small counts sit outside, underneath. */
+.download-group {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  flex: 0 1 225px;
+  min-width: 0;
+}
+.download-group .download {
+  width: 100%;
+  min-width: 0;
+  flex: none;
+}
+.download-count {
+  display: block;
+  min-height: 16px;
+  margin-top: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+  color: var(--ink);
+  text-shadow: 0 1px 2px rgba(255,255,255,.85);
+}
+.download-count[hidden] { display: none; }
+@media (max-width: 700px) {
+  .download-group { flex: 1 1 0; min-width: 0; }
+  .download-count { font-size: 10px; margin-top: 4px; }
+}
+
+
+/* Feature cards: emoji and heading on one centered line, then preview and description. */
+.feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.feature .feature-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin: 0 0 12px;
+  text-align: center;
+}
+.feature .feature-heading .emoji {
+  flex: 0 0 auto;
+  font-size: 20px;
+  line-height: 1.35;
+  text-align: center;
+}
+.feature .feature-heading h3 {
+  width: auto;
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.35;
+  text-align: center;
+}
+.feature .feature-media {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 230px;
+  object-fit: contain;
+  margin: 0 auto 12px;
+}
+.feature p {
+  width: 100%;
+  text-align: center;
+  margin: 0;
+}
+
+
+/* FIX: keep macOS and Windows buttons side by side on desktop. */
+@media (min-width: 701px) {
+  .downloads {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: flex-start;
+  }
+  .download-group {
+    flex: 0 0 225px;
+    width: 225px;
+  }
+}
+
+
+/* Official distribution notice: immediately below the existing macOS warning. */
+.official-distribution-note{margin-top:0;margin-bottom:20px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:rgba(255,253,245,.65);font-size:13px;line-height:1.65;color:var(--ink);overflow-wrap:anywhere}
+.official-distribution-note strong{display:block;margin-bottom:3px;font-size:14px}
+.official-distribution-note .official-url{display:block;width:fit-content;max-width:100%;font-weight:750;color:#526b35;margin:5px 0;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}
+.official-distribution-note p{margin:0}
+
+/* v1.0.1 update panel — uses the existing brand palette and card layout. */
+.version-line{position:absolute;right:23px;bottom:17px;display:flex;align-items:center;justify-content:flex-end;gap:6px;height:34px;margin:0;color:var(--ink);font-family:inherit;font-size:12px;font-weight:800;letter-spacing:.01em;white-space:nowrap}
+.version-line strong{font:inherit;color:inherit}.version-date{border-left:1px solid currentColor;padding-left:6px}
+.update-section{margin-top:24px}.update-heading{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.update-tag{font-size:13px;font-weight:800;color:#526b35}
+.update-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}.update-card{min-width:0;font-size:14px;line-height:1.65}.update-card h3{font-size:18px;margin:0 0 10px;line-height:1.4}.update-card p{margin:0 0 10px}.update-list{margin:0 0 14px;padding-inline-start:21px}.update-list li{margin:0 0 7px}.update-list li:last-child{margin-bottom:0}.update-card #updateThanks{font-size:13px;color:var(--muted);margin:0}.update-record{border:1px solid var(--line);background:var(--white);border-radius:10px;padding:12px 14px}.update-record strong{display:block;color:#526b35;margin-bottom:4px}.update-record p{margin:0;font-size:13px;line-height:1.6}
+@media(max-width:700px){.update-grid{grid-template-columns:1fr}.update-section{margin-top:21px}.update-card{padding:20px}.version-line{right:15px;bottom:14px}}
+@media(max-width:480px){.version-line #versionLabel{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.version-line{gap:5px}.version-date{padding-left:5px}}
+
+.mac-reset{margin-top:12px;border:1px solid var(--line)}.mac-reset .mac-reset-note{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+
+.update-entry{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:11px 20px;border-radius:13px;background:var(--box);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:filter .15s}.update-entry:hover{filter:brightness(.97)}.update-entry-copy{display:flex;flex-direction:column;gap:1px;min-width:0}.update-entry strong{font-size:16px;line-height:1.4}.update-entry small{font-size:12px;color:var(--muted);line-height:1.4}.update-entry-arrow{font-size:26px;color:#526b35;line-height:1}.update-section{margin-top:12px}@media(max-width:700px){.update-entry{padding:10px 14px}.update-entry strong{font-size:14px}.update-entry small{font-size:11px}}
+
+.update-page .update-section{margin-top:20px}.update-page .update-heading{margin-bottom:8px}.back-home{display:inline-block;margin-top:12px;font-size:14px;color:#526b35;font-weight:750}.update-page .downloads{margin:20px 0;justify-content:flex-start}.update-page .download{width:auto}.update-page .update-heading h2{margin:0}
+</style>
+</head>
+<body><div class="wrap update-page"><header class="site-header">
+  <a class="logo" href="./index.html" id="homeLogo" aria-label="뚝딱감자 홈"><img id="siteLogo" src="./assets/logo.png" alt="뚝딱감자 로고"><span class="logo-fallback" id="logoFallback">뚝딱감자</span></a>
+  <div class="language-control"><label for="language">Language</label><select id="language" class="lang-select" aria-label="언어 선택"><option value="ko">한국어</option><option value="en">English</option><option value="zh">简体中文</option><option value="ja">日本語</option></select></div>
+</header><main><a class="back-home" id="backLink" href="./index.html?lang=ko">‹ <span id="backHome">홈으로 돌아가기</span></a><div class="downloads">
+    <div class="download-group">
+      <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.dmg"><span class="symbol" aria-hidden="true">🍎</span><span class="download-copy"><span class="download-label" id="macDownload">macOS 다운로드</span><small>DMG</small></span></a>
+    </div>
+    <div class="download-group">
+      <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.exe"><span class="symbol" aria-hidden="true">🖥️</span><span class="download-copy"><span class="download-label" id="winDownload">Windows 다운로드</span><small>EXE</small></span></a>
+    </div>
+  </div><section class="section update-section" aria-labelledby="updateTitle">
+  <div class="update-heading"><h2 class="section-heading" id="updateTitle">업데이트 소식</h2><span class="update-tag">v1.0.1</span></div>
+  <div class="update-grid">
+    <div class="panel update-card">
+      <p id="updateIntro">여러분이 보내주신 소중한 피드백을 반영하여 사용 편의성을 개선하고 일부 오류를 수정했어요!</p>
+      <ul class="update-list"><li id="patch1">뚝딱감자 크기를 실시간으로 조절할 수 있도록 개선했어요.</li><li id="patch2">캐릭터 크기와 메뉴 및 글자 크기를 독립적으로 조절할 수 있도록 개선했어요.</li><li id="patch3">캐릭터 주변의 투명한 영역을 통해 뒤쪽 프로그램을 클릭할 수 있도록 개선했어요.</li><li id="patch4">팝업 창의 크기를 줄여도 글자와 UI의 비율이 유지되도록 수정했어요.</li><li id="patch5">설정창 하단에서 현재 프로그램 버전을 확인할 수 있어요.</li></ul>
+      <p id="updateThanks">소중한 피드백을 보내주셔서 감사합니다. 🥔</p>
+    </div>
+    <div class="panel update-card">
+      <h3 id="updateHowTitle">업데이트 방법</h3>
+      <ol class="update-list"><li id="updateStep1">기존 프로그램을 완전히 종료한 후 위에서 최신 버전을 다운로드해 주세요.</li><li id="updateStep2">기존 프로그램에 덮어쓰거나, 프로그램만 삭제한 후 새로 설치해도 괜찮아요.</li><li id="updateStep3">설치 후 프로그램을 실행하고 설정창 하단에서 v1.0.1을 확인해 주세요.</li></ol>
+      <div class="update-record"><strong id="recordKeepTitle">기존 사용 기록은 유지돼요!</strong><p id="recordKeepDesc">사용 기록은 프로그램과 별도로 저장되므로 응용프로그램만 삭제하거나 덮어써도 유지돼요. 사용자 데이터 폴더는 삭제하지 말아 주세요.</p></div>
+    </div>
+  </div>
+  <div class="panel update-card mac-reset" aria-labelledby="macResetTitle">
+    <h3 id="macResetTitle">🍎 macOS 사용자 필독! 업데이트 후 입력 모니터링 재설정</h3>
+    <p id="macResetIntro">새로운 버전을 설치한 후에는 입력 모니터링 권한을 다시 허용해 주세요.</p>
+    <ol class="update-list"><li id="macResetStep1">뚝딱감자 데스크탑 펫을 완전히 종료해 주세요.</li><li id="macResetStep2">시스템 설정 → 개인정보 보호 및 보안 → 입력 모니터링으로 이동해 주세요.</li><li id="macResetStep3">목록에서 Tuktakpotato Desktop Pet 항목을 선택해 주세요.</li><li id="macResetStep4">왼쪽 하단의 − (마이너스) 버튼을 눌러 기존 항목을 삭제해 주세요.</li><li id="macResetStep5">뚝딱감자 데스크탑 펫을 다시 실행해 주세요.</li><li id="macResetStep6">입력 모니터링 권한 요청이 나타나면 다시 허용해 주세요.</li></ol>
+    <p class="mac-reset-note" id="macResetNote">권한을 허용한 뒤 필요한 경우 앱을 다시 실행해 주세요. 이 과정에서 기존 사용 기록이나 잠금 해제 진행 상황은 삭제되지 않아요!</p>
+  </div>
+</section></main><footer class="footer">© 2026 Guidang. All rights reserved.</footer></div><script>
+const copy={
+ko:{heroTitle:'뚝딱감자 데스크탑 펫 무료배포',heroSubtitle:'나만의 뚝딱감자와 함께 해봐!',heroDesc:'',macDownload:'macOS 다운로드',winDownload:'Windows 다운로드',featureTitle:'뚝딱감자랑 뭐 하고 놀까?',featureDesc:'',f1Title:'타이핑 반응',f1Desc:'글을 입력하면 뚝딱감자도 함께 움직여',f2Title:'쓰다듬기',f2Desc:'마우스 오른쪽 버튼을 누르고 살살 문질러 줘',f3Title:'집중 타이머',f3Desc:'1~60분 동안 뚝딱감자와 함께 집중해 봐',f4Title:'동작·도구 해금',f4Desc:'함께 보낸 시간만큼 새로운 동작과 도구가 열려',f5Title:'오늘의 한마디',f5Desc:'하루에 한 번, 뚝딱감자의 한마디를 만나봐',f6Title:'사용 기록',f6Desc:'쓰다듬기 횟수와 집중 시간을 기록해 줘',installTitle:'설치 방법',macStep1:'DMG 파일 열기 → 앱을 응용 프로그램 폴더로 이동',macStep2:'실행이 차단된 경우: 시스템 설정 → 개인정보 보호 및 보안 → ‘그래도 열기’ 선택',macStep3:'입력 모니터링 권한 허용 후 앱 재실행',winStep1:'EXE 설치 파일 다운로드',winStep2:'설치 파일 실행 후 화면 안내에 따라 설치',winStep3:'설치 완료 후 프로그램 실행',securityNote:'⚠️ macOS 보안 예외는 공식 배포처에서 받은 파일에 한해 허용',officialNoticeTitle:'🔒 안전한 다운로드 안내',officialNoticeBody:'뚝딱감자 데스크탑 펫은 아래 공식 홈페이지를 통해서만 배포합니다.',officialNoticeWarning:'사칭 및 악성 프로그램 피해 예방을 위해 브라우저 주소창의 도메인이 반드시 tuktakpotatofarmer.github.io인지 확인하고, 해당 공식 사이트에서만 다운로드해 주세요.',guideTitle:'사용설명서',guideBoxTitle:'사용설명서 바로가기',guideDesc:'자세한 사용방법을 확인해 봐!',newsHeading:'소식!',newsTitle:'뚝딱감자 신상 이모티콘 3탄 출시!',newsDesc:'새로운 이모티콘도 구경해 봐!',newsButton:'3탄 보러가기 ↗',copyright:'뚝딱감자 캐릭터와 창작물의 무단 복제·수정·재배포·상업적 이용을 금지합니다.',allReleases:'전체 버전 보기'},
+en:{heroTitle:'Tuktakpotato Desktop Pet — Free Download',heroSubtitle:'Spend time with Tuktakpotato on your computer!',heroDesc:'A little desktop friend you can type, pet, and focus with!',macDownload:'Download for macOS',winDownload:'Download for Windows',featureTitle:'What can we do together?',featureDesc:'Discover new reactions as you spend time together!',f1Title:'Typing reactions',f1Desc:'Tuktakpotato moves along as you type',f2Title:'Petting',f2Desc:'Hold your right mouse button and gently rub your potato',f3Title:'Focus timer',f3Desc:'Stay focused together for 1–60 minutes',f4Title:'Unlock animations & tools',f4Desc:'Unlock new animations and tools as time goes by',f5Title:'Daily quotes',f5Desc:'A little message from your potato every day',f6Title:'Activity records',f6Desc:'Track your petting and focus time',installTitle:'How to install',macStep1:'Open DMG → Move app to Applications',macStep2:'If blocked: System Settings → Privacy & Security → Open Anyway',macStep3:'Allow Input Monitoring → Restart the app',winStep1:'Download the EXE installer',winStep2:'Run installer → Follow setup instructions',winStep3:'Launch the app after installation',securityNote:'⚠️ Only allow macOS security exceptions for official downloads',officialNoticeTitle:'🔒 Download Safely',officialNoticeBody:'Tuktakpotato Desktop Pet is distributed only through the official website below.',officialNoticeWarning:'To prevent impersonation and malware, make sure the domain in your browser’s address bar is exactly tuktakpotatofarmer.github.io, and download only from the official site.',guideTitle:'User Guide',guideBoxTitle:'Open User Guides',guideDesc:'Find detailed instructions on how to use Tuktakpotato!',newsHeading:'News!',newsTitle:'Tuktakpotato Emoticon Pack 3 is out!',newsDesc:'Come take a look at the newest emoticons!',newsButton:'Explore Pack 3 ↗',copyright:'Unauthorized copying, modification, redistribution, and commercial use of Tuktakpotato creative assets are prohibited.',allReleases:'All releases'},
+zh:{heroTitle:'嘟哒土豆桌面宠物 免费下载',heroSubtitle:'在电脑上和嘟哒土豆一起玩吧！',heroDesc:'可以陪你打字、互动和专注的小小桌面伙伴！',macDownload:'下载 macOS 版',winDownload:'下载 Windows 版',featureTitle:'和嘟哒土豆一起做什么？',featureDesc:'相处越久，就能发现更多有趣的反应！',f1Title:'打字反应',f1Desc:'打字时嘟哒土豆也会动起来！',f2Title:'摸摸互动',f2Desc:'按住鼠标右键，轻轻移动来摸摸它',f3Title:'专注计时器',f3Desc:'一起专注 1 至 60 分钟',f4Title:'解锁动作和道具',f4Desc:'相处越久，解锁更多动作和道具',f5Title:'每日一句',f5Desc:'每天收到小土豆的一句话',f6Title:'活动记录',f6Desc:'记录摸摸和专注的时间',installTitle:'安装方法',macStep1:'打开 DMG → 将应用移至“应用程序”文件夹',macStep2:'若被阻止：系统设置 → 隐私与安全性 → 仍要打开',macStep3:'允许输入监控权限 → 重新启动应用',winStep1:'下载 EXE 安装文件',winStep2:'运行安装程序 → 按照屏幕提示安装',winStep3:'安装完成后启动应用',securityNote:'⚠️ 仅对官方来源的文件允许 macOS 安全例外',officialNoticeTitle:'🔒 安全下载提示',officialNoticeBody:'嘟哒土豆桌面宠物仅通过以下官方网站发布。',officialNoticeWarning:'为防止仿冒网站和恶意软件，请确认浏览器地址栏中的域名必须是 tuktakpotatofarmer.github.io，并且仅从该官方网站下载。',guideTitle:'使用说明',guideBoxTitle:'查看使用说明',guideDesc:'查看详细的使用方法！',newsHeading:'最新消息！',newsTitle:'嘟哒土豆表情包第 3 弹上线啦！',newsDesc:'快来看看新表情包！',newsButton:'查看第 3 弹 ↗',copyright:'未经授权，禁止复制、修改、重新分发或商业使用嘟哒土豆的原创素材。',allReleases:'查看所有版本'},
+ja:{heroTitle:'トゥクタクポテト デスクトップペット 無料配布',heroSubtitle:'パソコンでトゥクタクポテトと一緒に過ごそう！',heroDesc:'タイピングしたり、なでたり、一緒に集中できる小さな友だち！',macDownload:'macOS版\nダウンロード',winDownload:'Windows版\nダウンロード',featureTitle:'一緒に何をしよう？',featureDesc:'一緒に過ごすほど、新しい反応を発見できるよ！',f1Title:'タイピング反応',f1Desc:'タイピングすると一緒に動くよ！',f2Title:'なでなで',f2Desc:'右クリックを押したまま、やさしくなでてね',f3Title:'集中タイマー',f3Desc:'1〜60分、一緒に集中しよう',f4Title:'動きと道具を解放',f4Desc:'一緒に過ごすと、新しい動きや道具が開放されるよ',f5Title:'今日のひとこと',f5Desc:'毎日ポテトからメッセージが届くよ',f6Title:'活動記録',f6Desc:'なでなでや集中時間を記録できるよ',installTitle:'インストール方法',macStep1:'DMGを開く → アプリを「アプリケーション」に移動',macStep2:'ブロック時：システム設定 → プライバシーとセキュリティ → このまま開く',macStep3:'入力監視を許可 → アプリを再起動',winStep1:'EXEインストーラーをダウンロード',winStep2:'インストーラーを実行 → 画面の案内に従ってインストール',winStep3:'インストール完了後にアプリを起動',securityNote:'⚠️ macOSのセキュリティ例外は公式配布ファイルのみに許可',officialNoticeTitle:'🔒 安全なダウンロードのご案内',officialNoticeBody:'トゥクタクポテト デスクトップペットは、以下の公式サイトを通じてのみ配布しています。',officialNoticeWarning:'偽サイトや悪意のあるプログラムによる被害を防ぐため、ブラウザのアドレスバーのドメインが必ず tuktakpotatofarmer.github.io であることを確認し、公式サイトからのみダウンロードしてください。',guideTitle:'使い方ガイド',guideBoxTitle:'ガイドを開く',guideDesc:'詳しい使い方をチェック！',newsHeading:'お知らせ！',newsTitle:'トゥクタクポテト新作絵文字第3弾が登場！',newsDesc:'新作絵文字もぜひチェックしてね！',newsButton:'第3弾を見る ↗',copyright:'オリジナル素材の無断複製・改変・再配布・商用利用は禁止されています。',allReleases:'すべてのリリースを見る'}};
+const updateCopy = {
+  "ko": {
+    "versionLabel": "최신 버전",
+    "updateTitle": "업데이트 소식",
+    "updateIntro": "여러분이 보내주신 소중한 피드백을 반영하여 사용 편의성을 개선하고 일부 오류를 수정했어요!",
+    "patch1": "뚝딱감자 크기를 실시간으로 조절할 수 있도록 개선했어요.",
+    "patch2": "캐릭터 크기와 메뉴 및 글자 크기를 독립적으로 조절할 수 있도록 개선했어요.",
+    "patch3": "캐릭터 주변의 투명한 영역을 통해 뒤쪽 프로그램을 클릭할 수 있도록 개선했어요.",
+    "patch4": "팝업 창의 크기를 줄여도 글자와 UI의 비율이 유지되도록 수정했어요.",
+    "patch5": "설정창 하단에서 현재 프로그램 버전을 확인할 수 있어요.",
+    "updateHowTitle": "업데이트 방법",
+    "updateStep1": "기존 프로그램을 완전히 종료한 후 위에서 최신 버전을 다운로드해 주세요.",
+    "updateStep2": "기존 프로그램에 덮어쓰거나, 프로그램만 삭제한 후 새로 설치해도 괜찮아요.",
+    "updateStep3": "설치 후 프로그램을 실행하고 설정창 하단에서 v1.0.1을 확인해 주세요.",
+    "recordKeepTitle": "기존 사용 기록은 유지돼요!",
+    "recordKeepDesc": "사용 기록은 프로그램과 별도로 저장되므로 응용프로그램만 삭제하거나 덮어써도 유지돼요. 사용자 데이터 폴더는 삭제하지 말아 주세요.",
+    "updateThanks": "소중한 피드백을 보내주셔서 감사합니다. 🥔",
+    "macResetTitle": "🍎 macOS 사용자 필독! 업데이트 후 입력 모니터링 재설정",
+    "macResetIntro": "새로운 버전을 설치한 후에는 입력 모니터링 권한을 다시 허용해 주세요.",
+    "macResetStep1": "뚝딱감자 데스크탑 펫을 완전히 종료해 주세요.",
+    "macResetStep2": "시스템 설정 → 개인정보 보호 및 보안 → 입력 모니터링으로 이동해 주세요.",
+    "macResetStep3": "목록에서 Tuktakpotato Desktop Pet 항목을 선택해 주세요.",
+    "macResetStep4": "왼쪽 하단의 − (마이너스) 버튼을 눌러 기존 항목을 삭제해 주세요.",
+    "macResetStep5": "뚝딱감자 데스크탑 펫을 다시 실행해 주세요.",
+    "macResetStep6": "입력 모니터링 권한 요청이 나타나면 다시 허용해 주세요.",
+    "macResetNote": "권한을 허용한 뒤 필요한 경우 앱을 다시 실행해 주세요. 이 과정에서 기존 사용 기록이나 잠금 해제 진행 상황은 삭제되지 않아요!",
+    "updateButtonHint": "버튼을 눌러 업데이트 사항과 방법 확인하기",
+    "backHome": "홈으로 돌아가기"
+  },
+  "en": {
+    "versionLabel": "Latest version",
+    "updateTitle": "Update notes",
+    "updateIntro": "Thanks to your valuable feedback, we’ve improved usability and fixed several issues!",
+    "patch1": "Adjust Tuktakpotato’s size in real time.",
+    "patch2": "Adjust the character size and menu and font sizes independently.",
+    "patch3": "Click through transparent areas around the character to interact with applications behind it.",
+    "patch4": "Text and UI proportions are maintained when resizing popup windows.",
+    "patch5": "Check the current version at the bottom of the Settings window.",
+    "updateHowTitle": "How to update",
+    "updateStep1": "Completely quit the desktop pet, then download the latest version above.",
+    "updateStep2": "Replace the existing application, or remove only the application and reinstall it.",
+    "updateStep3": "Launch the app and check for v1.0.1 at the bottom of Settings.",
+    "recordKeepTitle": "Your activity records are preserved!",
+    "recordKeepDesc": "Records are stored separately from the application, so replacing or removing the app itself will not erase them. Please do not delete the user data folder.",
+    "updateThanks": "Thank you for your valuable feedback! 🥔",
+    "macResetTitle": "🍎 macOS: Reset Input Monitoring after updating",
+    "macResetIntro": "After installing a new version, please grant Input Monitoring permission again.",
+    "macResetStep1": "Completely quit Tuktakpotato Desktop Pet.",
+    "macResetStep2": "Open System Settings → Privacy & Security → Input Monitoring.",
+    "macResetStep3": "Select the Tuktakpotato Desktop Pet entry in the list.",
+    "macResetStep4": "Click the − (minus) button at the bottom left to remove the existing entry.",
+    "macResetStep5": "Launch Tuktakpotato Desktop Pet again.",
+    "macResetStep6": "When prompted for Input Monitoring permission, grant it again.",
+    "macResetNote": "Restart the app if necessary after granting permission. This process does not erase your activity records or unlock progress!",
+    "updateButtonHint": "Click to view update notes and instructions",
+    "backHome": "Back to home"
+  },
+  "zh": {
+    "versionLabel": "最新版本",
+    "updateTitle": "更新公告",
+    "updateIntro": "感谢大家提供的宝贵反馈！我们改善了使用体验，并修复了一些问题！",
+    "patch1": "现在可以实时调整嘟哒土豆的大小。",
+    "patch2": "可以独立调整角色大小以及菜单和文字大小。",
+    "patch3": "可以穿过角色周围的透明区域，点击后方的其他应用程序。",
+    "patch4": "缩小弹窗时，文字和界面元素仍能保持原有比例。",
+    "patch5": "可以在设置窗口底部查看当前版本号。",
+    "updateHowTitle": "如何更新",
+    "updateStep1": "请先完全退出桌宠，再从上方下载最新版本。",
+    "updateStep2": "可以直接覆盖安装，也可以仅删除旧版应用后重新安装。",
+    "updateStep3": "安装后启动桌宠，在设置窗口底部确认版本号为 v1.0.1。",
+    "recordKeepTitle": "之前的使用记录不会丢失哦！",
+    "recordKeepDesc": "使用记录独立于程序保存，仅删除或覆盖安装应用本身不会清除记录。请不要删除用户数据文件夹。",
+    "updateThanks": "感谢大家的宝贵反馈！🥔",
+    "macResetTitle": "🍎 macOS 用户必读！更新后重新设置输入监控权限",
+    "macResetIntro": "安装新版本后，请重新允许输入监控权限。",
+    "macResetStep1": "完全退出嘟哒土豆桌面宠物。",
+    "macResetStep2": "打开系统设置 → 隐私与安全性 → 输入监控。",
+    "macResetStep3": "选中列表中的 Tuktakpotato Desktop Pet 项目。",
+    "macResetStep4": "点击左下角的 −（减号）按钮，删除原有项目。",
+    "macResetStep5": "重新启动嘟哒土豆桌面宠物。",
+    "macResetStep6": "出现输入监控权限请求时，再次允许该权限。",
+    "macResetNote": "授权后如有需要，请重新启动应用。此操作不会清除已有的活动记录或解锁进度！",
+    "updateButtonHint": "点击查看更新内容和更新方法",
+    "backHome": "返回首页"
+  },
+  "ja": {
+    "versionLabel": "最新バージョン",
+    "updateTitle": "アップデートのお知らせ",
+    "updateIntro": "皆さまからいただいた貴重なフィードバックをもとに、使いやすさの改善と一部の不具合修正を行いました！",
+    "patch1": "キャラクターのサイズをリアルタイムで調整できるようになりました。",
+    "patch2": "キャラクターのサイズとメニュー・文字のサイズを個別に調整できるようになりました。",
+    "patch3": "キャラクター周辺の透明な部分を通して、背後のアプリをクリックできるようになりました。",
+    "patch4": "ポップアップウィンドウを縮小しても、文字やUIの比率が維持されるように修正しました。",
+    "patch5": "設定画面の下部で現在のバージョンを確認できるようになりました。",
+    "updateHowTitle": "アップデート方法",
+    "updateStep1": "デスクトップペットを完全に終了し、上のボタンから最新版をダウンロードしてください。",
+    "updateStep2": "上書きインストールするか、旧版のアプリ本体のみを削除して再インストールしてください。",
+    "updateStep3": "起動後、設定画面の下部で v1.0.1 と表示されていることをご確認ください。",
+    "recordKeepTitle": "これまでの記録は引き継がれます！",
+    "recordKeepDesc": "使用記録はアプリとは別に保存されているため、アプリ本体のみの削除や上書きでは消えません。ユーザーデータのフォルダは削除しないでください。",
+    "updateThanks": "貴重なフィードバックをありがとうございます！🥔",
+    "macResetTitle": "🍎 macOSユーザー必読！アップデート後の入力監視の再設定",
+    "macResetIntro": "新しいバージョンをインストールした後は、入力監視の権限を再度許可してください。",
+    "macResetStep1": "デスクトップペットを完全に終了してください。",
+    "macResetStep2": "システム設定 → プライバシーとセキュリティ → 入力監視を開いてください。",
+    "macResetStep3": "一覧から Tuktakpotato Desktop Pet の項目を選択してください。",
+    "macResetStep4": "左下の −（マイナス）ボタンを押して既存の項目を削除してください。",
+    "macResetStep5": "デスクトップペットを再び起動してください。",
+    "macResetStep6": "入力監視の許可を求められたら、再度許可してください。",
+    "macResetNote": "許可した後、必要に応じてアプリを再起動してください。この操作で活動記録やアンロックの進行状況が消えることはありません！",
+    "updateButtonHint": "ボタンを押して更新内容と方法を確認",
+    "backHome": "ホームに戻る"
+  }
+};
+const selector=document.getElementById('language');
+function setLanguage(lang){
+  if(!Object.hasOwn(updateCopy,lang)) lang='ko';
+  document.documentElement.lang=lang==='zh'?'zh-CN':lang;
+  document.title=updateCopy[lang].updateTitle+' · v1.0.1 | Tuktakpotato';
+  for(const [id,val] of Object.entries({...copy[lang],...updateCopy[lang]})){const el=document.getElementById(id);if(el)el.textContent=val;}
+  selector.value=lang;
+  for(const id of ['backLink','homeLogo'])document.getElementById(id).href='./index.html?lang='+encodeURIComponent(lang);
+  history.replaceState(null,'','?lang='+encodeURIComponent(lang));
+}
+selector.addEventListener('change',e=>setLanguage(e.target.value));
+setLanguage(new URLSearchParams(location.search).get('lang')||'ko');
+document.getElementById('siteLogo').addEventListener('error',function(){this.style.display='none';document.getElementById('logoFallback').style.display='block';});
+</script></body></html>
