@@ -25,6 +25,19 @@ Thanks to your valuable feedback, we've improved usability and fixed several iss
 
 **Your progress will be preserved!** Usage history and unlock progress are stored separately from the app. Replacing or removing only the application will preserve your records. Please do not delete the user data folder.
 
+#### 🍎 macOS: Reset Input Monitoring after updating
+
+After installing a new version, please grant Input Monitoring permission again.
+
+1. Completely quit Tuktakpotato Desktop Pet.
+2. Open System Settings → Privacy & Security → Input Monitoring.
+3. Select the Tuktakpotato Desktop Pet entry in the list.
+4. Click the − (minus) button at the bottom left to remove the existing entry.
+5. Launch Tuktakpotato Desktop Pet again.
+6. When prompted for Input Monitoring permission, grant it again.
+
+Restart the app if necessary after granting permission. This process does not erase your activity records or unlock progress!
+
 Enjoy your time with Tuktakpotato!  
 Thank you for your valuable feedback. 🥔
 
@@ -334,6 +347,10 @@ First, check whether typing animations are enabled in Settings.
 If you're using macOS, make sure Accessibility and Input Monitoring permissions are enabled under **System Settings → Privacy & Security**.
 
 If you've just changed these permissions, try completely closing and reopening the application.
+
+### Q. Typing reactions stopped working after updating on macOS.
+
+Follow the macOS Input Monitoring reset instructions at the top of this guide: remove the old permission entry, relaunch the app, and grant permission again.
 
 ### Q. I'm trying to pet Tuktakpotato, but the menu keeps opening!
 
