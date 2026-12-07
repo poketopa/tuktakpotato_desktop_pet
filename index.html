@@ -404,6 +404,8 @@ html[lang="ko"] .hero h1 {
 @media(max-width:480px){.version-line #versionLabel{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.version-line{gap:5px}.version-date{padding-left:5px}}
 
 .mac-reset{margin-top:12px;border:1px solid var(--line)}.mac-reset .mac-reset-note{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+
+.update-entry{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:11px 20px;border-radius:13px;background:var(--box);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:filter .15s}.update-entry:hover{filter:brightness(.97)}.update-entry-copy{display:flex;flex-direction:column;gap:1px;min-width:0}.update-entry strong{font-size:16px;line-height:1.4}.update-entry small{font-size:12px;color:var(--muted);line-height:1.4}.update-entry-arrow{font-size:26px;color:#526b35;line-height:1}.update-section{margin-top:12px}@media(max-width:700px){.update-entry{padding:10px 14px}.update-entry strong{font-size:14px}.update-entry small{font-size:11px}}
 </style>
 </head>
 <body>
@@ -432,27 +434,7 @@ html[lang="ko"] .hero h1 {
   </nav>
   <div class="version-line"><span id="versionLabel">최신 버전</span> <strong>v1.0.1</strong><span class="version-date">2026.12.07</span></div>
 </div></section>
-<section class="section update-section" aria-labelledby="updateTitle">
-  <div class="update-heading"><h2 class="section-heading" id="updateTitle">업데이트 소식</h2><span class="update-tag">v1.0.1</span></div>
-  <div class="update-grid">
-    <div class="panel update-card">
-      <p id="updateIntro">여러분이 보내주신 소중한 피드백을 반영하여 사용 편의성을 개선하고 일부 오류를 수정했어요!</p>
-      <ul class="update-list"><li id="patch1">뚝딱감자 크기를 실시간으로 조절할 수 있도록 개선했어요.</li><li id="patch2">캐릭터 크기와 메뉴 및 글자 크기를 독립적으로 조절할 수 있도록 개선했어요.</li><li id="patch3">캐릭터 주변의 투명한 영역을 통해 뒤쪽 프로그램을 클릭할 수 있도록 개선했어요.</li><li id="patch4">팝업 창의 크기를 줄여도 글자와 UI의 비율이 유지되도록 수정했어요.</li><li id="patch5">설정창 하단에서 현재 프로그램 버전을 확인할 수 있어요.</li></ul>
-      <p id="updateThanks">소중한 피드백을 보내주셔서 감사합니다. 🥔</p>
-    </div>
-    <div class="panel update-card">
-      <h3 id="updateHowTitle">업데이트 방법</h3>
-      <ol class="update-list"><li id="updateStep1">기존 프로그램을 완전히 종료한 후 위에서 최신 버전을 다운로드해 주세요.</li><li id="updateStep2">기존 프로그램에 덮어쓰거나, 프로그램만 삭제한 후 새로 설치해도 괜찮아요.</li><li id="updateStep3">설치 후 프로그램을 실행하고 설정창 하단에서 v1.0.1을 확인해 주세요.</li></ol>
-      <div class="update-record"><strong id="recordKeepTitle">기존 사용 기록은 유지돼요!</strong><p id="recordKeepDesc">사용 기록은 프로그램과 별도로 저장되므로 응용프로그램만 삭제하거나 덮어써도 유지돼요. 사용자 데이터 폴더는 삭제하지 말아 주세요.</p></div>
-    </div>
-  </div>
-  <div class="panel update-card mac-reset" aria-labelledby="macResetTitle">
-    <h3 id="macResetTitle">🍎 macOS 사용자 필독! 업데이트 후 입력 모니터링 재설정</h3>
-    <p id="macResetIntro">새로운 버전을 설치한 후에는 입력 모니터링 권한을 다시 허용해 주세요.</p>
-    <ol class="update-list"><li id="macResetStep1">뚝딱감자 데스크탑 펫을 완전히 종료해 주세요.</li><li id="macResetStep2">시스템 설정 → 개인정보 보호 및 보안 → 입력 모니터링으로 이동해 주세요.</li><li id="macResetStep3">목록에서 Tuktakpotato Desktop Pet 항목을 선택해 주세요.</li><li id="macResetStep4">왼쪽 하단의 − (마이너스) 버튼을 눌러 기존 항목을 삭제해 주세요.</li><li id="macResetStep5">뚝딱감자 데스크탑 펫을 다시 실행해 주세요.</li><li id="macResetStep6">입력 모니터링 권한 요청이 나타나면 다시 허용해 주세요.</li></ol>
-    <p class="mac-reset-note" id="macResetNote">권한을 허용한 뒤 필요한 경우 앱을 다시 실행해 주세요. 이 과정에서 기존 사용 기록이나 잠금 해제 진행 상황은 삭제되지 않아요!</p>
-  </div>
-</section>
+<section class="update-section"><a class="update-entry" id="updatePageLink" href="./updates.html?lang=ko"><span class="update-entry-copy"><strong><span id="updateTitle">업데이트 소식</span> · v1.0.1</strong><small id="updateButtonHint">업데이트 사항 및 방법 확인하기</small></span><span class="update-entry-arrow" aria-hidden="true">›</span></a></section>
 <section class="section"><h2 class="section-heading" id="featureTitle">뚝딱감자랑 뭐 하고 놀까?</h2><div class="features">
 <div class="feature"><div class="feature-heading"><span class="emoji" aria-hidden="true">⌨️</span><h3 id="f1Title">타이핑 반응</h3></div><img class="feature-media" src="./assets/feature-typing.webp" alt="타이핑 반응 시연 화면" loading="lazy" decoding="async"><p id="f1Desc">글을 입력하면 뚝딱감자도 함께 움직여</p></div>
 <div class="feature"><div class="feature-heading"><span class="emoji" aria-hidden="true">❤️</span><h3 id="f2Title">쓰다듬기</h3></div><img class="feature-media" src="./assets/feature-petting.webp" alt="쓰다듬기 시연 화면" loading="lazy" decoding="async"><p id="f2Desc">마우스 오른쪽 버튼을 누르고 살살 문질러 줘</p></div>
@@ -521,7 +503,9 @@ const updateCopy = {
     "macResetStep4": "왼쪽 하단의 − (마이너스) 버튼을 눌러 기존 항목을 삭제해 주세요.",
     "macResetStep5": "뚝딱감자 데스크탑 펫을 다시 실행해 주세요.",
     "macResetStep6": "입력 모니터링 권한 요청이 나타나면 다시 허용해 주세요.",
-    "macResetNote": "권한을 허용한 뒤 필요한 경우 앱을 다시 실행해 주세요. 이 과정에서 기존 사용 기록이나 잠금 해제 진행 상황은 삭제되지 않아요!"
+    "macResetNote": "권한을 허용한 뒤 필요한 경우 앱을 다시 실행해 주세요. 이 과정에서 기존 사용 기록이나 잠금 해제 진행 상황은 삭제되지 않아요!",
+    "updateButtonHint": "업데이트 사항 및 방법 확인하기",
+    "backHome": "홈으로 돌아가기"
   },
   "en": {
     "versionLabel": "Latest version",
@@ -547,7 +531,9 @@ const updateCopy = {
     "macResetStep4": "Click the − (minus) button at the bottom left to remove the existing entry.",
     "macResetStep5": "Launch Tuktakpotato Desktop Pet again.",
     "macResetStep6": "When prompted for Input Monitoring permission, grant it again.",
-    "macResetNote": "Restart the app if necessary after granting permission. This process does not erase your activity records or unlock progress!"
+    "macResetNote": "Restart the app if necessary after granting permission. This process does not erase your activity records or unlock progress!",
+    "updateButtonHint": "Click to view update notes and instructions",
+    "backHome": "Back to home"
   },
   "zh": {
     "versionLabel": "最新版本",
@@ -573,7 +559,9 @@ const updateCopy = {
     "macResetStep4": "点击左下角的 −（减号）按钮，删除原有项目。",
     "macResetStep5": "重新启动嘟哒土豆桌面宠物。",
     "macResetStep6": "出现输入监控权限请求时，再次允许该权限。",
-    "macResetNote": "授权后如有需要，请重新启动应用。此操作不会清除已有的活动记录或解锁进度！"
+    "macResetNote": "授权后如有需要，请重新启动应用。此操作不会清除已有的活动记录或解锁进度！",
+    "updateButtonHint": "点击查看更新内容和更新方法",
+    "backHome": "返回首页"
   },
   "ja": {
     "versionLabel": "最新バージョン",
@@ -599,7 +587,9 @@ const updateCopy = {
     "macResetStep4": "左下の −（マイナス）ボタンを押して既存の項目を削除してください。",
     "macResetStep5": "デスクトップペットを再び起動してください。",
     "macResetStep6": "入力監視の許可を求められたら、再度許可してください。",
-    "macResetNote": "許可した後、必要に応じてアプリを再起動してください。この操作で活動記録やアンロックの進行状況が消えることはありません！"
+    "macResetNote": "許可した後、必要に応じてアプリを再起動してください。この操作で活動記録やアンロックの進行状況が消えることはありません！",
+    "updateButtonHint": "ボタンを押して更新内容と方法を確認",
+    "backHome": "ホームに戻る"
   }
 };
 let downloadTotals = null;
@@ -626,9 +616,10 @@ function setLanguage(lang) {
   guideLink.textContent = guide.label;
   guideLink.hreflang = lang === 'zh' ? 'zh-CN' : lang;
   selector.value = lang;
+  document.getElementById("updatePageLink").href = "./updates.html?lang=" + encodeURIComponent(lang);
   showDownloadCounts();
 }
-selector.addEventListener('change',e=>setLanguage(e.target.value));setLanguage('ko');
+selector.addEventListener('change',e=>setLanguage(e.target.value));setLanguage(Object.hasOwn(copy, new URLSearchParams(location.search).get('lang')) ? new URLSearchParams(location.search).get('lang') : 'ko');
 document.getElementById('siteLogo').addEventListener('error',function(){this.style.display='none';document.getElementById('logoFallback').style.display='block';});
 
 /* Public GitHub Release asset counts (not unique installs).
