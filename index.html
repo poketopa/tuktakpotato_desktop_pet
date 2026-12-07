@@ -394,6 +394,15 @@ html[lang="ko"] .hero h1 {
 .official-distribution-note strong{display:block;margin-bottom:3px;font-size:14px}
 .official-distribution-note .official-url{display:block;width:fit-content;max-width:100%;font-weight:750;color:#526b35;margin:5px 0;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}
 .official-distribution-note p{margin:0}
+
+/* v1.0.1 update panel — uses the existing brand palette and card layout. */
+.version-line{position:absolute;right:23px;bottom:17px;display:flex;align-items:center;justify-content:flex-end;gap:6px;height:34px;margin:0;color:var(--ink);font-family:inherit;font-size:12px;font-weight:800;letter-spacing:.01em;white-space:nowrap}
+.version-line strong{font:inherit;color:inherit}.version-date{border-left:1px solid currentColor;padding-left:6px}
+.update-section{margin-top:24px}.update-heading{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.update-tag{font-size:13px;font-weight:800;color:#526b35}
+.update-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}.update-card{min-width:0;font-size:14px;line-height:1.65}.update-card h3{font-size:18px;margin:0 0 10px;line-height:1.4}.update-card p{margin:0 0 10px}.update-list{margin:0 0 14px;padding-inline-start:21px}.update-list li{margin:0 0 7px}.update-list li:last-child{margin-bottom:0}.update-card #updateThanks{font-size:13px;color:var(--muted);margin:0}.update-record{border:1px solid var(--line);background:var(--white);border-radius:10px;padding:12px 14px}.update-record strong{display:block;color:#526b35;margin-bottom:4px}.update-record p{margin:0;font-size:13px;line-height:1.6}
+@media(max-width:700px){.update-grid{grid-template-columns:1fr}.update-section{margin-top:21px}.update-card{padding:20px}.version-line{right:15px;bottom:14px}}
+@media(max-width:480px){.version-line #versionLabel{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.version-line{gap:5px}.version-date{padding-left:5px}}
+
 </style>
 </head>
 <body>
@@ -408,11 +417,11 @@ html[lang="ko"] .hero h1 {
   <p class="hero-subtitle" id="heroSubtitle">나만의 뚝딱감자와 함께 해봐!</p>
   <div class="downloads">
     <div class="download-group">
-      <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.dmg"><span class="symbol" aria-hidden="true">🍎</span><span class="download-copy"><span class="download-label" id="macDownload">macOS 다운로드</span><small>DMG</small></span></a>
+      <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/download/v1.0.1/Tuktakpotato_Desktop_Pet.dmg"><span class="symbol" aria-hidden="true">🍎</span><span class="download-copy"><span class="download-label" id="macDownload">macOS 다운로드</span><small>DMG</small></span></a>
       <span class="download-count" id="macDownloadCount" aria-live="polite">다운로드 횟수 확인 중…</span>
     </div>
     <div class="download-group">
-      <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.exe"><span class="symbol" aria-hidden="true">🖥️</span><span class="download-copy"><span class="download-label" id="winDownload">Windows 다운로드</span><small>EXE</small></span></a>
+      <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/download/v1.0.1/Tuktakpotato_Desktop_Pet.exe"><span class="symbol" aria-hidden="true">🖥️</span><span class="download-copy"><span class="download-label" id="winDownload">Windows 다운로드</span><small>EXE</small></span></a>
       <span class="download-count" id="winDownloadCount" aria-live="polite">다운로드 횟수 확인 중…</span>
     </div>
   </div>
@@ -420,7 +429,23 @@ html[lang="ko"] .hero h1 {
     <a class="social-link" href="https://www.instagram.com/tuktakpotato/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
     <a class="social-link" href="https://x.com/tuktakpotato" target="_blank" rel="noopener noreferrer" aria-label="X">X</a>
   </nav>
+  <div class="version-line"><span id="versionLabel">최신 버전</span> <strong>v1.0.1</strong><span class="version-date">2026.12.07</span></div>
 </div></section>
+<section class="section update-section" aria-labelledby="updateTitle">
+  <div class="update-heading"><h2 class="section-heading" id="updateTitle">업데이트 소식</h2><span class="update-tag">v1.0.1</span></div>
+  <div class="update-grid">
+    <div class="panel update-card">
+      <p id="updateIntro">여러분이 보내주신 소중한 피드백을 반영하여 사용 편의성을 개선하고 일부 오류를 수정했어요!</p>
+      <ul class="update-list"><li id="patch1">뚝딱감자 크기를 실시간으로 조절할 수 있도록 개선했어요.</li><li id="patch2">캐릭터 크기와 메뉴 및 글자 크기를 독립적으로 조절할 수 있도록 개선했어요.</li><li id="patch3">캐릭터 주변의 투명한 영역을 통해 뒤쪽 프로그램을 클릭할 수 있도록 개선했어요.</li><li id="patch4">팝업 창의 크기를 줄여도 글자와 UI의 비율이 유지되도록 수정했어요.</li><li id="patch5">설정창 하단에서 현재 프로그램 버전을 확인할 수 있어요.</li></ul>
+      <p id="updateThanks">소중한 피드백을 보내주셔서 감사합니다. 🥔</p>
+    </div>
+    <div class="panel update-card">
+      <h3 id="updateHowTitle">업데이트 방법</h3>
+      <ol class="update-list"><li id="updateStep1">기존 프로그램을 완전히 종료한 후 위에서 최신 버전을 다운로드해 주세요.</li><li id="updateStep2">기존 프로그램에 덮어쓰거나, 프로그램만 삭제한 후 새로 설치해도 괜찮아요.</li><li id="updateStep3">설치 후 프로그램을 실행하고 설정창 하단에서 v1.0.1을 확인해 주세요.</li></ol>
+      <div class="update-record"><strong id="recordKeepTitle">기존 사용 기록은 유지돼요!</strong><p id="recordKeepDesc">사용 기록은 프로그램과 별도로 저장되므로 응용프로그램만 삭제하거나 덮어써도 유지돼요. 사용자 데이터 폴더는 삭제하지 말아 주세요.</p></div>
+    </div>
+  </div>
+</section>
 <section class="section"><h2 class="section-heading" id="featureTitle">뚝딱감자랑 뭐 하고 놀까?</h2><div class="features">
 <div class="feature"><div class="feature-heading"><span class="emoji" aria-hidden="true">⌨️</span><h3 id="f1Title">타이핑 반응</h3></div><img class="feature-media" src="./assets/feature-typing.webp" alt="타이핑 반응 시연 화면" loading="lazy" decoding="async"><p id="f1Desc">글을 입력하면 뚝딱감자도 함께 움직여</p></div>
 <div class="feature"><div class="feature-heading"><span class="emoji" aria-hidden="true">❤️</span><h3 id="f2Title">쓰다듬기</h3></div><img class="feature-media" src="./assets/feature-petting.webp" alt="쓰다듬기 시연 화면" loading="lazy" decoding="async"><p id="f2Desc">마우스 오른쪽 버튼을 누르고 살살 문질러 줘</p></div>
@@ -443,7 +468,7 @@ html[lang="ko"] .hero h1 {
       <h3 class="card-title" id="guideBoxTitle">사용설명서 바로가기</h3>
       <p class="card-desc" id="guideDesc">자세한 사용방법을 확인해 봐!</p>
       <div class="guide-links">
-        <a class="guide-link" id="languageGuideLink" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/blob/main/USER_GUIDE_KO.md">한국어 사용설명서 보기</a>
+        <a class="guide-link" id="languageGuideLink" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/download/v1.0.1/USER_GUIDE_KO.md">한국어 사용설명서 다운로드</a>
       </div>
     </div>
   </div>
@@ -451,7 +476,7 @@ html[lang="ko"] .hero h1 {
     <h2 class="section-heading" id="newsHeading">소식!</h2>
     <div class="bottom-card news">
       <div><h3 class="card-title" id="newsTitle">뚝딱감자 신상 이모티콘 3탄 출시!</h3><p class="card-desc" id="newsDesc">새로운 이모티콘도 구경해 봐!</p></div>
-      <a class="news-link" id="newsLink" href="https://e.kakao.com/app/t/glitchy-tuktakpotato-3?t_ch=shared_item&t_obj=shared_item" target="_blank" rel="noopener noreferrer"><span id="newsButton">3탄 보러가기 ↗</span></a>
+      <a class="news-link" id="newsLink" href="https://e.kakao.com/t/glitchy-tuktakpotato-2?t_obj=hot_all_item" target="_blank" rel="noopener noreferrer"><span id="newsButton">3탄 보러가기 ↗</span></a>
     </div>
   </div>
 </section>
@@ -464,6 +489,80 @@ ko:{heroTitle:'뚝딱감자 데스크탑 펫 무료배포',heroSubtitle:'나만�
 en:{heroTitle:'Tuktakpotato Desktop Pet — Free Download',heroSubtitle:'Spend time with Tuktakpotato on your computer!',heroDesc:'A little desktop friend you can type, pet, and focus with!',macDownload:'Download for macOS',winDownload:'Download for Windows',featureTitle:'What can we do together?',featureDesc:'Discover new reactions as you spend time together!',f1Title:'Typing reactions',f1Desc:'Tuktakpotato moves along as you type',f2Title:'Petting',f2Desc:'Hold your right mouse button and gently rub your potato',f3Title:'Focus timer',f3Desc:'Stay focused together for 1–60 minutes',f4Title:'Unlock animations & tools',f4Desc:'Unlock new animations and tools as time goes by',f5Title:'Daily quotes',f5Desc:'A little message from your potato every day',f6Title:'Activity records',f6Desc:'Track your petting and focus time',installTitle:'How to install',macStep1:'Open DMG → Move app to Applications',macStep2:'If blocked: System Settings → Privacy & Security → Open Anyway',macStep3:'Allow Input Monitoring → Restart the app',winStep1:'Download the EXE installer',winStep2:'Run installer → Follow setup instructions',winStep3:'Launch the app after installation',securityNote:'⚠️ Only allow macOS security exceptions for official downloads',officialNoticeTitle:'🔒 Download Safely',officialNoticeBody:'Tuktakpotato Desktop Pet is distributed only through the official website below.',officialNoticeWarning:'To prevent impersonation and malware, make sure the domain in your browser’s address bar is exactly tuktakpotatofarmer.github.io, and download only from the official site.',guideTitle:'User Guide',guideBoxTitle:'Open User Guides',guideDesc:'Find detailed instructions on how to use Tuktakpotato!',newsHeading:'News!',newsTitle:'Tuktakpotato Emoticon Pack 3 is out!',newsDesc:'Come take a look at the newest emoticons!',newsButton:'Explore Pack 3 ↗',copyright:'Unauthorized copying, modification, redistribution, and commercial use of Tuktakpotato creative assets are prohibited.',allReleases:'All releases'},
 zh:{heroTitle:'嘟哒土豆桌面宠物 免费下载',heroSubtitle:'在电脑上和嘟哒土豆一起玩吧！',heroDesc:'可以陪你打字、互动和专注的小小桌面伙伴！',macDownload:'下载 macOS 版',winDownload:'下载 Windows 版',featureTitle:'和嘟哒土豆一起做什么？',featureDesc:'相处越久，就能发现更多有趣的反应！',f1Title:'打字反应',f1Desc:'打字时嘟哒土豆也会动起来！',f2Title:'摸摸互动',f2Desc:'按住鼠标右键，轻轻移动来摸摸它',f3Title:'专注计时器',f3Desc:'一起专注 1 至 60 分钟',f4Title:'解锁动作和道具',f4Desc:'相处越久，解锁更多动作和道具',f5Title:'每日一句',f5Desc:'每天收到小土豆的一句话',f6Title:'活动记录',f6Desc:'记录摸摸和专注的时间',installTitle:'安装方法',macStep1:'打开 DMG → 将应用移至“应用程序”文件夹',macStep2:'若被阻止：系统设置 → 隐私与安全性 → 仍要打开',macStep3:'允许输入监控权限 → 重新启动应用',winStep1:'下载 EXE 安装文件',winStep2:'运行安装程序 → 按照屏幕提示安装',winStep3:'安装完成后启动应用',securityNote:'⚠️ 仅对官方来源的文件允许 macOS 安全例外',officialNoticeTitle:'🔒 安全下载提示',officialNoticeBody:'嘟哒土豆桌面宠物仅通过以下官方网站发布。',officialNoticeWarning:'为防止仿冒网站和恶意软件，请确认浏览器地址栏中的域名必须是 tuktakpotatofarmer.github.io，并且仅从该官方网站下载。',guideTitle:'使用说明',guideBoxTitle:'查看使用说明',guideDesc:'查看详细的使用方法！',newsHeading:'最新消息！',newsTitle:'嘟哒土豆表情包第 3 弹上线啦！',newsDesc:'快来看看新表情包！',newsButton:'查看第 3 弹 ↗',copyright:'未经授权，禁止复制、修改、重新分发或商业使用嘟哒土豆的原创素材。',allReleases:'查看所有版本'},
 ja:{heroTitle:'トゥクタクポテト デスクトップペット 無料配布',heroSubtitle:'パソコンでトゥクタクポテトと一緒に過ごそう！',heroDesc:'タイピングしたり、なでたり、一緒に集中できる小さな友だち！',macDownload:'macOS版\nダウンロード',winDownload:'Windows版\nダウンロード',featureTitle:'一緒に何をしよう？',featureDesc:'一緒に過ごすほど、新しい反応を発見できるよ！',f1Title:'タイピング反応',f1Desc:'タイピングすると一緒に動くよ！',f2Title:'なでなで',f2Desc:'右クリックを押したまま、やさしくなでてね',f3Title:'集中タイマー',f3Desc:'1〜60分、一緒に集中しよう',f4Title:'動きと道具を解放',f4Desc:'一緒に過ごすと、新しい動きや道具が開放されるよ',f5Title:'今日のひとこと',f5Desc:'毎日ポテトからメッセージが届くよ',f6Title:'活動記録',f6Desc:'なでなでや集中時間を記録できるよ',installTitle:'インストール方法',macStep1:'DMGを開く → アプリを「アプリケーション」に移動',macStep2:'ブロック時：システム設定 → プライバシーとセキュリティ → このまま開く',macStep3:'入力監視を許可 → アプリを再起動',winStep1:'EXEインストーラーをダウンロード',winStep2:'インストーラーを実行 → 画面の案内に従ってインストール',winStep3:'インストール完了後にアプリを起動',securityNote:'⚠️ macOSのセキュリティ例外は公式配布ファイルのみに許可',officialNoticeTitle:'🔒 安全なダウンロードのご案内',officialNoticeBody:'トゥクタクポテト デスクトップペットは、以下の公式サイトを通じてのみ配布しています。',officialNoticeWarning:'偽サイトや悪意のあるプログラムによる被害を防ぐため、ブラウザのアドレスバーのドメインが必ず tuktakpotatofarmer.github.io であることを確認し、公式サイトからのみダウンロードしてください。',guideTitle:'使い方ガイド',guideBoxTitle:'ガイドを開く',guideDesc:'詳しい使い方をチェック！',newsHeading:'お知らせ！',newsTitle:'トゥクタクポテト新作絵文字第3弾が登場！',newsDesc:'新作絵文字もぜひチェックしてね！',newsButton:'第3弾を見る ↗',copyright:'オリジナル素材の無断複製・改変・再配布・商用利用は禁止されています。',allReleases:'すべてのリリースを見る'}};
+const updateCopy = {
+  "ko": {
+    "versionLabel": "최신 버전",
+    "updateTitle": "업데이트 소식",
+    "updateIntro": "여러분이 보내주신 소중한 피드백을 반영하여 사용 편의성을 개선하고 일부 오류를 수정했어요!",
+    "patch1": "뚝딱감자 크기를 실시간으로 조절할 수 있도록 개선했어요.",
+    "patch2": "캐릭터 크기와 메뉴 및 글자 크기를 독립적으로 조절할 수 있도록 개선했어요.",
+    "patch3": "캐릭터 주변의 투명한 영역을 통해 뒤쪽 프로그램을 클릭할 수 있도록 개선했어요.",
+    "patch4": "팝업 창의 크기를 줄여도 글자와 UI의 비율이 유지되도록 수정했어요.",
+    "patch5": "설정창 하단에서 현재 프로그램 버전을 확인할 수 있어요.",
+    "updateHowTitle": "업데이트 방법",
+    "updateStep1": "기존 프로그램을 완전히 종료한 후 위에서 최신 버전을 다운로드해 주세요.",
+    "updateStep2": "기존 프로그램에 덮어쓰거나, 프로그램만 삭제한 후 새로 설치해도 괜찮아요.",
+    "updateStep3": "설치 후 프로그램을 실행하고 설정창 하단에서 v1.0.1을 확인해 주세요.",
+    "recordKeepTitle": "기존 사용 기록은 유지돼요!",
+    "recordKeepDesc": "사용 기록은 프로그램과 별도로 저장되므로 응용프로그램만 삭제하거나 덮어써도 유지돼요. 사용자 데이터 폴더는 삭제하지 말아 주세요.",
+    "updateThanks": "소중한 피드백을 보내주셔서 감사합니다. 🥔",
+    "guideDownloadLabel": "한국어 사용설명서 다운로드"
+  },
+  "en": {
+    "versionLabel": "Latest version",
+    "updateTitle": "Update notes",
+    "updateIntro": "Thanks to your valuable feedback, we’ve improved usability and fixed several issues!",
+    "patch1": "Adjust Tuktakpotato’s size in real time.",
+    "patch2": "Adjust the character size and menu and font sizes independently.",
+    "patch3": "Click through transparent areas around the character to interact with applications behind it.",
+    "patch4": "Text and UI proportions are maintained when resizing popup windows.",
+    "patch5": "Check the current version at the bottom of the Settings window.",
+    "updateHowTitle": "How to update",
+    "updateStep1": "Completely quit the desktop pet, then download the latest version above.",
+    "updateStep2": "Replace the existing application, or remove only the application and reinstall it.",
+    "updateStep3": "Launch the app and check for v1.0.1 at the bottom of Settings.",
+    "recordKeepTitle": "Your activity records are preserved!",
+    "recordKeepDesc": "Records are stored separately from the application, so replacing or removing the app itself will not erase them. Please do not delete the user data folder.",
+    "updateThanks": "Thank you for your valuable feedback! 🥔",
+    "guideDownloadLabel": "Download English User Guide"
+  },
+  "zh": {
+    "versionLabel": "最新版本",
+    "updateTitle": "更新公告",
+    "updateIntro": "感谢大家提供的宝贵反馈！我们改善了使用体验，并修复了一些问题！",
+    "patch1": "现在可以实时调整嘟哒土豆的大小。",
+    "patch2": "可以独立调整角色大小以及菜单和文字大小。",
+    "patch3": "可以穿过角色周围的透明区域，点击后方的其他应用程序。",
+    "patch4": "缩小弹窗时，文字和界面元素仍能保持原有比例。",
+    "patch5": "可以在设置窗口底部查看当前版本号。",
+    "updateHowTitle": "如何更新",
+    "updateStep1": "请先完全退出桌宠，再从上方下载最新版本。",
+    "updateStep2": "可以直接覆盖安装，也可以仅删除旧版应用后重新安装。",
+    "updateStep3": "安装后启动桌宠，在设置窗口底部确认版本号为 v1.0.1。",
+    "recordKeepTitle": "之前的使用记录不会丢失哦！",
+    "recordKeepDesc": "使用记录独立于程序保存，仅删除或覆盖安装应用本身不会清除记录。请不要删除用户数据文件夹。",
+    "updateThanks": "感谢大家的宝贵反馈！🥔",
+    "guideDownloadLabel": "下载简体中文使用指南"
+  },
+  "ja": {
+    "versionLabel": "最新バージョン",
+    "updateTitle": "アップデートのお知らせ",
+    "updateIntro": "皆さまからいただいた貴重なフィードバックをもとに、使いやすさの改善と一部の不具合修正を行いました！",
+    "patch1": "キャラクターのサイズをリアルタイムで調整できるようになりました。",
+    "patch2": "キャラクターのサイズとメニュー・文字のサイズを個別に調整できるようになりました。",
+    "patch3": "キャラクター周辺の透明な部分を通して、背後のアプリをクリックできるようになりました。",
+    "patch4": "ポップアップウィンドウを縮小しても、文字やUIの比率が維持されるように修正しました。",
+    "patch5": "設定画面の下部で現在のバージョンを確認できるようになりました。",
+    "updateHowTitle": "アップデート方法",
+    "updateStep1": "デスクトップペットを完全に終了し、上のボタンから最新版をダウンロードしてください。",
+    "updateStep2": "上書きインストールするか、旧版のアプリ本体のみを削除して再インストールしてください。",
+    "updateStep3": "起動後、設定画面の下部で v1.0.1 と表示されていることをご確認ください。",
+    "recordKeepTitle": "これまでの記録は引き継がれます！",
+    "recordKeepDesc": "使用記録はアプリとは別に保存されているため、アプリ本体のみの削除や上書きでは消えません。ユーザーデータのフォルダは削除しないでください。",
+    "updateThanks": "貴重なフィードバックをありがとうございます！🥔",
+    "guideDownloadLabel": "日本語の使用ガイドをダウンロード"
+  }
+};
 let downloadTotals = null;
 let downloadStatsFailed = false;
 const selector=document.getElementById('language');
@@ -473,9 +572,9 @@ const guideFiles = {
   zh: {file: 'USER_GUIDE_ZH.md', label: '查看简体中文使用说明'},
   ja: {file: 'USER_GUIDE_JA.md', label: '日本語の使用ガイドを見る'}
 };
-const guideBaseUrl = 'https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/blob/main/';
+const guideBaseUrl = 'https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/download/v1.0.1/';
 function setLanguage(lang) {
-  const values = copy[lang] || copy.ko;
+  const values = {...(copy[lang] || copy.ko), ...(updateCopy[lang] || updateCopy.ko)};
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
   document.title = values.heroTitle;
   Object.entries(values).forEach(([id, val]) => {
@@ -485,7 +584,7 @@ function setLanguage(lang) {
   const guide = guideFiles[lang] || guideFiles.ko;
   const guideLink = document.getElementById('languageGuideLink');
   guideLink.href = guideBaseUrl + guide.file;
-  guideLink.textContent = guide.label;
+  guideLink.textContent = values.guideDownloadLabel;
   guideLink.hreflang = lang === 'zh' ? 'zh-CN' : lang;
   selector.value = lang;
   showDownloadCounts();
