@@ -1,5 +1,38 @@
 # 🥔 Tuktakpotato Desktop Pet User Guide!
 
+**v1.0.1 · 2026.12.07**
+
+---
+
+## 🆕 v1.0.1 Update Notes
+
+Thanks to your valuable feedback, we've improved usability and fixed several issues!
+
+### What's New
+
+- Adjust Tuktakpotato's size in real time.
+- Adjust character size and menu and text size independently.
+- Click through transparent areas around the character to interact with applications behind it.
+- Maintain text and UI proportions when resizing popup windows.
+- Check the current version number at the bottom of the Settings window.
+
+### How to Update
+
+1. Completely quit Tuktakpotato Desktop Pet.
+2. Download the v1.0.1 installer for your operating system below.
+3. On macOS, replace the existing app in Applications or remove it and install the new app. On Windows, install over the existing installation or uninstall the old app and run the new installer.
+4. Launch the app and check that `v1.0.1` appears at the bottom of Settings.
+
+**Your progress will be preserved!** Usage history and unlock progress are stored separately from the app. Replacing or removing only the application will preserve your records. Please do not delete the user data folder.
+
+Enjoy your time with Tuktakpotato!  
+Thank you for your valuable feedback. 🥔
+
+- 🍎 macOS: [`Tuktakpotato_Desktop_Pet.dmg`](https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/download/v1.0.1/Tuktakpotato_Desktop_Pet.dmg)
+- 🖥️ Windows: [`Tuktakpotato_Desktop_Pet.exe`](https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/download/v1.0.1/Tuktakpotato_Desktop_Pet.exe)
+
+---
+
 ### A Little Potato Has Moved Into Your Computer! 🤓
 
 Hi! I'm Tuktakpotato! 🥔
@@ -20,8 +53,8 @@ Tuktakpotato Desktop Pet is available for **macOS and Windows**!
 
 Download the file that matches your operating system from the **Assets** section of the GitHub Release.
 
-- 🍎 **macOS:** `Tuktakpotato_Desktop_Pet.dmg`
-- 🖥️ **Windows:** `Tuktakpotato_Desktop_Pet.exe`
+- 🍎 **macOS:** [`Tuktakpotato_Desktop_Pet.dmg`](https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.dmg)
+- 🖥️ **Windows:** [`Tuktakpotato_Desktop_Pet.exe`](https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.exe)
 
 Depending on your operating system, you may need to adjust certain security or accessibility permissions when launching the application for the first time.
 
@@ -276,12 +309,15 @@ You can customize Tuktakpotato to suit your preferences!
 
 | Setting | Options |
 |---|---|
-| Text Size | Small / Medium / Large |
+| Character Size | Real-time adjustment using a slider |
+| Menu and Text Size | Independent of character size; applied when the slider is released |
 | Opacity | Adjustable from 10% to 100% |
 | Typing Animations | On / Off |
 | Timer Color | Choose from 9 colors |
 | Timer Size | Small / Medium / Large |
 | Language | Korean / English / Simplified Chinese / Japanese |
+
+When you resize a popup, its UI size is preserved and scrollbars appear when needed. Click or drag sliders to change values; the mouse wheel scrolls the window instead. Check the current version at the bottom of Settings.
 
 If Tuktakpotato is covering too much of your screen, try lowering its opacity!
 
@@ -335,9 +371,7 @@ They'll still be available when you reopen the application.
 
 ### Q. Will my records be preserved if I update or reinstall the app?
 
-The application is designed to preserve your records when you update it normally.
-
-However, deleting the application's user data folder or resetting your computer may erase your saved progress.
+Your records are designed to be preserved when you replace the app or remove only the application and reinstall it. Deleting the user data folder or resetting your computer may erase your progress. See the update guide above.
 
 ### Q. Does Tuktakpotato still react while I'm using other applications?
 
