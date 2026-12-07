@@ -417,11 +417,11 @@ html[lang="ko"] .hero h1 {
   <p class="hero-subtitle" id="heroSubtitle">나만의 뚝딱감자와 함께 해봐!</p>
   <div class="downloads">
     <div class="download-group">
-      <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/download/v1.0.1/Tuktakpotato_Desktop_Pet.dmg"><span class="symbol" aria-hidden="true">🍎</span><span class="download-copy"><span class="download-label" id="macDownload">macOS 다운로드</span><small>DMG</small></span></a>
+      <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.dmg"><span class="symbol" aria-hidden="true">🍎</span><span class="download-copy"><span class="download-label" id="macDownload">macOS 다운로드</span><small>DMG</small></span></a>
       <span class="download-count" id="macDownloadCount" aria-live="polite">다운로드 횟수 확인 중…</span>
     </div>
     <div class="download-group">
-      <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/download/v1.0.1/Tuktakpotato_Desktop_Pet.exe"><span class="symbol" aria-hidden="true">🖥️</span><span class="download-copy"><span class="download-label" id="winDownload">Windows 다운로드</span><small>EXE</small></span></a>
+      <a class="download" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/latest/download/Tuktakpotato_Desktop_Pet.exe"><span class="symbol" aria-hidden="true">🖥️</span><span class="download-copy"><span class="download-label" id="winDownload">Windows 다운로드</span><small>EXE</small></span></a>
       <span class="download-count" id="winDownloadCount" aria-live="polite">다운로드 횟수 확인 중…</span>
     </div>
   </div>
@@ -468,7 +468,7 @@ html[lang="ko"] .hero h1 {
       <h3 class="card-title" id="guideBoxTitle">사용설명서 바로가기</h3>
       <p class="card-desc" id="guideDesc">자세한 사용방법을 확인해 봐!</p>
       <div class="guide-links">
-        <a class="guide-link" id="languageGuideLink" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/download/v1.0.1/USER_GUIDE_KO.md">한국어 사용설명서 다운로드</a>
+        <a class="guide-link" id="languageGuideLink" href="https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/blob/main/USER_GUIDE_KO.md">한국어 사용설명서 보기</a>
       </div>
     </div>
   </div>
@@ -505,8 +505,7 @@ const updateCopy = {
     "updateStep3": "설치 후 프로그램을 실행하고 설정창 하단에서 v1.0.1을 확인해 주세요.",
     "recordKeepTitle": "기존 사용 기록은 유지돼요!",
     "recordKeepDesc": "사용 기록은 프로그램과 별도로 저장되므로 응용프로그램만 삭제하거나 덮어써도 유지돼요. 사용자 데이터 폴더는 삭제하지 말아 주세요.",
-    "updateThanks": "소중한 피드백을 보내주셔서 감사합니다. 🥔",
-    "guideDownloadLabel": "한국어 사용설명서 다운로드"
+    "updateThanks": "소중한 피드백을 보내주셔서 감사합니다. 🥔"
   },
   "en": {
     "versionLabel": "Latest version",
@@ -523,8 +522,7 @@ const updateCopy = {
     "updateStep3": "Launch the app and check for v1.0.1 at the bottom of Settings.",
     "recordKeepTitle": "Your activity records are preserved!",
     "recordKeepDesc": "Records are stored separately from the application, so replacing or removing the app itself will not erase them. Please do not delete the user data folder.",
-    "updateThanks": "Thank you for your valuable feedback! 🥔",
-    "guideDownloadLabel": "Download English User Guide"
+    "updateThanks": "Thank you for your valuable feedback! 🥔"
   },
   "zh": {
     "versionLabel": "最新版本",
@@ -541,8 +539,7 @@ const updateCopy = {
     "updateStep3": "安装后启动桌宠，在设置窗口底部确认版本号为 v1.0.1。",
     "recordKeepTitle": "之前的使用记录不会丢失哦！",
     "recordKeepDesc": "使用记录独立于程序保存，仅删除或覆盖安装应用本身不会清除记录。请不要删除用户数据文件夹。",
-    "updateThanks": "感谢大家的宝贵反馈！🥔",
-    "guideDownloadLabel": "下载简体中文使用指南"
+    "updateThanks": "感谢大家的宝贵反馈！🥔"
   },
   "ja": {
     "versionLabel": "最新バージョン",
@@ -559,8 +556,7 @@ const updateCopy = {
     "updateStep3": "起動後、設定画面の下部で v1.0.1 と表示されていることをご確認ください。",
     "recordKeepTitle": "これまでの記録は引き継がれます！",
     "recordKeepDesc": "使用記録はアプリとは別に保存されているため、アプリ本体のみの削除や上書きでは消えません。ユーザーデータのフォルダは削除しないでください。",
-    "updateThanks": "貴重なフィードバックをありがとうございます！🥔",
-    "guideDownloadLabel": "日本語の使用ガイドをダウンロード"
+    "updateThanks": "貴重なフィードバックをありがとうございます！🥔"
   }
 };
 let downloadTotals = null;
@@ -572,7 +568,7 @@ const guideFiles = {
   zh: {file: 'USER_GUIDE_ZH.md', label: '查看简体中文使用说明'},
   ja: {file: 'USER_GUIDE_JA.md', label: '日本語の使用ガイドを見る'}
 };
-const guideBaseUrl = 'https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/releases/download/v1.0.1/';
+const guideBaseUrl = 'https://github.com/tuktakpotatoFarmer/tuktakpotato_desktop_pet/blob/main/';
 function setLanguage(lang) {
   const values = {...(copy[lang] || copy.ko), ...(updateCopy[lang] || updateCopy.ko)};
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
@@ -584,7 +580,7 @@ function setLanguage(lang) {
   const guide = guideFiles[lang] || guideFiles.ko;
   const guideLink = document.getElementById('languageGuideLink');
   guideLink.href = guideBaseUrl + guide.file;
-  guideLink.textContent = values.guideDownloadLabel;
+  guideLink.textContent = guide.label;
   guideLink.hreflang = lang === 'zh' ? 'zh-CN' : lang;
   selector.value = lang;
   showDownloadCounts();
