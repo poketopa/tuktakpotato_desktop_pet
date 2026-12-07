@@ -403,6 +403,7 @@ html[lang="ko"] .hero h1 {
 @media(max-width:700px){.update-grid{grid-template-columns:1fr}.update-section{margin-top:21px}.update-card{padding:20px}.version-line{right:15px;bottom:14px}}
 @media(max-width:480px){.version-line #versionLabel{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.version-line{gap:5px}.version-date{padding-left:5px}}
 
+.mac-reset{margin-top:12px;border:1px solid var(--line)}.mac-reset .mac-reset-note{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
 </style>
 </head>
 <body>
@@ -444,6 +445,12 @@ html[lang="ko"] .hero h1 {
       <ol class="update-list"><li id="updateStep1">기존 프로그램을 완전히 종료한 후 위에서 최신 버전을 다운로드해 주세요.</li><li id="updateStep2">기존 프로그램에 덮어쓰거나, 프로그램만 삭제한 후 새로 설치해도 괜찮아요.</li><li id="updateStep3">설치 후 프로그램을 실행하고 설정창 하단에서 v1.0.1을 확인해 주세요.</li></ol>
       <div class="update-record"><strong id="recordKeepTitle">기존 사용 기록은 유지돼요!</strong><p id="recordKeepDesc">사용 기록은 프로그램과 별도로 저장되므로 응용프로그램만 삭제하거나 덮어써도 유지돼요. 사용자 데이터 폴더는 삭제하지 말아 주세요.</p></div>
     </div>
+  </div>
+  <div class="panel update-card mac-reset" aria-labelledby="macResetTitle">
+    <h3 id="macResetTitle">🍎 macOS 사용자 필독! 업데이트 후 입력 모니터링 재설정</h3>
+    <p id="macResetIntro">새로운 버전을 설치한 후에는 입력 모니터링 권한을 다시 허용해 주세요.</p>
+    <ol class="update-list"><li id="macResetStep1">뚝딱감자 데스크탑 펫을 완전히 종료해 주세요.</li><li id="macResetStep2">시스템 설정 → 개인정보 보호 및 보안 → 입력 모니터링으로 이동해 주세요.</li><li id="macResetStep3">목록에서 Tuktakpotato Desktop Pet 항목을 선택해 주세요.</li><li id="macResetStep4">왼쪽 하단의 − (마이너스) 버튼을 눌러 기존 항목을 삭제해 주세요.</li><li id="macResetStep5">뚝딱감자 데스크탑 펫을 다시 실행해 주세요.</li><li id="macResetStep6">입력 모니터링 권한 요청이 나타나면 다시 허용해 주세요.</li></ol>
+    <p class="mac-reset-note" id="macResetNote">권한을 허용한 뒤 필요한 경우 앱을 다시 실행해 주세요. 이 과정에서 기존 사용 기록이나 잠금 해제 진행 상황은 삭제되지 않아요!</p>
   </div>
 </section>
 <section class="section"><h2 class="section-heading" id="featureTitle">뚝딱감자랑 뭐 하고 놀까?</h2><div class="features">
@@ -505,7 +512,16 @@ const updateCopy = {
     "updateStep3": "설치 후 프로그램을 실행하고 설정창 하단에서 v1.0.1을 확인해 주세요.",
     "recordKeepTitle": "기존 사용 기록은 유지돼요!",
     "recordKeepDesc": "사용 기록은 프로그램과 별도로 저장되므로 응용프로그램만 삭제하거나 덮어써도 유지돼요. 사용자 데이터 폴더는 삭제하지 말아 주세요.",
-    "updateThanks": "소중한 피드백을 보내주셔서 감사합니다. 🥔"
+    "updateThanks": "소중한 피드백을 보내주셔서 감사합니다. 🥔",
+    "macResetTitle": "🍎 macOS 사용자 필독! 업데이트 후 입력 모니터링 재설정",
+    "macResetIntro": "새로운 버전을 설치한 후에는 입력 모니터링 권한을 다시 허용해 주세요.",
+    "macResetStep1": "뚝딱감자 데스크탑 펫을 완전히 종료해 주세요.",
+    "macResetStep2": "시스템 설정 → 개인정보 보호 및 보안 → 입력 모니터링으로 이동해 주세요.",
+    "macResetStep3": "목록에서 Tuktakpotato Desktop Pet 항목을 선택해 주세요.",
+    "macResetStep4": "왼쪽 하단의 − (마이너스) 버튼을 눌러 기존 항목을 삭제해 주세요.",
+    "macResetStep5": "뚝딱감자 데스크탑 펫을 다시 실행해 주세요.",
+    "macResetStep6": "입력 모니터링 권한 요청이 나타나면 다시 허용해 주세요.",
+    "macResetNote": "권한을 허용한 뒤 필요한 경우 앱을 다시 실행해 주세요. 이 과정에서 기존 사용 기록이나 잠금 해제 진행 상황은 삭제되지 않아요!"
   },
   "en": {
     "versionLabel": "Latest version",
@@ -522,7 +538,16 @@ const updateCopy = {
     "updateStep3": "Launch the app and check for v1.0.1 at the bottom of Settings.",
     "recordKeepTitle": "Your activity records are preserved!",
     "recordKeepDesc": "Records are stored separately from the application, so replacing or removing the app itself will not erase them. Please do not delete the user data folder.",
-    "updateThanks": "Thank you for your valuable feedback! 🥔"
+    "updateThanks": "Thank you for your valuable feedback! 🥔",
+    "macResetTitle": "🍎 macOS: Reset Input Monitoring after updating",
+    "macResetIntro": "After installing a new version, please grant Input Monitoring permission again.",
+    "macResetStep1": "Completely quit Tuktakpotato Desktop Pet.",
+    "macResetStep2": "Open System Settings → Privacy & Security → Input Monitoring.",
+    "macResetStep3": "Select the Tuktakpotato Desktop Pet entry in the list.",
+    "macResetStep4": "Click the − (minus) button at the bottom left to remove the existing entry.",
+    "macResetStep5": "Launch Tuktakpotato Desktop Pet again.",
+    "macResetStep6": "When prompted for Input Monitoring permission, grant it again.",
+    "macResetNote": "Restart the app if necessary after granting permission. This process does not erase your activity records or unlock progress!"
   },
   "zh": {
     "versionLabel": "最新版本",
@@ -539,7 +564,16 @@ const updateCopy = {
     "updateStep3": "安装后启动桌宠，在设置窗口底部确认版本号为 v1.0.1。",
     "recordKeepTitle": "之前的使用记录不会丢失哦！",
     "recordKeepDesc": "使用记录独立于程序保存，仅删除或覆盖安装应用本身不会清除记录。请不要删除用户数据文件夹。",
-    "updateThanks": "感谢大家的宝贵反馈！🥔"
+    "updateThanks": "感谢大家的宝贵反馈！🥔",
+    "macResetTitle": "🍎 macOS 用户必读！更新后重新设置输入监控权限",
+    "macResetIntro": "安装新版本后，请重新允许输入监控权限。",
+    "macResetStep1": "完全退出嘟哒土豆桌面宠物。",
+    "macResetStep2": "打开系统设置 → 隐私与安全性 → 输入监控。",
+    "macResetStep3": "选中列表中的 Tuktakpotato Desktop Pet 项目。",
+    "macResetStep4": "点击左下角的 −（减号）按钮，删除原有项目。",
+    "macResetStep5": "重新启动嘟哒土豆桌面宠物。",
+    "macResetStep6": "出现输入监控权限请求时，再次允许该权限。",
+    "macResetNote": "授权后如有需要，请重新启动应用。此操作不会清除已有的活动记录或解锁进度！"
   },
   "ja": {
     "versionLabel": "最新バージョン",
@@ -556,7 +590,16 @@ const updateCopy = {
     "updateStep3": "起動後、設定画面の下部で v1.0.1 と表示されていることをご確認ください。",
     "recordKeepTitle": "これまでの記録は引き継がれます！",
     "recordKeepDesc": "使用記録はアプリとは別に保存されているため、アプリ本体のみの削除や上書きでは消えません。ユーザーデータのフォルダは削除しないでください。",
-    "updateThanks": "貴重なフィードバックをありがとうございます！🥔"
+    "updateThanks": "貴重なフィードバックをありがとうございます！🥔",
+    "macResetTitle": "🍎 macOSユーザー必読！アップデート後の入力監視の再設定",
+    "macResetIntro": "新しいバージョンをインストールした後は、入力監視の権限を再度許可してください。",
+    "macResetStep1": "デスクトップペットを完全に終了してください。",
+    "macResetStep2": "システム設定 → プライバシーとセキュリティ → 入力監視を開いてください。",
+    "macResetStep3": "一覧から Tuktakpotato Desktop Pet の項目を選択してください。",
+    "macResetStep4": "左下の −（マイナス）ボタンを押して既存の項目を削除してください。",
+    "macResetStep5": "デスクトップペットを再び起動してください。",
+    "macResetStep6": "入力監視の許可を求められたら、再度許可してください。",
+    "macResetNote": "許可した後、必要に応じてアプリを再起動してください。この操作で活動記録やアンロックの進行状況が消えることはありません！"
   }
 };
 let downloadTotals = null;
@@ -641,8 +684,8 @@ async function loadDownloadCounts() {
         const name = String(asset.name || '').toLowerCase();
         const amount = Number(asset.download_count);
         if (!Number.isFinite(amount) || amount < 0) continue;
-        if (name === 'tuktakpotato_desktop_pet.dmg') sums.mac += amount;
-        if (name === 'tuktakpotato_desktop_pet.exe') sums.win += amount;
+        if (['tuktakpotato_desktop_pet.dmg', 'tuktakpotato.desktop.pet.dmg'].includes(name)) sums.mac += amount;
+        if (['tuktakpotato_desktop_pet.exe', 'tuktakpotato.desktop.pet.exe'].includes(name)) sums.win += amount;
       }
     }
     downloadTotals = sums;
